@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this repository for its code and aggregate outputs, the protocols.io record for the NEUROSYNC study design, and the Zenodo record for the dataset."
+title: "NEUROSYNC study: analysis code and public research outputs"
+type: software
+version: 1.0.0
+date-released: 2026-06-19
+authors:
+  - family-names: Tomar
+    given-names: Puneet
+    orcid: "https://orcid.org/0000-0002-5168-5471"
+  - family-names: Pisello
+    given-names: Anna Laura
+    orcid: "https://orcid.org/0000-0002-4527-6444"
+license: MIT
+keywords:
+  - human-building interaction
+  - multimodal sensing
+  - wearable physiology
+  - computer vision
+  - indoor environmental quality
+  - reproducible research
+  - quality control
+  - data integration
+identifiers:
+  - type: doi
+    value: "10.17504/protocols.io.rm7vz4e52lx1/v1"
+    description: "NEUROSYNC study protocol"
+  - type: doi
+    value: "10.5281/zenodo.20733804"
+    description: "NEUROSYNC dataset record"

@@ -1,0 +1,11 @@
+filename,manuscript_role,evidence_tables,format,editable
+fig_protocol_experimental_workflow.svg,protocol workflow,pipeline phase definitions,SVG,yes
+fig_temporal_strata_balance.svg,temporal allocation summary,aggregate allocation counts shown in figure,SVG,yes
+fig_01_validated_multimodal_evidence_base.svg,main figure 1,research_dataset_evidence_table.csv,SVG,yes
+fig_02_protocol_stage_response_atlas.svg,main figure 2,research_phase_contrasts.csv,SVG,yes
+fig_03_camera_observed_behavioral_phenotyping.svg,main figure 3,research_phase_descriptives.csv; research_phase_contrasts.csv,SVG,yes
+fig_04_baseline_relative_deviation_map.svg,main figure 4,research_baseline_relative_changes.csv,SVG,yes
+fig_05_cross_modal_behavioral_convergence.svg,main figure 5,research_multimodal_repeated_measures_correlations.csv; pbc_residualized_associations.csv,SVG,yes
+fig_s01_condition_effect_landscape.svg,supplementary figure S1,research_condition_contrasts.csv,SVG,yes
+fig_s02_qc_sensitivity_robustness.svg,supplementary figure S2,research_qc_sensitivity.csv,SVG,yes
+fig_s03_extended_response_profiles.svg,supplementary figure S3,research_phase_descriptives.csv; research_baseline_relative_changes.csv,SVG,yes

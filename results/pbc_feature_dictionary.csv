@@ -1,0 +1,25 @@
+feature,label,family,role
+empatica_eda_mean,skin conductance level,wearable electrodermal activity,physiology
+empatica_eda_slope_per_min,skin conductance trend,wearable electrodermal activity,physiology
+empatica_temp_mean,wrist skin temperature,wearable skin temperature,physiology
+empatica_temp_slope_per_min,wrist skin-temperature trend,wearable skin temperature,physiology
+empatica_acc_enmo_mean,wearable movement,wearable movement,physiology
+empatica_bvp_abs_mean,pulse-wave amplitude proxy,wearable pulse-wave proxy,physiology
+eeg_frontal_theta_relative_power_mean,frontal theta relative power mean,EEG spectral feature,physiology
+eeg_temporal_theta_relative_power_mean,temporal theta relative power mean,EEG spectral feature,physiology
+eeg_frontal_alpha_relative_power_mean,frontal alpha relative power mean,EEG spectral feature,physiology
+eeg_temporal_alpha_relative_power_mean,temporal alpha relative power mean,EEG spectral feature,physiology
+eeg_frontal_beta_relative_power_mean,frontal beta relative power mean,EEG spectral feature,physiology
+eeg_temporal_beta_relative_power_mean,temporal beta relative power mean,EEG spectral feature,physiology
+eeg_alpha_beta_ratio_relative_power_all_channels,alpha beta ratio relative power all channels,EEG spectral feature,physiology
+eeg_theta_beta_ratio_relative_power_all_channels,theta beta ratio relative power all channels,EEG spectral feature,physiology
+video_behavior_face_presence_pct,face tracking,camera-observed facial behavior,behavior
+video_behavior_pose_presence_pct,body-pose tracking,camera-observed gesture/body behavior,behavior
+video_behavior_hand_presence_pct,hand tracking,camera-observed gesture/body behavior,behavior
+video_behavior_both_hands_presence_pct,both-hand tracking,camera-observed gesture/body behavior,behavior
+video_behavior_mouth_openness_mean,mouth-opening proxy,camera-observed facial behavior,behavior
+video_behavior_eye_openness_mean,eye-opening proxy,camera-observed facial behavior,behavior
+video_behavior_face_motion_mean,facial movement,camera-observed facial behavior,behavior
+video_behavior_upper_body_motion_mean,upper-body movement,camera-observed gesture/body behavior,behavior
+video_behavior_hand_motion_mean,hand movement,camera-observed gesture/body behavior,behavior
+video_behavior_gesture_activity_mean,gesture activity,camera-observed gesture/body behavior,behavior

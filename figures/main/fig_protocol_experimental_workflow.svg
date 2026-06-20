@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1600"
+   height="900"
+   viewBox="0 0 1600 900"
+   version="1.1"
+   id="svg76"
+   sodipodi:docname="fig_protocol_experimental_workflow.svg"
+   inkscape:export-filename="fig_protocol_experimental_workflow.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview76"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:export-bgcolor="#ffffffff"
+     inkscape:zoom="1"
+     inkscape:cx="944.5"
+     inkscape:cy="413.5"
+     inkscape:window-width="2560"
+     inkscape:window-height="1511"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg76" />
+  <defs
+     id="defs11">
+    <linearGradient
+       id="bg"
+       x1="0"
+       x2="1"
+       y1="0"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#f7faf8"
+         id="stop1" />
+      <stop
+         offset="0.55"
+         stop-color="#eef5f7"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#f8f4ef"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="redBlue"
+       x1="0"
+       x2="1">
+      <stop
+         offset="0"
+         stop-color="#b74338"
+         id="stop4" />
+      <stop
+         offset="0.5"
+         stop-color="#e9eef4"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#2f6fa7"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="timelineGrad"
+       x1="15.783461"
+       x2="210.92444"
+       gradientTransform="matrix(6.9693205,0,0,0.14348601,0,38)"
+       y1="3763.4331"
+       y2="3763.4331"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#d9b86c"
+         id="stop7" />
+      <stop
+         offset="0.23"
+         stop-color="#86b6a6"
+         id="stop8" />
+      <stop
+         offset="0.50"
+         stop-color="#7aa9c7"
+         id="stop9" />
+      <stop
+         offset="0.74"
+         stop-color="#c58f8a"
+         id="stop10" />
+      <stop
+         offset="1"
+         stop-color="#8a86b6"
+         id="stop11" />
+    </linearGradient>
+    <filter
+       id="shadow"
+       x="-0.0018421052"
+       y="-0.0039325842"
+       width="1.0036842"
+       height="1.0078652">
+      <feDropShadow
+         dx="0"
+         dy="8"
+         stdDeviation="10"
+         flood-color="#18313d"
+         flood-opacity="0.16" />
+    </filter>
+    <style
+       id="style11">
+      .title{font-family:Arial,Helvetica,sans-serif;font-size:38px;font-weight:700;fill:#1d3036}
+      .subtitle{font-family:Arial,Helvetica,sans-serif;font-size:21px;fill:#52646a}
+      .label{font-family:Arial,Helvetica,sans-serif;font-size:21px;font-weight:700;fill:#24363c}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:16px;fill:#42555b}
+      .tiny{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#52646a}
+      .phase{font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:700;fill:#23343a}
+      .phaseSub{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#52646a}
+      .card{fill:#ffffff;stroke:#d5e0e2;stroke-width:1.4;rx:16;filter:url(#shadow)}
+      .soft{fill:#f9fcfc;stroke:#d8e4e5;stroke-width:1.2;rx:14}
+      .line{stroke:#7b8e94;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .arrow{stroke:#596b72;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+    </style>
+    <marker
+       id="arrow"
+       viewBox="0 0 10 10"
+       refX="8"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto-start-reverse">
+      <path
+         d="M 0 0 L 10 5 L 0 10 z"
+         fill="#596b72"
+         id="path11" />
+    </marker>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath79">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect80"
+         width="1485"
+         height="812"
+         x="-1248"
+         y="-732" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath80">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect81"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath81">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect82"
+         width="1485"
+         height="812"
+         x="-858"
+         y="-732" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath82">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect83"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath83">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect84"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath84">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect85"
+         width="1485"
+         height="812"
+         x="-32"
+         y="-732" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath85">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect86"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath86">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect87"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath87">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect88"
+         width="1485"
+         height="812"
+         x="-1266"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath88">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect89"
+         width="1485"
+         height="812"
+         x="-1096"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath89">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect90"
+         width="1485"
+         height="812"
+         x="-926"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath90">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect91"
+         width="1485"
+         height="812"
+         x="-776"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath91">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect92"
+         width="1485"
+         height="812"
+         x="-606"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath92">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect93"
+         width="1485"
+         height="812"
+         x="-466"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath93">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect94"
+         width="1485"
+         height="812"
+         x="-326"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath94">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect95"
+         width="1485"
+         height="812"
+         x="-186"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath95">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect96"
+         width="1485"
+         height="812"
+         x="-46"
+         y="-463" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath96">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect97"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath97">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect98"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath98">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect99"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath99">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect100"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath100">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect101"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath101">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect102"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath102">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect103"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath103">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect104"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath104">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect105"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath105">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect106"
+         width="1485"
+         height="812"
+         x="-1324"
+         y="-166" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath106">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect107"
+         width="1485"
+         height="812"
+         x="-1192"
+         y="-166" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath107">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect108"
+         width="1485"
+         height="812"
+         x="-1060"
+         y="-166" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath108">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect109"
+         width="1485"
+         height="812"
+         x="-928"
+         y="-166" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath109">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect110"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath110">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect111"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath111">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect112"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath112">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect113"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath113">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect114"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath114">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect115"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath115">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect116"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath116">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect117"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath117">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect118"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath118">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect119"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath119">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect120"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath120">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect121"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath121">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect122"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath122">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect123"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath123">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect124"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath124">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect125"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath125">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect126"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath126">
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke-width:2.17;stroke-dasharray:none;paint-order:fill markers stroke"
+         id="rect127"
+         width="1485"
+         height="812"
+         x="64"
+         y="80" />
+    </clipPath>
+  </defs>
+  <rect
+     id="rect76-9"
+     width="535.16284"
+     height="167.87427"
+     x="984.3446"
+     y="190.45023"
+     style="display:inline;fill:#d9d9d9;fill-opacity:0.303448;stroke-width:1.5324;paint-order:fill markers stroke"
+     clip-path="url(#clipPath126)" />
+  <text
+     x="70"
+     y="114"
+     class="title"
+     id="text11"
+     clip-path="url(#clipPath125)">Protocol and Analytical Architecture</text>
+  <text
+     x="72"
+     y="146"
+     class="subtitle"
+     id="text12"
+     clip-path="url(#clipPath124)">Controlled chromatic indoor exposure, repeated protocol phases, multimodal sensing, and residualized physiology-behavior convergence.</text>
+  <text
+     x="96"
+     y="218"
+     class="label"
+     id="text13"
+     clip-path="url(#clipPath123)">Controlled indoor test-bed</text>
+  <text
+     x="96"
+     y="248"
+     class="small"
+     id="text14"
+     clip-path="url(#clipPath122)">NEXT.ROOM research chamber</text>
+  <text
+     x="96"
+     y="273"
+     class="small"
+     id="text15"
+     clip-path="url(#clipPath121)">Multi-domain human-building interaction setting</text>
+  <rect
+     x="96"
+     y="296"
+     width="142"
+     height="36"
+     rx="18"
+     fill="#f4d9d5"
+     stroke="#b74338"
+     stroke-width="1.3"
+     id="rect15"
+     clip-path="url(#clipPath120)" />
+  <rect
+     x="244"
+     y="296"
+     width="142"
+     height="36"
+     rx="18"
+     fill="#dce9f4"
+     stroke="#2f6fa7"
+     stroke-width="1.3"
+     id="rect16"
+     clip-path="url(#clipPath119)" />
+  <text
+     x="130"
+     y="320"
+     class="small"
+     fill="#6d2a24"
+     font-weight="700"
+     id="text16"
+     clip-path="url(#clipPath118)">Red light</text>
+  <text
+     x="276"
+     y="320"
+     class="small"
+     fill="#214f77"
+     font-weight="700"
+     id="text17"
+     clip-path="url(#clipPath117)">Blue light</text>
+  <text
+     x="520"
+     y="218"
+     class="label"
+     id="text18"
+     clip-path="url(#clipPath116)"
+     transform="translate(35,-1)">Balanced session structure</text>
+  <circle
+     cx="548"
+     cy="259"
+     r="32"
+     fill="#f4d9d5"
+     stroke="#b74338"
+     stroke-width="1.4"
+     id="circle18"
+     clip-path="url(#clipPath115)"
+     transform="translate(72)" />
+  <circle
+     cx="624"
+     cy="259"
+     r="32"
+     fill="#dce9f4"
+     stroke="#2f6fa7"
+     stroke-width="1.4"
+     id="circle19"
+     clip-path="url(#clipPath114)"
+     transform="translate(124,1)" />
+  <text
+     x="537"
+     y="266"
+     class="small"
+     fill="#6d2a24"
+     font-weight="700"
+     id="text19"
+     clip-path="url(#clipPath113)"
+     transform="translate(72)">20</text>
+  <text
+     x="613"
+     y="266"
+     class="small"
+     fill="#214f77"
+     font-weight="700"
+     id="text20"
+     clip-path="url(#clipPath112)"
+     transform="translate(124,1)">20</text>
+  <text
+     x="520"
+     y="307"
+     class="small"
+     id="text21"
+     clip-path="url(#clipPath111)">40 unique participant-sessions; one per participant</text>
+  <text
+     x="520"
+     y="332"
+     class="small"
+     id="text22"
+     clip-path="url(#clipPath110)">Time strata: t1, t2, t3, t4; 10 sessions each</text>
+  <text
+     x="992"
+     y="218"
+     class="label"
+     id="text23"
+     clip-path="url(#clipPath109)"
+     transform="translate(84,2)">Concurrent multimodal acquisition</text>
+  <g
+     transform="translate(992,246)"
+     id="g25"
+     clip-path="url(#clipPath108)">
+    <rect
+       width="122"
+       height="74"
+       rx="12"
+       fill="#edf5f2"
+       stroke="#b8d1c7"
+       id="rect23"
+       x="0"
+       y="0" />
+    <text
+       x="28"
+       y="31"
+       class="small"
+       font-weight="700"
+       id="text24">Wearable</text>
+    <text
+       x="32"
+       y="52"
+       class="tiny"
+       id="text25"><tspan
+         sodipodi:role="line"
+         id="tspan78"
+         x="32"
+         y="52">EDA, temp,</tspan><tspan
+         sodipodi:role="line"
+         id="tspan79"
+         x="32"
+         y="68.25">BVP, ACC</tspan></text>
+  </g>
+  <g
+     transform="translate(1124,246)"
+     id="g27"
+     clip-path="url(#clipPath107)">
+    <rect
+       width="122"
+       height="74"
+       rx="12"
+       fill="#eef3fb"
+       stroke="#bdcfe6"
+       id="rect25"
+       x="0"
+       y="0" />
+    <text
+       x="38"
+       y="31"
+       class="small"
+       font-weight="700"
+       id="text26">EEG</text>
+    <text
+       x="18"
+       y="54"
+       class="tiny"
+       id="text27">spectral bands</text>
+  </g>
+  <g
+     transform="translate(1256,246)"
+     id="g29"
+     clip-path="url(#clipPath106)">
+    <rect
+       width="122"
+       height="74"
+       rx="12"
+       fill="#f7f1ea"
+       stroke="#dec6a9"
+       id="rect27"
+       x="0"
+       y="0" />
+    <text
+       x="39"
+       y="31"
+       class="small"
+       font-weight="700"
+       id="text28">Vision</text>
+    <text
+       x="12"
+       y="54"
+       class="tiny"
+       id="text29">face, hands, pose</text>
+  </g>
+  <g
+     transform="translate(1388,246)"
+     id="g31"
+     clip-path="url(#clipPath105)">
+    <rect
+       width="122"
+       height="74"
+       rx="12"
+       fill="#f4eef7"
+       stroke="#d4bfdf"
+       id="rect29"
+       x="0"
+       y="0" />
+    <text
+       x="32"
+       y="31"
+       class="small"
+       font-weight="700"
+       id="text30">Survey</text>
+    <text
+       x="12"
+       y="54"
+       class="tiny"
+       id="text31">pre and post tasks</text>
+  </g>
+  <path
+     d="m 260,358 c 0,40 0,58 0,95"
+     class="arrow"
+     id="path31"
+     clip-path="url(#clipPath104)" />
+  <path
+     d="m 710,354.04821 c 0,41.60707 0,60.33026 0,98.8168"
+     class="arrow"
+     id="path32"
+     clip-path="url(#clipPath103)" />
+  <path
+     d="m 1247,358 c 0,40 0,58 0,95"
+     class="arrow"
+     id="path33"
+     clip-path="url(#clipPath102)" />
+  <rect
+     id="rect76-8"
+     width="1443.3234"
+     height="124.87427"
+     x="79"
+     y="757"
+     style="display:inline;fill:#d9d9d9;fill-opacity:0.303448;stroke-width:2.17;paint-order:fill markers stroke;stroke-dasharray:none"
+     clip-path="url(#clipPath101)" />
+  <rect
+     id="rect76-8-2"
+     width="1443.3234"
+     height="226.87427"
+     x="79"
+     y="456"
+     style="display:inline;fill:#d9d9d9;fill-opacity:0.303448;stroke-width:2.92556;paint-order:fill markers stroke"
+     clip-path="url(#clipPath100)" />
+  <text
+     x="96"
+     y="494"
+     class="label"
+     id="text33"
+     clip-path="url(#clipPath99)">Eight reconstructed temporal phases per session</text>
+  <text
+     x="96"
+     y="522"
+     class="small"
+     id="text34"
+     clip-path="url(#clipPath98)">Core analytical window uses phases 3-8; early setup and baseline survey are retained as protocol context.</text>
+  <rect
+     x="110"
+     y="578"
+     width="1360"
+     height="28"
+     rx="14"
+     fill="url(#timelineGrad)"
+     opacity="0.92"
+     id="rect34"
+     style="fill:url(#timelineGrad)"
+     clip-path="url(#clipPath97)" />
+  <line
+     x1="110"
+     y1="592"
+     x2="1470"
+     y2="592"
+     stroke="#ffffff"
+     stroke-width="3"
+     opacity="0.7"
+     id="line34"
+     clip-path="url(#clipPath96)" />
+  <g
+     transform="translate(110,543)"
+     id="g38"
+     clip-path="url(#clipPath95)">
+    <rect
+       width="120"
+       height="108"
+       rx="12"
+       fill="#fff8e8"
+       stroke="#d9b86c"
+       id="rect35"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text35">P1</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text36">Welcome and</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text37">instructions</text>
+    <text
+       x="14"
+       y="94"
+       class="tiny"
+       id="text38">setup context</text>
+  </g>
+  <g
+     transform="translate(250,543)"
+     id="g42"
+     clip-path="url(#clipPath94)">
+    <rect
+       width="120"
+       height="108"
+       rx="12"
+       fill="#fff8e8"
+       stroke="#d9b86c"
+       id="rect38"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text39">P2</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text40">Baseline</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text41">survey</text>
+    <text
+       x="14"
+       y="94"
+       class="tiny"
+       id="text42">pre-state</text>
+  </g>
+  <g
+     transform="translate(390,543)"
+     id="g45"
+     clip-path="url(#clipPath93)">
+    <rect
+       width="120"
+       height="108"
+       rx="12"
+       fill="#edf5f2"
+       stroke="#86b6a6"
+       id="rect42"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text43">P3</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text44">Acclimation</text>
+    <text
+       x="14"
+       y="94"
+       class="tiny"
+       id="text45">core analysis</text>
+  </g>
+  <g
+     transform="translate(530,543)"
+     id="g49"
+     clip-path="url(#clipPath92)">
+    <rect
+       width="120"
+       height="108"
+       rx="12"
+       fill="#eef3fb"
+       stroke="#7aa9c7"
+       id="rect45"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text46">P4</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text47">Eyes-open</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text48">resting baseline</text>
+    <text
+       x="14"
+       y="94"
+       class="tiny"
+       id="text49">reference anchor</text>
+  </g>
+  <g
+     transform="translate(670,543)"
+     id="g53"
+     clip-path="url(#clipPath91)">
+    <rect
+       width="150"
+       height="108"
+       rx="12"
+       fill="#f8eeee"
+       stroke="#c58f8a"
+       id="rect49"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text50">P5</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text51">Task 1</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text52">verbal-semantic</text>
+    <text
+       x="14"
+       y="94"
+       class="tiny"
+       id="text53">10 Hz epoch</text>
+  </g>
+  <g
+     transform="translate(840,543)"
+     id="g57"
+     clip-path="url(#clipPath90)">
+    <rect
+       width="130"
+       height="108"
+       rx="12"
+       fill="#f4eef7"
+       stroke="#b6a9d4"
+       id="rect53"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text54">P6</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text55">Post-Task 1</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text56">subjective</text>
+    <text
+       x="14"
+       y="86"
+       class="phaseSub"
+       id="text57">feedback</text>
+  </g>
+  <g
+     transform="translate(990,543)"
+     id="g61"
+     clip-path="url(#clipPath89)">
+    <rect
+       width="150"
+       height="108"
+       rx="12"
+       fill="#f8eeee"
+       stroke="#c58f8a"
+       id="rect57"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text58">P7</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text59">Task 2</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text60">visuospatial</text>
+    <text
+       x="14"
+       y="94"
+       class="tiny"
+       id="text61">40 Hz epoch</text>
+  </g>
+  <g
+     transform="translate(1160,543)"
+     id="g65"
+     clip-path="url(#clipPath88)">
+    <rect
+       width="150"
+       height="108"
+       rx="12"
+       fill="#f4eef7"
+       stroke="#b6a9d4"
+       id="rect61"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text62">P8</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text63">Post-Task 2</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text64">subjective</text>
+    <text
+       x="14"
+       y="86"
+       class="phaseSub"
+       id="text65">feedback</text>
+  </g>
+  <g
+     transform="translate(1330,543)"
+     id="g69"
+     clip-path="url(#clipPath87)">
+    <rect
+       width="120"
+       height="108"
+       rx="12"
+       fill="#f9fcfc"
+       stroke="#c8d7da"
+       stroke-dasharray="5, 4"
+       id="rect65"
+       x="0"
+       y="0" />
+    <text
+       x="14"
+       y="28"
+       class="phase"
+       id="text66">Analysis</text>
+    <text
+       x="14"
+       y="50"
+       class="phaseSub"
+       id="text67">phase rows</text>
+    <text
+       x="14"
+       y="68"
+       class="phaseSub"
+       id="text68">P3-P8</text>
+    <text
+       x="14"
+       y="94"
+       class="tiny"
+       id="text69">strict matrix</text>
+  </g>
+  <path
+     d="m 800,684 c 0,25 0,40 0,68"
+     class="arrow"
+     id="path69"
+     clip-path="url(#clipPath86)" />
+  <text
+     x="96"
+     y="786"
+     class="label"
+     id="text70"
+     clip-path="url(#clipPath85)">PBC inference after design adjustment</text>
+  <g
+     transform="translate(96,812)"
+     id="g71"
+     clip-path="url(#clipPath84)">
+    <rect
+       width="260"
+       height="52"
+       rx="14"
+       fill="#edf5f2"
+       stroke="#b8d1c7"
+       id="rect70"
+       x="0"
+       y="0" />
+    <text
+       x="20"
+       y="32"
+       class="small"
+       font-weight="700"
+       id="text71">Physiological streams</text>
+  </g>
+  <path
+     d="M 370,838 H 500"
+     class="arrow"
+     id="path71"
+     clip-path="url(#clipPath83)" />
+  <g
+     transform="translate(514,812)"
+     id="g73"
+     sodipodi:insensitive="true">
+    <rect
+       width="250"
+       height="52"
+       rx="14"
+       fill="#f8f4ef"
+       stroke="#d9c9b2"
+       id="rect71"
+       x="0"
+       y="0" />
+    <text
+       x="22"
+       y="24"
+       class="small"
+       font-weight="700"
+       id="text72">Residualize phase</text>
+    <text
+       x="22"
+       y="42"
+       class="tiny"
+       id="text73">and chromatic condition</text>
+  </g>
+  <path
+     d="M 778,838 H 908"
+     class="arrow"
+     id="path73"
+     clip-path="url(#clipPath82)" />
+  <g
+     transform="translate(922,812)"
+     id="g74"
+     clip-path="url(#clipPath81)">
+    <rect
+       width="238"
+       height="52"
+       rx="14"
+       fill="#eef3fb"
+       stroke="#bdcfe6"
+       id="rect73"
+       x="0"
+       y="0" />
+    <text
+       x="20"
+       y="32"
+       class="small"
+       font-weight="700"
+       id="text74">Behavioral phenotypes</text>
+  </g>
+  <path
+     d="m 1174,838 h 124"
+     class="arrow"
+     id="path74"
+     clip-path="url(#clipPath80)" />
+  <g
+     transform="translate(1312,812)"
+     id="g76"
+     clip-path="url(#clipPath79)">
+    <rect
+       width="180"
+       height="52"
+       rx="14"
+       fill="#e8f0f1"
+       stroke="#7c9399"
+       stroke-width="1.4"
+       id="rect74"
+       x="0"
+       y="0" />
+    <text
+       x="28"
+       y="24"
+       class="small"
+       fill="#24363c"
+       font-weight="700"
+       id="text75">PBC</text>
+    <text
+       x="28"
+       y="42"
+       class="tiny"
+       fill="#3c5157"
+       id="text76">residual covariance</text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Layer 1"
+     style="display:inline">
+    <rect
+       id="rect76"
+       width="369.32339"
+       height="167.87427"
+       x="71.201973"
+       y="187.55365"
+       style="fill:#d9d9d9;fill-opacity:0.303448;stroke-width:1.27301;paint-order:fill markers stroke" />
+  </g>
+  <rect
+     id="rect76-4"
+     width="381.53244"
+     height="167.87427"
+     x="508"
+     y="183.55402"
+     style="display:inline;fill:#d9d9d9;fill-opacity:0.303448;stroke-width:1.29388;paint-order:fill markers stroke"
+     inkscape:export-filename="rect76-4.pdf"
+     inkscape:export-xdpi="96"
+     inkscape:export-ydpi="96" />
+</svg>

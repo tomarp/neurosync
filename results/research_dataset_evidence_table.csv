@@ -1,0 +1,6 @@
+evidence_unit,count,reference_count,pct_of_reference,interpretation
+sessions,40,40,100.0,validated session-level backbone
+all_phase_rows,320,320,100.0,all timeline phases retained
+core_analysis_phase_rows,240,240,100.0,phases 3-8 only
+strict_multimodal_phase_rows,208,240,86.666667,strict QC multimodal inclusion
+relaxed_multimodal_phase_rows,209,240,87.083333,relaxed QC multimodal inclusion

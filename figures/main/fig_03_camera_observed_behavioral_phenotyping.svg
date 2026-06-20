@@ -1,0 +1,2759 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="1061.303986pt"
+   height="744.95952pt"
+   viewBox="0 0 1061.303986 744.95952"
+   version="1.1"
+   id="svg853"
+   sodipodi:docname="fig_03_camera_observed_behavioral_phenotyping.svg"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="2560"
+     inkscape:window-height="1511"
+     id="namedview855"
+     showgrid="false"
+     inkscape:zoom="0.95038719"
+     inkscape:cx="558.67689"
+     inkscape:cy="553.45901"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="figure_1" />
+  <metadata
+     id="metadata2">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:date>2026</dc:date>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs6">
+    <style
+       type="text/css"
+       id="style4">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+  </defs>
+  <g
+     id="figure_1"
+     transform="translate(0.78915207)"
+     style="stroke-linecap:butt;stroke-linejoin:round">
+    <g
+       id="patch_1"
+       style="stroke-linecap:butt;stroke-linejoin:round">
+      <path
+         d="M 0,744.95952 H 1061.304 V 0 H 0 Z"
+         style="fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round"
+         id="path8"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       id="axes_1"
+       style="stroke-linecap:butt;stroke-linejoin:round">
+      <g
+         id="patch_2"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,336.9567 H 982.24598 V 48.814342 H 116.41059 Z"
+           style="fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round"
+           id="path11"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="FillBetweenPolyCollection_1"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <defs
+           id="defs15">
+          <path
+             id="mf1e6592c8a"
+             d="m 155.76675,-557.68586 v 39.04071 l 157.42461,30.36957 157.42462,-24.06449 157.42462,14.34396 157.42461,-70.73643 157.42462,20.66168 v -44.98938 0 l -157.42462,-36.16607 -157.42461,106.63605 -157.42462,-23.89811 -157.42462,34.74344 z"
+             style="stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g19"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#mf1e6592c8a"
+             x="0"
+             y="744.95953"
+             style="fill:#be185d;fill-opacity:0.1;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             id="use17"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="FillBetweenPolyCollection_2"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <defs
+           id="defs23">
+          <path
+             id="m9e847b9cbd"
+             d="m 155.76675,-645.46454 v 173.87144 l 157.42461,28.47261 157.42462,-4.61203 157.42462,-15.94347 157.42461,-53.0729 157.42462,5.54548 v -148.70502 0 l -157.42462,9.74304 -157.42461,29.24283 -157.42462,63.55423 -157.42462,-22.61883 z"
+             style="stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g27"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#m9e847b9cbd"
+             x="0"
+             y="744.95953"
+             style="fill:#c026d3;fill-opacity:0.1;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             id="use25"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="FillBetweenPolyCollection_3"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <defs
+           id="defs31">
+          <path
+             id="med25011c60"
+             d="m 155.76675,-590.45019 v 118.06096 l 157.42461,40.37455 157.42462,-16.31124 157.42462,-79.38794 157.42461,23.34009 157.42462,1.13 v -120.27956 0 l -157.42462,8.10353 -157.42461,-36.57051 -157.42462,96.64907 -157.42462,-8.51481 z"
+             style="stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g35"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#med25011c60"
+             x="0"
+             y="744.95953"
+             style="fill:#db2777;fill-opacity:0.1;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             id="use33"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="FillBetweenPolyCollection_4"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <defs
+           id="defs39">
+          <path
+             id="mc5d7e942f7"
+             d="m 155.76675,-567.6007 v 91.27516 l 157.42461,38.93796 157.42462,-46.1574 157.42462,-31.98529 157.42461,6.58055 157.42462,-35.41719 v -90.82167 0 l -157.42462,48.72838 -157.42461,-40.74488 -157.42462,46.0705 -157.42462,45.18616 z"
+             style="stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g43"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#mc5d7e942f7"
+             x="0"
+             y="744.95953"
+             style="fill:#15803d;fill-opacity:0.1;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             id="use41"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="FillBetweenPolyCollection_5"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <defs
+           id="defs47">
+          <path
+             id="md5a62df06e"
+             d="m 155.76675,-655.3606 v 109.58284 l 157.42461,44.85729 157.42462,-1.15321 157.42462,31.2482 157.42461,-52.78945 157.42462,27.81563 v -54.85651 0 l -157.42462,-30.57998 -157.42461,79.76321 -157.42462,-64.744 -157.42462,-63.58748 z"
+             style="stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g51"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#md5a62df06e"
+             x="0"
+             y="744.95953"
+             style="fill:#22c55e;fill-opacity:0.1;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             id="use49"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="FillBetweenPolyCollection_6"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <defs
+           id="defs55">
+          <path
+             id="m6878576aa2"
+             d="m 155.76675,-672.13332 v 124.51482 l 157.42461,44.18954 157.42462,3.1834 157.42462,12.44016 157.42461,-26.71568 157.42462,14.22873 v -25.85081 0 l -157.42462,-23.62367 -157.42461,15.48492 -157.42462,-3.9291 -157.42462,-98.74277 z"
+             style="stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g59"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#m6878576aa2"
+             x="0"
+             y="744.95953"
+             style="fill:#4ade80;fill-opacity:0.1;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:0.1"
+             id="use57"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="matplotlib.axis_1"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <g
+           id="xtick_1"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_1"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <defs
+               id="defs63">
+              <path
+                 id="m3b8ee7ed3f"
+                 d="M 0,0 V 3.5"
+                 style="stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0" />
+            </defs>
+            <g
+               id="g67"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="155.76675"
+                 y="336.9567"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use65"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_1"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="155.76675"
+               y="351.09924"
+               id="text70">Acclimation</text>
+          </g>
+        </g>
+        <g
+           id="xtick_2"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_2"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g76"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="313.19138"
+                 y="336.9567"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use74"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_2"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               transform="translate(295.68607,351.09923)"
+               id="text79">Resting</text>
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               transform="translate(293.50497,361.62518)"
+               id="text81">baseline</text>
+          </g>
+        </g>
+        <g
+           id="xtick_3"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_3"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g87"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="470.61597"
+                 y="336.9567"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use85"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_3"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="470.61597"
+               y="351.09924"
+               id="text90">Task 1</text>
+          </g>
+        </g>
+        <g
+           id="xtick_4"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_4"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g96"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="628.04059"
+                 y="336.9567"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use94"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_4"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="628.04059"
+               y="351.09924"
+               id="text99">Post-task 1</text>
+          </g>
+        </g>
+        <g
+           id="xtick_5"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_5"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g105"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="785.46521"
+                 y="336.9567"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use103"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_5"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="785.46521"
+               y="351.09924"
+               id="text108">Task 2</text>
+          </g>
+        </g>
+        <g
+           id="xtick_6"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_6"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g114"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="942.88983"
+                 y="336.9567"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use112"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_6"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="942.88983"
+               y="351.09924"
+               id="text117">Close</text>
+          </g>
+        </g>
+      </g>
+      <g
+         id="matplotlib.axis_2"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <g
+           id="ytick_1"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_7"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,308.18835 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path122"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_8"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <defs
+               id="defs126">
+              <path
+                 id="ma970db477b"
+                 d="M 0,0 H -3.5"
+                 style="stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0" />
+            </defs>
+            <g
+               id="g130"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="308.18835"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use128"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_7"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="312.36749"
+               id="text133">−3</text>
+          </g>
+        </g>
+        <g
+           id="ytick_2"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_9"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,273.68162 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path137"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_10"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g142"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="273.68161"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use140"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_8"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="277.86075"
+               id="text145">−2</text>
+          </g>
+        </g>
+        <g
+           id="ytick_3"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_11"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,239.17489 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path149"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_12"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g154"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="239.1749"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use152"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_9"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="243.35403"
+               id="text157">−1</text>
+          </g>
+        </g>
+        <g
+           id="ytick_4"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_13"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,204.66816 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path161"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_14"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g166"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="204.66817"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use164"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_10"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="208.84731"
+               id="text169">0</text>
+          </g>
+        </g>
+        <g
+           id="ytick_5"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_15"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,170.16143 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path173"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_16"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g178"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="170.16144"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use176"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_11"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="174.34058"
+               id="text181">1</text>
+          </g>
+        </g>
+        <g
+           id="ytick_6"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_17"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,135.6547 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path185"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_18"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g190"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="135.65471"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use188"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_12"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="139.83385"
+               id="text193">2</text>
+          </g>
+        </g>
+        <g
+           id="ytick_7"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_19"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,101.14798 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path197"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_20"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g202"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="101.14798"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use200"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_13"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="105.32712"
+               id="text205">3</text>
+          </g>
+        </g>
+        <g
+           id="ytick_8"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_21"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <path
+               d="M 116.41059,66.641249 H 982.24598"
+               clip-path="url(#pd508ac02de)"
+               style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:round"
+               id="path209"
+               inkscape:connector-curvature="0" />
+          </g>
+          <g
+             id="line2d_22"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g214"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="66.641251"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use212"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_14"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:11px;font-family:'DejaVu Sans';text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="70.820389"
+               id="text217">4</text>
+          </g>
+        </g>
+        <g
+           id="text_15"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12.5px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:center;writing-mode:lr-tb;text-anchor:middle;stroke-linecap:butt;stroke-linejoin:round"
+             x="86.594582"
+             y="192.88553"
+             transform="rotate(-90,86.594578,192.88552)"
+             id="text221">Standardized mean</text>
+        </g>
+      </g>
+      <g
+         id="line2d_23"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 155.76675,209.31175 313.19136,246.0296 470.61598,216.46671 628.0406,235.2944 785.46521,145.87817 942.88983,175.02834"
+           clip-path="url(#pd508ac02de)"
+           style="fill:none;stroke:#be185d;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+           id="path225"
+           inkscape:connector-curvature="0" />
+        <defs
+           id="defs228">
+          <path
+             id="m3327776314"
+             d="M 0,2.2 C 0.583447,2.2 1.143076,1.968194 1.555635,1.555635 1.968194,1.143076 2.2,0.583447 2.2,0 2.2,-0.583447 1.968194,-1.143076 1.555635,-1.555635 1.143076,-1.968194 0.583447,-2.2 0,-2.2 c -0.583447,0 -1.143076,0.231806 -1.555635,0.644365 C -1.968194,-1.143076 -2.2,-0.583447 -2.2,0 c 0,0.583447 0.231806,1.143076 0.644365,1.555635 C -1.143076,1.968194 -0.583447,2.2 0,2.2 Z"
+             style="stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g242"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#m3327776314"
+             x="155.76675"
+             y="209.31175"
+             style="fill:#be185d;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use230"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3327776314"
+             x="313.19138"
+             y="246.0296"
+             style="fill:#be185d;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use232"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3327776314"
+             x="470.61597"
+             y="216.46671"
+             style="fill:#be185d;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use234"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3327776314"
+             x="628.04059"
+             y="235.2944"
+             style="fill:#be185d;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use236"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3327776314"
+             x="785.46521"
+             y="145.87817"
+             style="fill:#be185d;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use238"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3327776314"
+             x="942.88983"
+             y="175.02834"
+             style="fill:#be185d;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use240"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="line2d_24"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="m 155.76675,197.3389 157.42461,45.56362 157.42462,8.34021 157.42462,-41.25207 157.42461,-45.48207 157.42462,-2.48302"
+           clip-path="url(#pd508ac02de)"
+           style="fill:none;stroke:#c026d3;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+           id="path245"
+           inkscape:connector-curvature="0" />
+        <defs
+           id="defs248">
+          <path
+             id="m4033d0d331"
+             d="M 0,2.2 C 0.583447,2.2 1.143076,1.968194 1.555635,1.555635 1.968194,1.143076 2.2,0.583447 2.2,0 2.2,-0.583447 1.968194,-1.143076 1.555635,-1.555635 1.143076,-1.968194 0.583447,-2.2 0,-2.2 c -0.583447,0 -1.143076,0.231806 -1.555635,0.644365 C -1.968194,-1.143076 -2.2,-0.583447 -2.2,0 c 0,0.583447 0.231806,1.143076 0.644365,1.555635 C -1.143076,1.968194 -0.583447,2.2 0,2.2 Z"
+             style="stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g262"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#m4033d0d331"
+             x="155.76675"
+             y="197.3389"
+             style="fill:#c026d3;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+             id="use250"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m4033d0d331"
+             x="313.19138"
+             y="242.90251"
+             style="fill:#c026d3;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+             id="use252"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m4033d0d331"
+             x="470.61597"
+             y="251.24274"
+             style="fill:#c026d3;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+             id="use254"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m4033d0d331"
+             x="628.04059"
+             y="209.99066"
+             style="fill:#c026d3;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+             id="use256"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m4033d0d331"
+             x="785.46521"
+             y="164.50859"
+             style="fill:#c026d3;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+             id="use258"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m4033d0d331"
+             x="942.88983"
+             y="162.02557"
+             style="fill:#c026d3;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+             id="use260"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="line2d_25"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="m 155.76675,213.53894 157.42461,33.90829 157.42462,-0.49228 157.42462,-91.85372 157.42461,29.13683 157.42462,-3.5095"
+           clip-path="url(#pd508ac02de)"
+           style="fill:none;stroke:#db2777;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+           id="path265"
+           inkscape:connector-curvature="0" />
+        <defs
+           id="defs268">
+          <path
+             id="m27ba91e330"
+             d="M 0,2.2 C 0.583447,2.2 1.143076,1.968194 1.555635,1.555635 1.968194,1.143076 2.2,0.583447 2.2,0 2.2,-0.583447 1.968194,-1.143076 1.555635,-1.555635 1.143076,-1.968194 0.583447,-2.2 0,-2.2 c -0.583447,0 -1.143076,0.231806 -1.555635,0.644365 C -1.968194,-1.143076 -2.2,-0.583447 -2.2,0 c 0,0.583447 0.231806,1.143076 0.644365,1.555635 C -1.143076,1.968194 -0.583447,2.2 0,2.2 Z"
+             style="stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g282"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#m27ba91e330"
+             x="155.76675"
+             y="213.53894"
+             style="fill:#db2777;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+             id="use270"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m27ba91e330"
+             x="313.19138"
+             y="247.44722"
+             style="fill:#db2777;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+             id="use272"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m27ba91e330"
+             x="470.61597"
+             y="246.95496"
+             style="fill:#db2777;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+             id="use274"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m27ba91e330"
+             x="628.04059"
+             y="155.10123"
+             style="fill:#db2777;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+             id="use276"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m27ba91e330"
+             x="785.46521"
+             y="184.23805"
+             style="fill:#db2777;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+             id="use278"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m27ba91e330"
+             x="942.88983"
+             y="180.72856"
+             style="fill:#db2777;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+             id="use280"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="line2d_26"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="m 155.76675,223.97815 157.42461,38.08347 157.42462,-47.43593 157.42462,-40.07993 157.42461,22.74073 157.42462,-41.77522"
+           clip-path="url(#pd508ac02de)"
+           style="fill:none;stroke:#15803d;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+           id="path285"
+           inkscape:connector-curvature="0" />
+        <defs
+           id="defs288">
+          <path
+             id="m1bd7addc2b"
+             d="M 0,2.2 C 0.583447,2.2 1.143076,1.968194 1.555635,1.555635 1.968194,1.143076 2.2,0.583447 2.2,0 2.2,-0.583447 1.968194,-1.143076 1.555635,-1.555635 1.143076,-1.968194 0.583447,-2.2 0,-2.2 c -0.583447,0 -1.143076,0.231806 -1.555635,0.644365 C -1.968194,-1.143076 -2.2,-0.583447 -2.2,0 c 0,0.583447 0.231806,1.143076 0.644365,1.555635 C -1.143076,1.968194 -0.583447,2.2 0,2.2 Z"
+             style="stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g302"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#m1bd7addc2b"
+             x="155.76675"
+             y="223.97815"
+             style="fill:#15803d;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use290"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m1bd7addc2b"
+             x="313.19138"
+             y="262.06161"
+             style="fill:#15803d;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use292"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m1bd7addc2b"
+             x="470.61597"
+             y="214.62569"
+             style="fill:#15803d;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use294"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m1bd7addc2b"
+             x="628.04059"
+             y="174.54576"
+             style="fill:#15803d;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use296"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m1bd7addc2b"
+             x="785.46521"
+             y="197.28648"
+             style="fill:#15803d;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use298"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m1bd7addc2b"
+             x="942.88983"
+             y="155.51126"
+             style="fill:#15803d;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+             id="use300"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="line2d_27"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="m 155.76675,151.77953 157.42461,31.1523 157.42462,29.34972 157.42462,49.87283 157.42461,-67.99796 157.42462,30.54884"
+           clip-path="url(#pd508ac02de)"
+           style="fill:none;stroke:#22c55e;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+           id="path305"
+           inkscape:connector-curvature="0" />
+        <defs
+           id="defs308">
+          <path
+             id="mfb50f69cc2"
+             d="M 0,2.2 C 0.583447,2.2 1.143076,1.968194 1.555635,1.555635 1.968194,1.143076 2.2,0.583447 2.2,0 2.2,-0.583447 1.968194,-1.143076 1.555635,-1.555635 1.143076,-1.968194 0.583447,-2.2 0,-2.2 c -0.583447,0 -1.143076,0.231806 -1.555635,0.644365 C -1.968194,-1.143076 -2.2,-0.583447 -2.2,0 c 0,0.583447 0.231806,1.143076 0.644365,1.555635 C -1.143076,1.968194 -0.583447,2.2 0,2.2 Z"
+             style="stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g322"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#mfb50f69cc2"
+             x="155.76675"
+             y="151.77954"
+             style="fill:#22c55e;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+             id="use310"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#mfb50f69cc2"
+             x="313.19138"
+             y="182.93182"
+             style="fill:#22c55e;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+             id="use312"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#mfb50f69cc2"
+             x="470.61597"
+             y="212.28156"
+             style="fill:#22c55e;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+             id="use314"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#mfb50f69cc2"
+             x="628.04059"
+             y="262.15439"
+             style="fill:#22c55e;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+             id="use316"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#mfb50f69cc2"
+             x="785.46521"
+             y="194.15642"
+             style="fill:#22c55e;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+             id="use318"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#mfb50f69cc2"
+             x="942.88983"
+             y="224.70526"
+             style="fill:#22c55e;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+             id="use320"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="line2d_28"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="m 155.76675,139.31518 157.42461,41.20577 157.42462,46.60991 157.42462,9.23578 157.42461,-22.87196 157.42462,17.68597"
+           clip-path="url(#pd508ac02de)"
+           style="fill:none;stroke:#4ade80;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+           id="path325"
+           inkscape:connector-curvature="0" />
+        <defs
+           id="defs328">
+          <path
+             id="m3a4b611954"
+             d="M 0,2.2 C 0.583447,2.2 1.143076,1.968194 1.555635,1.555635 1.968194,1.143076 2.2,0.583447 2.2,0 2.2,-0.583447 1.968194,-1.143076 1.555635,-1.555635 1.143076,-1.968194 0.583447,-2.2 0,-2.2 c -0.583447,0 -1.143076,0.231806 -1.555635,0.644365 C -1.968194,-1.143076 -2.2,-0.583447 -2.2,0 c 0,0.583447 0.231806,1.143076 0.644365,1.555635 C -1.143076,1.968194 -0.583447,2.2 0,2.2 Z"
+             style="stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+             inkscape:connector-curvature="0" />
+        </defs>
+        <g
+           clip-path="url(#pd508ac02de)"
+           id="g342"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <use
+             xlink:href="#m3a4b611954"
+             x="155.76675"
+             y="139.31519"
+             style="fill:#4ade80;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+             id="use330"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3a4b611954"
+             x="313.19138"
+             y="180.52095"
+             style="fill:#4ade80;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+             id="use332"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3a4b611954"
+             x="470.61597"
+             y="227.13086"
+             style="fill:#4ade80;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+             id="use334"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3a4b611954"
+             x="628.04059"
+             y="236.36664"
+             style="fill:#4ade80;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+             id="use336"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3a4b611954"
+             x="785.46521"
+             y="213.49467"
+             style="fill:#4ade80;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+             id="use338"
+             width="100%"
+             height="100%" />
+          <use
+             xlink:href="#m3a4b611954"
+             x="942.88983"
+             y="231.18065"
+             style="fill:#4ade80;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+             id="use340"
+             width="100%"
+             height="100%" />
+        </g>
+      </g>
+      <g
+         id="line2d_29"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,204.66816 H 982.24598"
+           clip-path="url(#pd508ac02de)"
+           style="fill:none;stroke:#e5e7eb;stroke-linecap:square;stroke-linejoin:round"
+           id="path345"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="patch_3"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,336.9567 V 48.814342"
+           style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:miter"
+           id="path348"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="patch_4"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,336.9567 H 982.24598"
+           style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:miter"
+           id="path351"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="text_16"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-weight:700;font-size:17px;font-family:'DejaVu Sans';text-anchor:end;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="86.106354"
+           y="38.075314"
+           id="text354">A</text>
+      </g>
+      <g
+         id="text_17"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:14px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#000000;stroke-linecap:butt;stroke-linejoin:round"
+           x="116.41059"
+           y="42.814342"
+           id="text357">Observed facial and gesture dynamics</text>
+      </g>
+      <g
+         id="legend_1"
+         style="stroke-linecap:butt;stroke-linejoin:round"
+         transform="translate(265.5,-28.5)">
+        <g
+           id="line2d_30"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <path
+             d="m 381.96673,66.103814 h 7.92 7.92"
+             style="fill:none;stroke:#be185d;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+             id="path360"
+             inkscape:connector-curvature="0" />
+          <g
+             id="g364"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <use
+               xlink:href="#m3327776314"
+               x="389.88672"
+               y="66.103813"
+               style="fill:#be185d;stroke:#be185d;stroke-linecap:butt;stroke-linejoin:round"
+               id="use362"
+               width="100%"
+               height="100%" />
+          </g>
+        </g>
+        <g
+           id="text_18"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-size:8.80000019px;font-family:'DejaVu Sans';text-anchor:start;stroke-linecap:butt;stroke-linejoin:round"
+             x="401.32672"
+             y="69.183815"
+             id="text367">Facial movement</text>
+        </g>
+        <g
+           id="line2d_31"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <path
+             d="m 381.96673,79.020564 h 7.92 7.92"
+             style="fill:none;stroke:#c026d3;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+             id="path370"
+             inkscape:connector-curvature="0" />
+          <g
+             id="g374"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <use
+               xlink:href="#m4033d0d331"
+               x="389.88672"
+               y="79.020561"
+               style="fill:#c026d3;stroke:#c026d3;stroke-linecap:butt;stroke-linejoin:round"
+               id="use372"
+               width="100%"
+               height="100%" />
+          </g>
+        </g>
+        <g
+           id="text_19"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-size:8.80000019px;font-family:'DejaVu Sans';text-anchor:start;stroke-linecap:butt;stroke-linejoin:round"
+             x="401.32672"
+             y="82.100563"
+             id="text377">Mouth-opening proxy</text>
+        </g>
+        <g
+           id="line2d_32"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <path
+             d="m 503.06848,66.103814 h 7.92 7.92"
+             style="fill:none;stroke:#db2777;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+             id="path380"
+             inkscape:connector-curvature="0" />
+          <g
+             id="g384"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <use
+               xlink:href="#m27ba91e330"
+               x="510.98846"
+               y="66.103813"
+               style="fill:#db2777;stroke:#db2777;stroke-linecap:butt;stroke-linejoin:round"
+               id="use382"
+               width="100%"
+               height="100%" />
+          </g>
+        </g>
+        <g
+           id="text_20"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-size:8.80000019px;font-family:'DejaVu Sans';text-anchor:start;stroke-linecap:butt;stroke-linejoin:round"
+             x="522.42847"
+             y="69.183815"
+             id="text387">Eye-opening proxy</text>
+        </g>
+        <g
+           id="line2d_33"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <path
+             d="m 503.06848,79.020564 h 7.92 7.92"
+             style="fill:none;stroke:#15803d;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+             id="path390"
+             inkscape:connector-curvature="0" />
+          <g
+             id="g394"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <use
+               xlink:href="#m1bd7addc2b"
+               x="510.98846"
+               y="79.020561"
+               style="fill:#15803d;stroke:#15803d;stroke-linecap:butt;stroke-linejoin:round"
+               id="use392"
+               width="100%"
+               height="100%" />
+          </g>
+        </g>
+        <g
+           id="text_21"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-size:8.80000019px;font-family:'DejaVu Sans';text-anchor:start;stroke-linecap:butt;stroke-linejoin:round"
+             x="522.42847"
+             y="82.100563"
+             id="text397">Hand tracking</text>
+        </g>
+        <g
+           id="line2d_34"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <path
+             d="m 612.77285,66.103814 h 7.92 7.92"
+             style="fill:none;stroke:#22c55e;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+             id="path400"
+             inkscape:connector-curvature="0" />
+          <g
+             id="g404"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <use
+               xlink:href="#mfb50f69cc2"
+               x="620.69287"
+               y="66.103813"
+               style="fill:#22c55e;stroke:#22c55e;stroke-linecap:butt;stroke-linejoin:round"
+               id="use402"
+               width="100%"
+               height="100%" />
+          </g>
+        </g>
+        <g
+           id="text_22"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-size:8.80000019px;font-family:'DejaVu Sans';text-anchor:start;stroke-linecap:butt;stroke-linejoin:round"
+             x="632.13287"
+             y="69.183815"
+             id="text407">Both-hand tracking</text>
+        </g>
+        <g
+           id="line2d_35"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <path
+             d="m 612.77285,79.020564 h 7.92 7.92"
+             style="fill:none;stroke:#4ade80;stroke-width:2.20000005;stroke-linecap:square;stroke-linejoin:round"
+             id="path410"
+             inkscape:connector-curvature="0" />
+          <g
+             id="g414"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <use
+               xlink:href="#m3a4b611954"
+               x="620.69287"
+               y="79.020561"
+               style="fill:#4ade80;stroke:#4ade80;stroke-linecap:butt;stroke-linejoin:round"
+               id="use412"
+               width="100%"
+               height="100%" />
+          </g>
+        </g>
+        <g
+           id="text_23"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-size:8.80000019px;font-family:'DejaVu Sans';text-anchor:start;stroke-linecap:butt;stroke-linejoin:round"
+             x="632.13287"
+             y="82.100563"
+             id="text417">Gesture activity</text>
+        </g>
+      </g>
+    </g>
+    <g
+       id="axes_2"
+       style="stroke-linecap:butt;stroke-linejoin:round">
+      <g
+         id="patch_5"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,727.2014 H 982.24598 V 395.83768 H 116.41059 Z"
+           style="fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round"
+           id="path422"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         clip-path="url(#pdacfe2084c)"
+         id="g426"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <image
+           xlink:href="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAADhgAAAVlCAYAAABXhSdGAABaH0lEQVR4nOzdsW4OUByHYR9tg1SQdGHvILExcRkWk9HsCli6uBR3wNJLQGyWRiJ0/AxC0oS6icpJ/u/zXMFvPMN5z9m8/7o9vwQAwIW6sXd59QQAgHFOf56tngAAMNK9g2urJwAAjHP79OPqCQAA4xxvDldPAAAYyc13AAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQtHP07vPqDQAA47x8+2r1BACAcd48fb16AgDASE+Onq+eAAAwzv1nj1ZPAAAY58vjF6snAACM5AdDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQtPn07cf56hEAANNc3/WOAwDARTvZ/l49AQBgpAd39ldPAAAY5+b3D6snAACMc7w5XD0BAGAkN98BAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACNo5+/N39QYAgHFuXb2yegIAwDgn21+rJwAAjPTw7v7qCQAA8+zurV4AADDOwZ4zFgDA/+AHQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAD4x94dm1YZhmEYJpyAlkmRygmsNAtkC5sUrmDvBA5g6w6WVhkghKQPWCRiKUewsBDPnxUshBe++7omeBa4eQAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAEHX26ftimRwAArObyx5fpCQAAy9mdvZieAACwpD+P99MTAACW8+z1xfQEAIDl/P3+dXoCAMCSPBgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAEHR0+22/TY8AAFjNy9Pd9AQAgOX8/Ph+egIAwJJOzl9NTwAAWM7+5m56AgDAck7ffZieAACwJA+GAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAg6Pj5scYQAOB/+73tpicAACzn7M3b6QkAAEv6dfV5egIAwHK2w2F6AgAAAAD8E3UhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAE/t3TENQlEURMEGC8jABwaQQIIDDNBRIQIH9L/CBR0CsICMm7wzo2ANnCwAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAgnb37TO9AQBgOdftNj0BAGA5r8tjegIAwJLe5+f0BACA5ZwO++kJAADL+R5/0xMAAJbkwRAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAIIEhAAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAAAAEECQwAAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAACCBIYAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIAggSEAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAAAQQJDAAAAAAAAAAAAAAAAAAgSGAIAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAAAAIIEhgAAAAAAAAAAAAAAAAAQJDAEAAAAAAAAAAAAAAAAgCCBIQAAAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAIEhgCAAAAAAAAAAAAAAAAABBAkMAAAAAAAAAAAAAAAAACBIYAgAAAAAAAAAAAAAAAECQwBAAAAAAAAAAAAAAAAAAggSGAAAAAAAAAAAAAAAAABAkMAQAAAAAAAAAAAAAAACAoD/0JlR2uVpmGQAAAABJRU5ErkJggg=="
+           id="image6c3267a9d8"
+           transform="matrix(1,0,0,-1,0,331.44)"
+           x="116.41059"
+           y="-395.76138"
+           width="865.91998"
+           height="331.44"
+           style="stroke-linecap:butt;stroke-linejoin:round" />
+      </g>
+      <g
+         id="matplotlib.axis_3"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <g
+           id="xtick_7"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_36"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g430"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="188.56354"
+                 y="727.20142"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use428"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_24"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10.0000003px;font-family:'DejaVu Sans';text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+               x="188.56354"
+               y="741.7998"
+               id="text433">P3→P4</text>
+          </g>
+        </g>
+        <g
+           id="xtick_8"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_37"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g439"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="332.86945"
+                 y="727.20142"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use437"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_25"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10.0000003px;font-family:'DejaVu Sans';text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+               x="332.86945"
+               y="741.7998"
+               id="text442">P4→P5</text>
+          </g>
+        </g>
+        <g
+           id="xtick_9"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_38"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g448"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="477.17535"
+                 y="727.20142"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use446"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_26"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10.0000003px;font-family:'DejaVu Sans';text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+               x="477.17535"
+               y="741.7998"
+               id="text451">P5→P6</text>
+          </g>
+        </g>
+        <g
+           id="xtick_10"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_39"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g457"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="621.48126"
+                 y="727.20142"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use455"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_27"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10.0000003px;font-family:'DejaVu Sans';text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+               x="621.48126"
+               y="741.7998"
+               id="text460">P4→P7</text>
+          </g>
+        </g>
+        <g
+           id="xtick_11"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_40"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g466"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="765.78711"
+                 y="727.20142"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use464"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_28"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10.0000003px;font-family:'DejaVu Sans';text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+               x="765.78711"
+               y="741.7998"
+               id="text469">P5→P7</text>
+          </g>
+        </g>
+        <g
+           id="xtick_12"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_41"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g475"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#m3b8ee7ed3f"
+                 x="910.09302"
+                 y="727.20142"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use473"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_29"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10.0000003px;font-family:'DejaVu Sans';text-anchor:middle;fill:#667085;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+               x="910.09302"
+               y="741.7998"
+               id="text478">P7→P8</text>
+          </g>
+        </g>
+      </g>
+      <g
+         id="matplotlib.axis_4"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <g
+           id="ytick_9"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_42"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g485"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="416.54791"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use483"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_30"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="420.11917"
+               id="text488">Facial movement</text>
+          </g>
+        </g>
+        <g
+           id="ytick_10"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_43"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g494"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="457.96838"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use492"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_31"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="461.53964"
+               id="text497">Mouth-opening proxy</text>
+          </g>
+        </g>
+        <g
+           id="ytick_11"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_44"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g503"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="499.38885"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use501"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_32"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="502.96011"
+               id="text506">Eye-opening proxy</text>
+          </g>
+        </g>
+        <g
+           id="ytick_12"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_45"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g512"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="540.80933"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use510"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_33"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="544.38055"
+               id="text515">Hand tracking</text>
+          </g>
+        </g>
+        <g
+           id="ytick_13"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_46"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g521"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="582.2298"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use519"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_34"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="585.80103"
+               id="text524">Both-hand tracking</text>
+          </g>
+        </g>
+        <g
+           id="ytick_14"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_47"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g530"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="623.65021"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use528"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_35"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="627.2215"
+               id="text533">Hand movement</text>
+          </g>
+        </g>
+        <g
+           id="ytick_15"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_48"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g539"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="665.07068"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use537"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_36"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="668.64197"
+               id="text542">Upper-body movement</text>
+          </g>
+        </g>
+        <g
+           id="ytick_16"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_49"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g548"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#ma970db477b"
+                 x="116.41059"
+                 y="706.49115"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use546"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_37"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.39999962px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:end;writing-mode:lr-tb;text-anchor:end;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="109.41059"
+               y="710.06244"
+               id="text551">Gesture activity</text>
+          </g>
+        </g>
+      </g>
+      <g
+         id="patch_6"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,727.2014 V 395.83768"
+           style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:miter"
+           id="path556"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="patch_7"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 982.24598,727.2014 V 395.83768"
+           style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:miter"
+           id="path559"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="patch_8"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,727.2014 H 982.24598"
+           style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:miter"
+           id="path562"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="patch_9"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="M 116.41059,395.83768 H 982.24598"
+           style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:miter"
+           id="path565"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         id="text_38"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="418.64505"
+           id="text568">-0.67</text>
+      </g>
+      <g
+         id="text_39"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="418.64505"
+           id="text571">0.75</text>
+      </g>
+      <g
+         id="text_40"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="418.64505"
+           id="text574">-0.45</text>
+      </g>
+      <g
+         id="text_41"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-weight:normal;font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="418.64505"
+           id="text577">1.29</text>
+      </g>
+      <g
+         id="text_42"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="418.64505"
+           id="text580">0.96</text>
+      </g>
+      <g
+         id="text_43"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="418.64505"
+           id="text583">-0.46</text>
+      </g>
+      <g
+         id="text_44"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="460.06549"
+           id="text586">-0.22</text>
+      </g>
+      <g
+         id="text_45"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="460.06549"
+           id="text589">-0.05</text>
+      </g>
+      <g
+         id="text_46"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="460.06549"
+           id="text592">0.24</text>
+      </g>
+      <g
+         id="text_47"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="460.06549"
+           id="text595">0.55</text>
+      </g>
+      <g
+         id="text_48"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="460.06549"
+           id="text598">0.64</text>
+      </g>
+      <g
+         id="text_49"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="460.06549"
+           id="text601">0.02</text>
+      </g>
+      <g
+         id="text_50"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="501.48596"
+           id="text604">-0.27</text>
+      </g>
+      <g
+         id="text_51"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="501.48596"
+           id="text607">0.02</text>
+      </g>
+      <g
+         id="text_52"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="501.48596"
+           id="text610">0.62</text>
+      </g>
+      <g
+         id="text_53"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="501.48596"
+           id="text613">0.42</text>
+      </g>
+      <g
+         id="text_54"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="501.48596"
+           id="text616">0.63</text>
+      </g>
+      <g
+         id="text_55"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="501.48596"
+           id="text619">0.03</text>
+      </g>
+      <g
+         id="text_56"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="542.90643"
+           id="text622">-0.47</text>
+      </g>
+      <g
+         id="text_57"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="542.90643"
+           id="text625">0.43</text>
+      </g>
+      <g
+         id="text_58"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="542.90643"
+           id="text628">0.33</text>
+      </g>
+      <g
+         id="text_59"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="542.90643"
+           id="text631">0.47</text>
+      </g>
+      <g
+         id="text_60"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="542.90643"
+           id="text634">0.23</text>
+      </g>
+      <g
+         id="text_61"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="542.90643"
+           id="text637">0.36</text>
+      </g>
+      <g
+         id="text_62"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="584.3269"
+           id="text640">-0.28</text>
+      </g>
+      <g
+         id="text_63"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="584.3269"
+           id="text643">-0.14</text>
+      </g>
+      <g
+         id="text_64"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="584.3269"
+           id="text646">-0.49</text>
+      </g>
+      <g
+         id="text_65"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="584.3269"
+           id="text649">-0.05</text>
+      </g>
+      <g
+         id="text_66"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="584.3269"
+           id="text652">0.24</text>
+      </g>
+      <g
+         id="text_67"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="584.3269"
+           id="text655">-0.27</text>
+      </g>
+      <g
+         id="text_68"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="625.74738"
+           id="text658">-0.25</text>
+      </g>
+      <g
+         id="text_69"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="625.74738"
+           id="text661">-0.17</text>
+      </g>
+      <g
+         id="text_70"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="625.74738"
+           id="text664">-0.34</text>
+      </g>
+      <g
+         id="text_71"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="625.74738"
+           id="text667">-0.06</text>
+      </g>
+      <g
+         id="text_72"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="625.74738"
+           id="text670">0.27</text>
+      </g>
+      <g
+         id="text_73"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="625.74738"
+           id="text673">-0.35</text>
+      </g>
+      <g
+         id="text_74"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="667.16785"
+           id="text676">-0.72</text>
+      </g>
+      <g
+         id="text_75"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="667.16785"
+           id="text679">0.81</text>
+      </g>
+      <g
+         id="text_76"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="667.16785"
+           id="text682">-0.64</text>
+      </g>
+      <g
+         id="text_77"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="667.16785"
+           id="text685">0.95</text>
+      </g>
+      <g
+         id="text_78"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="667.16785"
+           id="text688">0.60</text>
+      </g>
+      <g
+         id="text_79"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="667.16785"
+           id="text691">-0.48</text>
+      </g>
+      <g
+         id="text_80"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="188.56354"
+           y="708.58832"
+           id="text694">-0.27</text>
+      </g>
+      <g
+         id="text_81"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="332.86945"
+           y="708.58832"
+           id="text697">-0.18</text>
+      </g>
+      <g
+         id="text_82"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="477.17535"
+           y="708.58832"
+           id="text700">-0.31</text>
+      </g>
+      <g
+         id="text_83"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="621.48126"
+           y="708.58832"
+           id="text703">-0.08</text>
+      </g>
+      <g
+         id="text_84"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="765.78711"
+           y="708.58832"
+           id="text706">0.27</text>
+      </g>
+      <g
+         id="text_85"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:9.00000027px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round;-inkscape-font-specification:'DejaVu Sans, Normal';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal;text-align:center;writing-mode:lr;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;"
+           x="910.09302"
+           y="708.58832"
+           id="text709">-0.35</text>
+      </g>
+      <g
+         id="text_86"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-weight:700;font-size:17px;font-family:'DejaVu Sans';text-anchor:end;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="86.106354"
+           y="384.01813"
+           id="text712">B</text>
+      </g>
+      <g
+         id="text_87"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:14px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-linecap:butt;stroke-linejoin:round"
+           x="116.41059"
+           y="389.83768"
+           id="text715">Effect map for observed behavior</text>
+      </g>
+      <g
+         id="text_88"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="669.10217"
+           y="404.67276"
+           id="text718">●</text>
+      </g>
+      <g
+         id="text_89"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="813.40808"
+           y="404.67276"
+           id="text721">●</text>
+      </g>
+      <g
+         id="text_90"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="669.10217"
+           y="653.19556"
+           id="text724">●</text>
+      </g>
+      <g
+         id="text_91"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="380.49039"
+           y="653.19556"
+           id="text727">●</text>
+      </g>
+      <g
+         id="text_92"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="380.49039"
+           y="404.67276"
+           id="text730">●</text>
+      </g>
+      <g
+         id="text_93"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="236.18449"
+           y="653.19556"
+           id="text733">●</text>
+      </g>
+      <g
+         id="text_94"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="236.18449"
+           y="404.67276"
+           id="text736">●</text>
+      </g>
+      <g
+         id="text_95"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="813.40808"
+           y="446.09323"
+           id="text739">●</text>
+      </g>
+      <g
+         id="text_96"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="524.79626"
+           y="653.19556"
+           id="text742">●</text>
+      </g>
+      <g
+         id="text_97"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="813.40808"
+           y="487.51367"
+           id="text745">●</text>
+      </g>
+      <g
+         id="text_98"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="524.79626"
+           y="487.51367"
+           id="text748">●</text>
+      </g>
+      <g
+         id="text_99"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="813.40808"
+           y="653.19556"
+           id="text751">●</text>
+      </g>
+      <g
+         id="text_100"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="669.10217"
+           y="446.09323"
+           id="text754">●</text>
+      </g>
+      <g
+         id="text_101"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="524.79626"
+           y="570.35461"
+           id="text757">●</text>
+      </g>
+      <g
+         id="text_102"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="957.71399"
+           y="653.19556"
+           id="text760">●</text>
+      </g>
+      <g
+         id="text_103"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="669.10217"
+           y="528.93414"
+           id="text763">●</text>
+      </g>
+      <g
+         id="text_104"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="236.18449"
+           y="528.93414"
+           id="text766">●</text>
+      </g>
+      <g
+         id="text_105"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="957.71399"
+           y="404.67276"
+           id="text769">●</text>
+      </g>
+      <g
+         id="text_106"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="524.79626"
+           y="404.67276"
+           id="text772">●</text>
+      </g>
+      <g
+         id="text_107"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <text
+           style="font-size:6.5px;font-family:'DejaVu Sans';text-anchor:middle;fill:#111827;stroke-linecap:butt;stroke-linejoin:round"
+           x="524.79626"
+           y="528.93414"
+           id="text775">●</text>
+      </g>
+    </g>
+    <g
+       id="axes_3"
+       style="stroke-linecap:butt;stroke-linejoin:round">
+      <g
+         id="patch_10"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="m 999.56269,704.00594 h 14.24861 v -284.9728 h -14.24861 z"
+           style="fill:#ffffff;stroke-linecap:butt;stroke-linejoin:round"
+           id="path779"
+           inkscape:connector-curvature="0" />
+      </g>
+      <image
+         xlink:href="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAADsAAASjCAYAAADAX0KOAAAHG0lEQVR4nO3dgY3DNhQFQUtm+klL6b+Gs9KFDczbqcALgcQnLd9d//z73/Macf/6A3xTsapz3e9ff4avmXqyxaqmYtugVMWqpmLboFTFqlqzqmJVU7HnerdBkYpVnbuhwlSsaiq2U4+qWNVUbBuUqljVue6d3p3SV7GuqdiGClWxqqnYNihVsarWrKpY1VRsL5CoilVNxTZBqYpVtWZVxaqmYnsFV1WsqqFCVaxqKrYNSlWsaiq2DUpVrKo1qypWNRXbBqUqVjUV2xtuqmJVDRWqYlVTsW1QqmJVU7FtUKpiVee+r19/hq+ZerLFqqZiz9UGZSpWNRV7rqsNilSsqlOPqljVVGynHlWxqtasqljVVOy5u6kwFauaim2CUhWras2qilVNxfZdj6pY1VTsuYZyh1KLdfXSl6pY1VRspx5Vsaqp2O6NVcWqWrOqYlVTsb3hpipW1VChKlY1FdsGpSpWNRXbdz2qYlW9QKIqVjUV21upqmJVU7GdelTFqrpKVRWrmortWkZVrGoqtlOPqlhVpx5Vsaqp2PNugzIVq2rNqopVTcW2QamKVU3FtkGpilW1ZlXFqqZiz2mDMhWrmoptglIVq2rNqopVTcWe973Tu1P6KtY1FdsEpSpW1ZpVFauaim2DUhWrOu9+4G8qVjUV21ChKlY1FdsGpSpW1VupqmJVU7ENFapiVVOxbVCqYlWtWVWxqqnYNihVsaqp2DYoVbGq1qyqWNVUbBuUqljVVGwblKpYVWtWVaxqKrYNSlWsqh8Lq4pVTcWeuw3KVKxqKva8d/anrSdbrOrc3VSYilVNxXYtoypWNRXbtYyqWFU3FapiVVOxXcuoilVNxXbqURWr6tSjKlY1FdtQoSpW1U9dVMWqpmIbKlTFqqZiu5ZRFatqqFAVq5qK7VpGVaxqKnbpn5RuPdliVf0WT1Wsaiq2axlVsaqp2PMeyh1KLdbVUKEqVjUV27WMqlhVQ4WqWNVUbDcVqmJVU7FNUKpiVWdoyW492WJVU7Hnfu3sUFNPtljVVGwTlKpYVT91URWrmoptqFAVq5qK7VpGVayqoUJVrGoqtmsZVbGqM7Rkt55ssaqp2N5KVRWrmortWkZVrOos1S61Fsuaij3X0FQx9WSLVU3F9l2PqlhVNxWqYlVTsV3LqIpVTcV2LaMqVtVNhapY1VRsr+CqilVNxTZBqYpVdVOhKlY1FdtQoSpW1U2FqljVVGw/FlYVq5qK7RVcVbGqcz3Prz/D10w92WJVU7Hn9Xx+/Rm+ZurJFquaij1XG5SpWFVDhapY1VTseXUtYypWNRXbBKUqVtVNhapY1VRsQ4WqWFVrVlWsaiq2DUpVrGoq9rw+bVCkYlVdpaqKVU3FdupRFauaiu0NN1WxqoYKVbGqqdiuZVTFqqZim6BUxapas6piVVOxbVCqYlXdVKiKVU3F9laqqljVVGwvkKiKVXVToSpWNRXbtYyqWNVUbBOUqlhVa1ZVrGoq9rw+f7/+DF8z9WSLVU3Fnqcvo03FqhoqVMWqpmLboFTFqs7z15olFauaiu21eVWxqqnYTj2qYlXnac2ailVNxXbqURWrmoptglIVq+qmQlWsaiq2U4+qWNVUbG/LqIpVdepRFauaim2DUhWrmortx8KqYlUNFapiVVOxbVCqYlUdBFTFqqZiGypUxaqmYtugVMWqeulLVaxqKrbX5lXFqqZiO/WoilX1A39Vsaqp2L6MVhWrmoo9z18bFKlYVWtWVaxqKrZTj6pYVUOFqljVVGwblKpY1VTs+fQKrqlYVTcVqmJVU7GdelTFqqZi26BUxao69aiKVU3Fnk9DhalY1VRspx5VsarWrKpY1VRs1zKqYlUNFapiVVOxbVCqYlVTsefTqcdUrKqhQlWsaiq2f4ehKlY1Fdt3PapiVZ16VMWqpmLboFTFqqZi+12PqlhVNxWqYlVTsZ16VMWqzvP3/PozfM3Uky1WNRXbTYWqWNVU7Hk+TVCkYlXn06nHVKxqKrarVFWxqqnY7o1Vxao69aiKVU3FdupRFauaij2fvusxFavqpkJVrGoqtjfcVMWqGipUxaqmYtugVMWqpmI79aiKVfVTF1WxqqnY3nBTFauaiu0NN1Wxqq5SVcWqpmI79aiKVU3F9perVcWqGipUxaqmYruWURWrmortux5VsapOPapiVVOxnXpUxarO52nNkopVTcWevzYoU7GqqdgzdOjZerLFqhoqVMWqpmIbKlTFqqZim6BUxaoaKlTFqqZiGypUxaqmYpugVMWqWrOqYlVTsZ16VMWqGipUxaqmYhsqVMWqpmKboFTFqhoqVMWqpmIbKlTFqqZim6BUxarOzl9KHXuyxaqmYhsqVMWqpmK7llEVq2qoUBWrmoptqFAVq2qoUBWrmoptqFAVq5qKbYJSFatqqFAVq5qK/R+fllTYZpw/6gAAAABJRU5ErkJggg=="
+         id="image3c1fd2201d"
+         transform="matrix(1,0,0,-1,0,284.88)"
+         x="999.59998"
+         y="-418.79999"
+         width="14.16"
+         height="284.88"
+         style="stroke-linecap:butt;stroke-linejoin:round" />
+      <g
+         id="matplotlib.axis_5"
+         style="stroke-linecap:butt;stroke-linejoin:round" />
+      <g
+         id="matplotlib.axis_6"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <g
+           id="ytick_17"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_50"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <defs
+               id="defs785">
+              <path
+                 id="mc1c30de20b"
+                 d="M 0,0 H 3.5"
+                 style="stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 inkscape:connector-curvature="0" />
+            </defs>
+            <g
+               id="g789"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#mc1c30de20b"
+                 x="1013.8113"
+                 y="672.03741"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use787"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_108"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10px;font-family:'DejaVu Sans';text-anchor:start;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="1020.8113"
+               y="675.83667"
+               id="text792">−1.0</text>
+          </g>
+        </g>
+        <g
+           id="ytick_18"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_51"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g798"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#mc1c30de20b"
+                 x="1013.8113"
+                 y="616.7785"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use796"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_109"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10px;font-family:'DejaVu Sans';text-anchor:start;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="1020.8113"
+               y="620.5777"
+               id="text801">−0.5</text>
+          </g>
+        </g>
+        <g
+           id="ytick_19"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_52"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g807"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#mc1c30de20b"
+                 x="1013.8113"
+                 y="561.51953"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use805"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_110"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10px;font-family:'DejaVu Sans';text-anchor:start;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="1020.8113"
+               y="565.31873"
+               id="text810">0.0</text>
+          </g>
+        </g>
+        <g
+           id="ytick_20"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_53"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g816"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#mc1c30de20b"
+                 x="1013.8113"
+                 y="506.26059"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use814"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_111"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10px;font-family:'DejaVu Sans';text-anchor:start;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="1020.8113"
+               y="510.05981"
+               id="text819">0.5</text>
+          </g>
+        </g>
+        <g
+           id="ytick_21"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <g
+             id="line2d_54"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <g
+               id="g825"
+               style="stroke-linecap:butt;stroke-linejoin:round">
+              <use
+                 xlink:href="#mc1c30de20b"
+                 x="1013.8113"
+                 y="451.00165"
+                 style="fill:#667085;stroke:#667085;stroke-width:0.80000001;stroke-linecap:butt;stroke-linejoin:round"
+                 id="use823"
+                 width="100%"
+                 height="100%" />
+            </g>
+          </g>
+          <g
+             id="text_112"
+             style="stroke-linecap:butt;stroke-linejoin:round">
+            <text
+               style="font-size:10px;font-family:'DejaVu Sans';text-anchor:start;fill:#667085;stroke-linecap:butt;stroke-linejoin:round"
+               x="1020.8113"
+               y="454.80087"
+               id="text828">1.0</text>
+          </g>
+        </g>
+        <g
+           id="text_113"
+           style="stroke-linecap:butt;stroke-linejoin:round">
+          <text
+             style="font-size:11.5px;font-family:'DejaVu Sans';text-anchor:middle;stroke-linecap:butt;stroke-linejoin:round"
+             x="1057.8324"
+             y="561.51953"
+             transform="rotate(-90,1057.8323,561.51954)"
+             id="text832">Within-session effect size</text>
+        </g>
+      </g>
+      <g
+         id="LineCollection_1"
+         style="stroke-linecap:butt;stroke-linejoin:round" />
+      <g
+         id="patch_11"
+         style="stroke-linecap:butt;stroke-linejoin:round">
+        <path
+           d="m 999.56269,704.00594 h 7.12431 7.1243 v -284.9728 h -7.1243 -7.12431 z"
+           style="fill:none;stroke:#e5e7eb;stroke-width:0.80000001;stroke-linecap:square;stroke-linejoin:miter"
+           id="path837"
+           inkscape:connector-curvature="0" />
+      </g>
+    </g>
+    <g
+       id="text_114"
+       style="stroke-linecap:butt;stroke-linejoin:round">
+      <text
+         style="font-weight:700;font-size:18.5px;font-family:'DejaVu Sans';text-anchor:middle;stroke-linecap:butt;stroke-linejoin:round"
+         x="530.87976"
+         y="15.137109"
+         id="text841">Camera-observed facial and gesture phenotyping</text>
+    </g>
+  </g>
+  <defs
+     id="defs851">
+    <clipPath
+       id="pd508ac02de">
+      <rect
+         x="116.410594"
+         y="48.814342"
+         width="865.835389"
+         height="288.142361"
+         id="rect845" />
+    </clipPath>
+    <clipPath
+       id="pdacfe2084c">
+      <rect
+         x="116.410594"
+         y="395.83768"
+         width="865.835389"
+         height="331.363715"
+         id="rect848" />
+    </clipPath>
+  </defs>
+</svg>
