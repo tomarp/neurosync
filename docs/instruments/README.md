@@ -10,7 +10,7 @@ Google Forms during data collection differed in a few items. The deployed
 questions are the ones in the dataset, in `data/dataset/sessions/*/surveys/`
 (column headers), and in the processed item dictionary,
 `data/processed/surveys/matrices/survey_item_dictionary.csv`. The
-[NEUROSYNC Platform](https://github.com/tomarp/neurosync-platform/tree/main/surveys)
+[NEUROSYNC experiment platform](https://github.com/tomarp/neurosync-platform/tree/main/surveys)
 reproduces them as built-in surveys.
 
 ## Deployed versus planned
