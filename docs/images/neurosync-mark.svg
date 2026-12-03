@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="mt md">
+<title id="mt">NEUROSYNC</title>
+<desc id="md">NEUROSYNC mark: concentric rings for the test room, red and blue arcs for the two chromatic lighting conditions, ticks for rhythmic auditory stimulation and a synchronisation wave through the centre.</desc>
+<defs>
+  <radialGradient id="mbg" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#10263d"/><stop offset="1" stop-color="#060e1a"/></radialGradient>
+  <linearGradient id="mring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cf0ff"/><stop offset="1" stop-color="#a0ff8c"/></linearGradient>
+  <linearGradient id="mred" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff5d5d"/><stop offset="1" stop-color="#ff9b72"/></linearGradient>
+  <linearGradient id="mblue" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f7dff"/><stop offset="1" stop-color="#5da8ff"/></linearGradient>
+  <linearGradient id="mwave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a6a"/><stop offset="0.5" stop-color="#7cf0ff"/><stop offset="1" stop-color="#5da8ff"/></linearGradient>
+  <filter id="mglow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect x="4" y="4" width="504" height="504" rx="116" fill="url(#mbg)" stroke="#1d3654" stroke-width="3"/>
+<g transform="translate(256 256) scale(1) translate(-256 -256)">
+<circle cx="256" cy="256" r="172" fill="none" stroke="url(#mring)" stroke-width="26" opacity="0.45" filter="url(#mglow)"/>
+<circle cx="256" cy="256" r="172" fill="none" stroke="url(#mring)" stroke-width="22"/>
+<line x1="454.0" y1="256.0" x2="470.0" y2="256.0" stroke="#7cf0ff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+<line x1="451.1" y1="308.3" x2="458.8" y2="310.4" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="430.9" y1="357.0" x2="437.9" y2="361.0" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="398.8" y1="398.8" x2="404.5" y2="404.5" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="357.0" y1="430.9" x2="361.0" y2="437.9" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="308.3" y1="451.1" x2="310.4" y2="458.8" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="256.0" y1="454.0" x2="256.0" y2="470.0" stroke="#7cf0ff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+<line x1="203.7" y1="451.1" x2="201.6" y2="458.8" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="155.0" y1="430.9" x2="151.0" y2="437.9" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="113.2" y1="398.8" x2="107.5" y2="404.5" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="81.1" y1="357.0" x2="74.1" y2="361.0" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="60.9" y1="308.3" x2="53.2" y2="310.4" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="58.0" y1="256.0" x2="42.0" y2="256.0" stroke="#7cf0ff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+<line x1="60.9" y1="203.7" x2="53.2" y2="201.6" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="81.1" y1="155.0" x2="74.1" y2="151.0" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="113.2" y1="113.2" x2="107.5" y2="107.5" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="155.0" y1="81.1" x2="151.0" y2="74.1" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="203.7" y1="60.9" x2="201.6" y2="53.2" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="256.0" y1="58.0" x2="256.0" y2="42.0" stroke="#7cf0ff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+<line x1="308.3" y1="60.9" x2="310.4" y2="53.2" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="357.0" y1="81.1" x2="361.0" y2="74.1" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="398.8" y1="113.2" x2="404.5" y2="107.5" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="430.9" y1="155.0" x2="437.9" y2="151.0" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<line x1="451.1" y1="203.7" x2="458.8" y2="201.6" stroke="#7cf0ff" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+<circle cx="256" cy="256" r="124" fill="none" stroke="#c8d9f7" stroke-opacity="0.18" stroke-width="3"/>
+<path d="M146.51 197.79 A124 124 0 0 1 325.34 153.20" fill="none" stroke="url(#mred)" stroke-width="18" stroke-linecap="round"/>
+<path d="M365.49 314.21 A124 124 0 0 1 186.66 358.80" fill="none" stroke="url(#mblue)" stroke-width="18" stroke-linecap="round"/>
+<circle cx="256" cy="256" r="50" fill="#040a13" stroke="#2a4566" stroke-width="3"/>
+<path d="M120.00 256.00 L124.25 251.49 L128.50 247.03 L132.75 242.65 L137.00 238.40 L141.25 234.32 L145.50 230.44 L149.75 226.82 L154.00 223.47 L158.25 220.44 L162.50 217.75 L166.75 215.43 L171.00 213.50 L175.25 211.98 L179.50 210.88 L183.75 210.22 L188.00 210.00 L192.25 210.22 L196.50 210.88 L200.75 211.98 L205.00 213.50 L209.25 215.43 L213.50 217.75 L217.75 220.44 L222.00 223.47 L226.25 226.82 L230.50 230.44 L234.75 234.32 L239.00 238.40 L243.25 242.65 L247.50 247.03 L251.75 251.49 L256.00 256.00 L260.25 260.51 L264.50 264.97 L268.75 269.35 L273.00 273.60 L277.25 277.68 L281.50 281.56 L285.75 285.18 L290.00 288.53 L294.25 291.56 L298.50 294.25 L302.75 296.57 L307.00 298.50 L311.25 300.02 L315.50 301.12 L319.75 301.78 L324.00 302.00 L328.25 301.78 L332.50 301.12 L336.75 300.02 L341.00 298.50 L345.25 296.57 L349.50 294.25 L353.75 291.56 L358.00 288.53 L362.25 285.18 L366.50 281.56 L370.75 277.68 L375.00 273.60 L379.25 269.35 L383.50 264.97 L387.75 260.51 L392.00 256.00" fill="none" stroke="url(#mwave)" stroke-width="22" stroke-linecap="round" opacity="0.35" filter="url(#mglow)"/>
+<path d="M120.00 256.00 L124.25 251.49 L128.50 247.03 L132.75 242.65 L137.00 238.40 L141.25 234.32 L145.50 230.44 L149.75 226.82 L154.00 223.47 L158.25 220.44 L162.50 217.75 L166.75 215.43 L171.00 213.50 L175.25 211.98 L179.50 210.88 L183.75 210.22 L188.00 210.00 L192.25 210.22 L196.50 210.88 L200.75 211.98 L205.00 213.50 L209.25 215.43 L213.50 217.75 L217.75 220.44 L222.00 223.47 L226.25 226.82 L230.50 230.44 L234.75 234.32 L239.00 238.40 L243.25 242.65 L247.50 247.03 L251.75 251.49 L256.00 256.00 L260.25 260.51 L264.50 264.97 L268.75 269.35 L273.00 273.60 L277.25 277.68 L281.50 281.56 L285.75 285.18 L290.00 288.53 L294.25 291.56 L298.50 294.25 L302.75 296.57 L307.00 298.50 L311.25 300.02 L315.50 301.12 L319.75 301.78 L324.00 302.00 L328.25 301.78 L332.50 301.12 L336.75 300.02 L341.00 298.50 L345.25 296.57 L349.50 294.25 L353.75 291.56 L358.00 288.53 L362.25 285.18 L366.50 281.56 L370.75 277.68 L375.00 273.60 L379.25 269.35 L383.50 264.97 L387.75 260.51 L392.00 256.00" fill="none" stroke="url(#mwave)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="256" r="17" fill="#ff9b72" stroke="#060e1a" stroke-width="5"/>
+<circle cx="392" cy="256" r="17" fill="#5da8ff" stroke="#060e1a" stroke-width="5"/>
+<circle cx="256" cy="256" r="19" fill="#7cf0ff" stroke="#060e1a" stroke-width="5"/>
+<circle cx="256" cy="256" r="7" fill="#ffffff"/>
+</g>
+</svg>
