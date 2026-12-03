@@ -1,10 +1,10 @@
 # Experiment design and preliminary findings (AIA conference)
 
 **Paper:** *NEUROSYNC: Multimodal auditory stimulation under chromatic ambient
-lighting: Experiment design and preliminary findings*, presented at the
-Associazione Italiana di Acustica (AIA) conference, 2026. It was not published
-in the proceedings; a Zenodo preprint is prepared (reserved DOI
-10.5281/zenodo.24716757).
+lighting: Experiment design and preliminary findings*. Submitted to and presented
+at the 52nd National Conference of the Associazione Italiana di Acustica (AIA),
+Perugia, 10–12 June 2026 (contribution 614). It was not published in the
+proceedings. A Zenodo preprint is prepared (reserved DOI 10.5281/zenodo.24716757).
 
 **What it reports:** the experimental design and first descriptive results of
 the post-task surveys. The same aggregates are checked in detail against the

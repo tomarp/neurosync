@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 05: EEG / Muse Raw EEG Pipeline
+NEUROSYNC processing step eeg: Muse EEG quality control and spectral features
 
 Purpose
 -------
 Process raw EEG CSV files into epoch-level and phase-level EEG feature matrices
 with explicit file, channel, epoch, and phase QC.
 
-Expected raw EEG structure from provided sample
------------------------------------------------
+Expected EEG file structure
+---------------------------
 Timestamp, TP9, AF7, AF8, TP10
 
 Important timestamp issue
 -------------------------
-The sample EEG file contains repeated second-level timestamps. This script
+The Muse EEG files contain repeated second-level timestamps. This script
 therefore reconstructs sub-second timestamps from row order within each repeated
 timestamp group. This is a timestamp-precision correction, not proof of
 hardware-level synchronization.
@@ -43,8 +43,10 @@ outputs/report_fragments/eeg_fragment.html
 
 Run
 ---
-python pipeline/05_run_eeg.py \
-  --sessions dataset/sessions \
+Usually run as a pipeline step: python code/run_pipeline.py --step eeg
+Direct call (here `outputs` is a working folder):
+python code/process/eeg.py \
+  --sessions data/dataset/sessions \
   --outputs outputs \
   --metadata-matrix outputs/matrices/metadata/session_metadata_matrix.csv \
   --timeline-matrix outputs/matrices/timeline/timeline_phase_matrix.csv
@@ -1239,7 +1241,7 @@ def validate_outputs(
             warnings.append(f"{n_bad_phase} EEG phase coverage rows are low/excluded/failed.")
 
     return {
-        "script": "05_run_eeg.py",
+        "script": "code/process/eeg.py",
         "run_timestamp_utc": utc_now_iso(),
         "expected_sessions": expected_sessions,
         "expected_inventory_rows": expected_inventory_rows,
@@ -1383,7 +1385,7 @@ def update_manifest(outputs: Path, validation_report: dict[str, Any]) -> None:
 
     manifest["runs"].append(
         {
-            "script": "05_run_eeg.py",
+            "script": "code/process/eeg.py",
             "run_timestamp_utc": utc_now_iso(),
             "validation_passed": validation_report["validation_passed"],
             "outputs": {

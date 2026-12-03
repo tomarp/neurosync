@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 00: Raw Data Discovery and Modality Profiling
+NEUROSYNC processing step raw_inventory: raw data discovery and modality profiling
 
 Purpose
 -------

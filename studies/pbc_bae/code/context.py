@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 14 v3: Build evidence-hierarchy revision assets
+NEUROSYNC PBC study: evidence-hierarchy and context tables
 
 Purpose
 -------
-Create the additional tables and manuscript-support material requested by
-the latest major-review cycle.
+Create the evidence-hierarchy tables and manuscript-support material added
+during peer review.
 
 This script is intended to turn the paper from a case-study report into a
 reusable methodological evidence-hierarchy contribution for multimodal

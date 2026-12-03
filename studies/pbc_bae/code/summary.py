@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 13: Build manuscript results pack
+NEUROSYNC PBC study: manuscript results pack
 
 Purpose
 -------
@@ -903,9 +903,9 @@ def validate_pack(outputs: Path, written: list[Path], t: dict[str, Any]) -> dict
     if t["fig_inventory"].empty:
         warnings.append("Figure inventory is missing or empty; captions were generated from canonical expected filenames.")
     if t["figure_validation"] and not t["figure_validation"].get("validation_passed", True):
-        warnings.append("Script 12 figure validation did not pass according to manuscript_final_candidate_figures_validation_report.json.")
+        warnings.append("Figure validation (figures step) did not pass according to manuscript_final_candidate_figures_validation_report.json.")
     if t["research_validation"] and not t["research_validation"].get("validation_passed", True):
-        warnings.append("Script 11 research validation did not pass according to research_analysis_validation_report.json.")
+        warnings.append("Research validation (analysis_matrix step) did not pass according to research_analysis_validation_report.json.")
 
     return {
         "script": "13_build_manuscript_results_pack.py",

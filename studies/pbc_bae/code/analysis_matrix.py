@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 11: Research Analysis Layer v4
+NEUROSYNC PBC study: curated analysis matrix and research analysis layer
 
 Purpose
 -------
 Convert the validated multimodal matrices into scientifically constrained
 research-result tables.
 
-This v4 script is stricter than the first Layer-2 pass. It does not treat every
+This analysis layer is deliberately strict. It does not treat every
 numeric integrated column as an outcome. It first constructs a curated analysis
 matrix with interpretable outcome families, then runs statistics on those
 curated features only.
@@ -998,7 +998,7 @@ def compute_qc_sensitivity(condition: pd.DataFrame, phase_contrasts: pd.DataFram
     """
     Compare strict and relaxed estimates.
 
-    v4 rule:
+    Rule:
     - Condition and phase contrasts are considered QC-stable when strict and
       relaxed estimates have the same direction. The robust-finding layer already
       imposes FDR, CI, and effect-size thresholds, so raw-unit tolerance is not
@@ -1798,7 +1798,7 @@ def main() -> int:
     update_manifest(outputs, validation)
 
     print("\nNEUROSYNC research analysis completed.")
-    print("Version: v4 repeated-measures and manuscript-candidate layer")
+    print("Layer: repeated-measures and manuscript-candidate analyses")
     print(f"Curated features: {validation['n_curated_research_features']} ({n_primary} primary, {n_exploratory} exploratory)")
     print(f"Phase descriptives rows: {validation['n_phase_descriptive_rows']}")
     print(f"Condition contrast rows: {validation['n_condition_contrast_rows']}")

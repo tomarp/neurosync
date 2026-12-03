@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 01: Metadata Validation and Session Matrix Builder
+NEUROSYNC processing step session_metadata: metadata validation and session matrix
 
 Purpose
 -------
@@ -18,7 +18,7 @@ This script uses:
 1. session folder names
 2. modality_inventory.csv
 3. session_manifest.json, if parseable
-4. optional raw discovery inventory from Script 00
+4. optional raw discovery inventory from the raw_inventory step
 
 Outputs
 -------
@@ -32,7 +32,9 @@ Outputs
 
 Example
 -------
-python pipeline/01_run_metadata.py --sessions dataset/sessions --outputs outputs
+Usually run as a pipeline step: python code/run_pipeline.py --step session_metadata
+Direct call (here `outputs` is a working folder):
+python code/process/session_metadata.py --sessions data/dataset/sessions --outputs outputs
 """
 
 from __future__ import annotations
@@ -708,7 +710,7 @@ def build_metadata(
         }
 
     validation_report = {
-        "script": "01_run_metadata.py",
+        "script": "code/process/session_metadata.py",
         "run_timestamp_utc": utc_now_iso(),
         "sessions_root": str(sessions_root),
         "expected_sessions": expected_sessions,
@@ -824,7 +826,7 @@ def update_manifest(outputs: Path, validation_report: dict[str, Any]) -> None:
 
     manifest["runs"].append(
         {
-            "script": "01_run_metadata.py",
+            "script": "code/process/session_metadata.py",
             "run_timestamp_utc": utc_now_iso(),
             "validation_passed": validation_report["validation_passed"],
             "outputs": {

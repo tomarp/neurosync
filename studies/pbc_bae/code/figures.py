@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 12 v14: redesigned manuscript research figures
+NEUROSYNC PBC study: manuscript research figures
 
 Goal
 ----
-Generate a tighter, manuscript-oriented result figure suite from Script 11 output
-tables. This version restores Supplementary Figure S3 as a four-panel 2x2 domain-separated layout with legends kept inside their respective panels, while keeping the P4 baseline reference and simplified heatmaps rather than a cosmetic patch.
+Generate the manuscript result figures and supplementary figures from the
+analysis_matrix step's output tables. Supplementary Figure S3 is a four-panel
+2x2 domain-separated layout with legends inside their panels, using the P4
+resting baseline as reference.
 
 Figure architecture
 -------------------
@@ -28,7 +30,7 @@ Design policy
 - Legends are placed in dedicated headroom/tailroom axes, never inside data panels.
 - Legends are wrapped into compact multi-column rows when needed; no overlong single line.
 - No bottom footnotes that overlap figure content.
-- Use effect-size and confidence/evidence information from Script 11 results.
+- Use effect-size and confidence/evidence information from the analysis_matrix results.
 """
 
 from __future__ import annotations

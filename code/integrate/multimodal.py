@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 09: QC-aware multimodal integration
+NEUROSYNC processing step multimodal: QC-aware multimodal integration
 
 Purpose
 -------
@@ -709,7 +709,7 @@ def update_manifest(outputs: Path, validation: dict[str, Any]) -> None:
     manifest.setdefault("project", "NEUROSYNC")
     manifest.setdefault("runs", [])
     manifest["runs"].append({
-        "script": "09_run_multimodal_integration.py",
+        "script": "code/integrate/multimodal.py",
         "run_timestamp_utc": utc_now_iso(),
         "validation_passed": validation["validation_passed"],
         "outputs": {
@@ -779,7 +779,7 @@ def main() -> int:
         errors.append(f"Timeline matrix missing required columns: {sorted(missing_timeline)}")
     if errors:
         validation = {
-            "script": "09_run_multimodal_integration.py",
+            "script": "code/integrate/multimodal.py",
             "run_timestamp_utc": utc_now_iso(),
             "validation_passed": False,
             "validation_errors": errors,
@@ -893,7 +893,7 @@ def main() -> int:
         warnings.append("No strict multimodal phase rows found. This may be acceptable if EEG/video/Empatica strict QC is sparse.")
 
     validation = {
-        "script": "09_run_multimodal_integration.py",
+        "script": "code/integrate/multimodal.py",
         "run_timestamp_utc": utc_now_iso(),
         "expected_sessions": expected_sessions,
         "expected_phase_rows": expected_phase_rows,

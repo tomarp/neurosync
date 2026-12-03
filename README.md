@@ -48,7 +48,7 @@ data/dataset  ──(code/: shared processing)──►  data/processed  ──(
 |---|---|---|
 | [`studies/pbc_bae`](studies/pbc_bae/README.md) | Which physiology–behavior associations survive adjustment for protocol phase and lighting condition? | Under review, Building and Environment |
 | [`studies/methods_jbe`](studies/methods_jbe/README.md) | How the protocol, platform and data are organized for auditability | Submitted, Journal of Building Engineering |
-| [`studies/subjective_experience_ore`](studies/subjective_experience_ore/README.md) | Subjective task experience and acoustic appraisal | In preparation, Open Research Europe |
+| [`studies/subjective_experience_ore`](studies/subjective_experience_ore/README.md) | Subjective task experience and acoustic appraisal | Ready for submission, Open Research Europe |
 | [`studies/preliminary_findings_aia`](studies/preliminary_findings_aia/README.md) | Experiment design and first survey findings | Presented, AIA conference 2026 |
 
 Every study folder has the same layout:
@@ -91,7 +91,7 @@ python studies/preliminary_findings_aia/run_analysis.py
 |---|---|
 | Study protocol | https://doi.org/10.17504/protocols.io.rm7vz4e52lx1/v1 |
 | Dataset (restricted, non-video) | https://doi.org/10.5281/zenodo.20733804 |
-| Experiment platform | https://github.com/tomarp/neurosync-platform · https://ptomar.com/neurosync-platform/ |
+| Experiment platform | https://github.com/tomarp/neurosync-platform · https://neurosync.ptomar.com |
 | Platform software archive | https://doi.org/10.5281/zenodo.19356073 |
 
 ## Privacy, integrity and licenses

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 03: Survey Pipeline
+NEUROSYNC processing step surveys: survey items, scores and change scores
 
 Purpose
 -------
@@ -33,8 +33,10 @@ outputs/matrices/timeline/timeline_phase_matrix.csv
 
 Run
 ---
-python scripts/03_run_surveys.py \
-  --sessions dataset/sessions \
+Usually run as a pipeline step: python code/run_pipeline.py --step surveys
+Direct call (here `outputs` is a working folder):
+python code/process/surveys.py \
+  --sessions data/dataset/sessions \
   --outputs outputs \
   --metadata-matrix outputs/matrices/metadata/session_metadata_matrix.csv \
   --timeline-matrix outputs/matrices/timeline/timeline_phase_matrix.csv
@@ -1762,7 +1764,7 @@ def validate_outputs(
             warnings.append(f"{low_scores} descriptive score rows are low confidence/excluded/failed.")
 
     return {
-        "script": "03_run_surveys.py",
+        "script": "code/process/surveys.py",
         "run_timestamp_utc": utc_now_iso(),
         "expected_sessions": expected_sessions,
         "expected_inventory_rows": expected_inventory_rows,
@@ -1949,7 +1951,7 @@ def update_manifest(outputs: Path, validation_report: dict[str, Any]) -> None:
 
     manifest["runs"].append(
         {
-            "script": "03_run_surveys.py",
+            "script": "code/process/surveys.py",
             "run_timestamp_utc": utc_now_iso(),
             "validation_passed": validation_report["validation_passed"],
             "outputs": {

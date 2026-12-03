@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 06b: Video Behavior, Face, Pose, and Gesture Proxy Extraction
+NEUROSYNC processing step video_behavior: face, pose and gesture proxy features from video
 
 Purpose
 -------
 Extract scientifically defensible video-derived behavioral proxy features from
 validated NEUROSYNC video frames.
 
-This script depends on 06a outputs and uses ONLY frames with valid parsed video
+This step depends on the video_timecode outputs and uses ONLY frames with valid parsed video
 timecode and valid phase assignment. It does not infer psychological states as
 ground truth. Outputs are model-derived visual/behavioral descriptors with
 coverage and QC flags.
@@ -37,10 +37,12 @@ outputs/figures_svg/video_behavior/fig_video_behavior_detection_coverage.svg
 outputs/figures_svg/video_behavior/fig_video_behavior_phase_motion.svg
 outputs/report_fragments/video_behavior_fragment.html
 
-Recommended run
----------------
-python scripts/06b_run_video_behavior.py \
-  --sessions dataset/sessions \
+Run
+---
+Usually run as a pipeline step: python code/run_pipeline.py --step video_behavior
+Direct call (here `outputs` is a working folder):
+python code/process/video_behavior.py \
+  --sessions data/dataset/sessions \
   --outputs outputs \
   --metadata-matrix outputs/matrices/metadata/session_metadata_matrix.csv \
   --timeline-matrix outputs/matrices/timeline/timeline_phase_matrix.csv \
@@ -1033,7 +1035,7 @@ def validate_outputs(
             warnings.append(f"{low_phase_rows} behavior phase feature rows are low/excluded/failed.")
 
     return {
-        "script": "06b_run_video_behavior.py",
+        "script": "code/process/video_behavior.py",
         "run_timestamp_utc": utc_now_iso(),
         "expected_sessions": expected_sessions,
         "n_sessions_with_valid_06a_input": input_sessions,

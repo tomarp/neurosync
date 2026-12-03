@@ -1,0 +1,14 @@
+characteristic,count
+Sessions (one per participant),40
+Lighting condition: blue,20
+Lighting condition: red,20
+Time-of-day stratum t1,10
+Time-of-day stratum t2,10
+Time-of-day stratum t3,10
+Time-of-day stratum t4,10
+Age 18-30,35
+Age above 30,5
+Reported a visual impairment (screening item),4
+Reported a hearing impairment,0
+Reported a neurological condition,0
+Reported medication that may affect mood or cognition,1

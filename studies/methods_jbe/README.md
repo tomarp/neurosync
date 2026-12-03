@@ -48,11 +48,16 @@ package.
 | Experiment software | https://github.com/tomarp/neurosync-platform |
 | Data organization | `data/README.md`, `docs/data_dictionary.md` |
 
-## Open issue
+## Platform citation
 
-The platform software reference cites `10.5281/zenodo.19356074` as "Version
-v1.1.0", but that Zenodo record is v1.0.0. Archive platform v1.1.0 on Zenodo and
-update the citation at the next revision.
+The paper cites the platform as Zenodo `10.5281/zenodo.19356074`, "Version
+v1.1.0". That Zenodo record archives tag `v1.0.0`. It runs the same procedure
+as v1.1.0 (150 s acclimation, 300 s baseline, 10 × 60 s items per block), so
+what the paper describes is correct. Only the version label differs. At the
+next revision, cite version v1.0.0 for that DOI, or cite the concept DOI
+`10.5281/zenodo.19356073`, which covers every version. The software that ran
+the 2025 sessions is described in the platform's
+[version history](https://github.com/tomarp/neurosync-platform/blob/main/docs/version-history.md).
 
 ## Not published (working copy only)
 

@@ -22,7 +22,7 @@ studies/<study>/
 |---|---|---|---|
 | `pbc_bae/` | Residualized physiology–behavior convergence (Building and Environment) | all streams | analysis matrix, context, PBC, robustness, figures, summary |
 | `methods_jbe/` | Protocol-to-data architecture (Journal of Building Engineering) | inventory, metadata, timeline, EEG | session completeness table, schematic figures |
-| `subjective_experience_ore/` | Subjective task experience (Open Research Europe) | metadata, timeline, surveys | check of the reported aggregates against the dataset, derived quantities, figures, tests |
+| `subjective_experience_ore/` | Subjective task experience (Open Research Europe) | metadata, timeline, surveys | paired block comparison, acoustic counts and preference transitions, check of the conference values, figures |
 | `preliminary_findings_aia/` | Design and preliminary findings (AIA conference) | metadata, timeline, surveys | descriptive summary of the post-task surveys |
 
 Useful options for every `run_analysis.py`:

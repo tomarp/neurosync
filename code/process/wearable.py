@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 04: Empatica / Wearable Physiology Pipeline
+NEUROSYNC processing step wearable: Empatica wrist physiology
 
-Updated version
----------------
-Fixes:
-1. No KeyError when a phase has no samples.
+Behaviour
+---------
+1. A phase without samples yields missing features, not an error.
 2. Every feature extraction branch returns the same keys.
-3. Empty/incomplete modality data are handled as QC states, not crashes.
+3. Empty or incomplete modality data are recorded as QC states.
 4. Phase-level coverage is computed separately for ACC, BVP, EDA, and TEMP.
-5. Output matrices preserve missingness instead of converting missing values to zero.
+5. Output matrices keep missing values missing (never zero-filled).
 
 Inputs
 ------
@@ -23,8 +22,10 @@ outputs/matrices/timeline/timeline_phase_matrix.csv
 
 Run
 ---
-python pipeline/04_run_empatica.py \
-  --sessions dataset/sessions \
+Usually run as a pipeline step: python code/run_pipeline.py --step wearable
+Direct call (here `outputs` is a working folder):
+python code/process/wearable.py \
+  --sessions data/dataset/sessions \
   --outputs outputs \
   --metadata-matrix outputs/matrices/metadata/session_metadata_matrix.csv \
   --timeline-matrix outputs/matrices/timeline/timeline_phase_matrix.csv
@@ -1403,7 +1404,7 @@ def validate_outputs(
             warnings.append(f"{low_phase} phase feature rows are low/excluded/failed.")
 
     return {
-        "script": "04_run_empatica.py",
+        "script": "code/process/wearable.py",
         "run_timestamp_utc": utc_now_iso(),
         "expected_sessions": expected_sessions,
         "expected_inventory_rows": expected_inventory_rows,
@@ -1562,7 +1563,7 @@ def update_manifest(outputs: Path, validation_report: dict[str, Any]) -> None:
 
     manifest["runs"].append(
         {
-            "script": "04_run_empatica.py",
+            "script": "code/process/wearable.py",
             "run_timestamp_utc": utc_now_iso(),
             "validation_passed": validation_report["validation_passed"],
             "outputs": {

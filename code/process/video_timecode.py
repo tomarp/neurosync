@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 06a: Video QC, Timecode Parsing, and Phase-Coverage Validation
+NEUROSYNC processing step video_timecode: video QC, timecode parsing and phase coverage
 
 Purpose
 -------
@@ -8,7 +8,7 @@ Validate large NEUROSYNC video files locally and prepare scientifically defensib
 phase segmentation for later behavior/facial/gesture extraction.
 
 This script is intentionally QC-first. It does NOT perform face/pose/gesture
-recognition. That belongs to 06b_run_video_behavior.py and must use the validated
+recognition. That belongs to the video_behavior step (code/process/video_behavior.py) and must use the validated
 sampling/timecode outputs from this script.
 
 Important dataset-specific rule
@@ -54,10 +54,12 @@ outputs/figures_svg/video/fig_video_timecode_parse_rate.svg
 outputs/figures_svg/video/fig_video_phase_coverage.svg
 outputs/report_fragments/video_qc_fragment.html
 
-Recommended final run
----------------------
-python scripts/06a_run_video_qc.py \
-  --sessions dataset/sessions \
+Run
+---
+Usually run as a pipeline step: python code/run_pipeline.py --step video_timecode
+Direct call (here `outputs` is a working folder):
+python code/process/video_timecode.py \
+  --sessions data/dataset/sessions \
   --outputs outputs \
   --metadata-matrix outputs/matrices/metadata/session_metadata_matrix.csv \
   --timeline-matrix outputs/matrices/timeline/timeline_phase_matrix.csv \
@@ -1783,7 +1785,7 @@ def validate_outputs(
             warnings.append(f"{n_fail} sessions have fail-level video QC.")
 
     return {
-        "script": "06a_run_video_qc.py",
+        "script": "code/process/video_timecode.py",
         "run_timestamp_utc": utc_now_iso(),
         "expected_sessions": expected_sessions,
         "expected_phase_coverage_rows": expected_phase_rows,
@@ -1944,7 +1946,7 @@ def update_manifest(outputs: Path, validation_report: dict[str, Any]) -> None:
     manifest.setdefault("runs", [])
     manifest["runs"].append(
         {
-            "script": "06a_run_video_qc.py",
+            "script": "code/process/video_timecode.py",
             "run_timestamp_utc": utc_now_iso(),
             "validation_passed": validation_report["validation_passed"],
             "outputs": {

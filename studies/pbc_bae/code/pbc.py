@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 22: Physiology--Behavior Convergence Analysis
+NEUROSYNC PBC study: physiology-behavior convergence analysis
 
 Consumes:
   outputs/results/research_curated_analysis_matrix.csv

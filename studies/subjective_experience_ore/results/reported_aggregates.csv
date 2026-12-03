@@ -1,10 +1,10 @@
 outcome,unit,block_1,block_2,source
-Engagement,Score points (1–9),3.95,5.12,AIA manuscript p. 2; presentation pp. 11–12
-Focus,Score points (1–7),3.62,4.75,AIA manuscript p. 2; presentation pp. 11–12
-Overall relaxation/alertness,Score points (1–9),3.52,4.25,AIA manuscript p. 2; presentation pp. 11–12; item identity confirmed by corresponding author
-Task difficulty,Score points (1–9),3.55,4.17,AIA manuscript p. 2; presentation pp. 11–12; both task-specific questions presented at each checkpoint (author confirmation); exact aggregation not independently verified
-Room acoustics,1–5,2.80,2.75,AIA manuscript p. 2; presentation pp. 11–12
-Acoustic satisfaction,1–5,2.83,2.60,AIA manuscript p. 2; presentation pp. 11–12
-Noisy / very noisy,Count / 40,20,20,AIA manuscript p. 2; presentation pp. 11–12
-Dissatisfied / strongly dissatisfied,Count / 40,17,20,AIA manuscript p. 2; presentation pp. 11–12
-Prefer quieter conditions,Count / 40,25,26,AIA manuscript p. 2; presentation pp. 11–12
+Engagement,Score points (1–9),3.95,5.12,"AIA 2026 conference paper (contribution 614), p. 2"
+Focus,Score points (1–7),3.62,4.75,"AIA 2026 conference paper (contribution 614), p. 2"
+Overall relaxation/alertness,Score points (1–9),3.52,4.25,"AIA 2026 conference paper (contribution 614), p. 2"
+Task difficulty,Score points (1–9),3.55,4.17,"AIA 2026 conference paper (contribution 614), p. 2"
+Room acoustics,1–5,2.80,2.75,"AIA 2026 conference paper (contribution 614), p. 2"
+Acoustic satisfaction,1–5,2.83,2.60,"AIA 2026 conference paper (contribution 614), p. 2"
+Noisy / very noisy,Count / 40,20,20,"AIA 2026 conference paper (contribution 614), p. 2"
+Dissatisfied / strongly dissatisfied,Count / 40,17,20,"AIA 2026 conference paper (contribution 614), p. 2"
+Prefer quieter conditions,Count / 40,25,26,"AIA 2026 conference paper (contribution 614), p. 2"

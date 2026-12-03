@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NEUROSYNC Script 02: Timeline Phase Matrix Builder and Validator
+NEUROSYNC processing step protocol_timeline: timeline phase matrix and validation
 
 Purpose
 -------
@@ -39,7 +39,9 @@ Outputs
 
 Run
 ---
-python pipeline/02_run_timeline.py --sessions dataset/sessions --outputs outputs
+Usually run as a pipeline step: python code/run_pipeline.py --step protocol_timeline
+Direct call (here `outputs` is a working folder):
+python code/process/protocol_timeline.py --sessions data/dataset/sessions --outputs outputs
 """
 
 from __future__ import annotations
@@ -1005,7 +1007,7 @@ def validate_timeline_outputs(
         errors.append("timeline_phase_matrix is empty.")
 
     return {
-        "script": "02_run_timeline.py",
+        "script": "code/process/protocol_timeline.py",
         "run_timestamp_utc": utc_now_iso(),
         "expected_sessions": expected_sessions,
         "expected_phase_rows": expected_phase_rows,
@@ -1151,7 +1153,7 @@ def update_manifest(outputs: Path, validation_report: dict[str, Any]) -> None:
 
     manifest["runs"].append(
         {
-            "script": "02_run_timeline.py",
+            "script": "code/process/protocol_timeline.py",
             "run_timestamp_utc": utc_now_iso(),
             "validation_passed": validation_report["validation_passed"],
             "outputs": {
@@ -1217,7 +1219,7 @@ def main() -> int:
 
     if not metadata_matrix.exists():
         print(f"ERROR: metadata matrix does not exist: {metadata_matrix}", file=sys.stderr)
-        print("Run scripts/01_run_metadata.py first.", file=sys.stderr)
+        print("Run the session_metadata step first.", file=sys.stderr)
         return 2
 
     ensure_dirs(outputs)
