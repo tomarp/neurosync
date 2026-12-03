@@ -1,0 +1,8 @@
+item_id,outcome,scale,n_pairs,mean_block_1,mean_block_2,mean_difference,ci95_low,ci95_high,sd_difference,d_z,wilcoxon_p,n_higher_in_block_2,n_lower_in_block_2,n_unchanged,wilcoxon_p_holm
+task_engagement,Engagement,1-9,40,3.95,5.125,1.175,0.5077,1.8423,2.0864,0.5632,0.002118,26,7,7,0.012707
+task_focus,Focus,1-7,40,3.625,4.75,1.125,0.6119,1.6381,1.6043,0.7012,0.000222,28,6,6,0.001552
+last_task_alertness,Alertness during the last task,1-9,40,3.525,4.25,0.725,0.188,1.262,1.6792,0.4317,0.009157,22,10,8,0.045787
+last_task_difficulty,Difficulty of the last task,1-9,40,3.55,4.175,0.625,-0.0009,1.2509,1.9571,0.3194,0.069488,21,13,6,0.277954
+overall_relaxation_alertness,Overall relaxation/alertness during the session,1-9,40,3.925,4.375,0.45,-0.1853,1.0853,1.9865,0.2265,0.193422,20,12,8,0.403755
+acoustic_assessment,Room acoustics (1 very noisy - 5 very quiet),1-5,40,2.8,2.75,-0.05,-0.2785,0.1785,0.7143,-0.07,0.796253,6,6,28,0.796253
+acoustic_satisfaction,Acoustic satisfaction,1-5,40,2.825,2.6,-0.225,-0.51,0.06,0.8912,-0.2525,0.134585,5,9,26,0.403755

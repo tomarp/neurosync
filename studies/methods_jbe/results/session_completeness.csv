@@ -1,0 +1,11 @@
+metric,computed_from_dataset,manuscript
+participant_sessions,40/40,40/40
+collection_window_days,20,not printed as days; manuscript gives the first and last date
+lighting_allocation,20 red / 20 blue,20 red / 20 blue
+time_of_day_strata,"10/10/10/10 per stratum; blue 4/6/4/6, red 6/4/6/4","10 per stratum; red 6/4/6/4, blue 4/6/4/6 (t1-t4)"
+survey_records,40/40 ; 40/40 ; 40/40,40/40 at three stages
+peripheral_physiology,acc 40/40 ; bvp 40/40 ; eda 40/40 ; temp 40/40,40/40 for expected streams
+participant_videos,40/40,40/40
+eeg_record_retained,39/40,39/40
+eeg_without_valid_task_epochs,"P01_red_t4, P03_red_t1","P01_red_t4 (unavailable/invalid), P03_red_t1 (incomplete)"
+protocol_phases,8-8 phases per session,8 phases per session

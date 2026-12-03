@@ -1,0 +1,19 @@
+outcome,survey_item,block,statistic,value,n_responses
+Engagement,task_engagement,block_1,mean,3.95,40
+Engagement,task_engagement,block_2,mean,5.125,40
+Focus,task_focus,block_1,mean,3.625,40
+Focus,task_focus,block_2,mean,4.75,40
+Overall relaxation/alertness,overall_relaxation_alertness,block_1,mean,3.925,40
+Overall relaxation/alertness,overall_relaxation_alertness,block_2,mean,4.375,40
+Task difficulty,last_task_difficulty,block_1,mean,3.55,40
+Task difficulty,last_task_difficulty,block_2,mean,4.175,40
+Room acoustics,acoustic_assessment,block_1,mean,2.8,40
+Room acoustics,acoustic_assessment,block_2,mean,2.75,40
+Acoustic satisfaction,acoustic_satisfaction,block_1,mean,2.825,40
+Acoustic satisfaction,acoustic_satisfaction,block_2,mean,2.6,40
+Noisy / very noisy,acoustic_assessment,block_1,count,20.0,40
+Noisy / very noisy,acoustic_assessment,block_2,count,20.0,40
+Dissatisfied / strongly dissatisfied,acoustic_satisfaction,block_1,count,17.0,40
+Dissatisfied / strongly dissatisfied,acoustic_satisfaction,block_2,count,20.0,40
+Prefer quieter conditions,acoustic_preference,block_1,count,25.0,40
+Prefer quieter conditions,acoustic_preference,block_2,count,26.0,40

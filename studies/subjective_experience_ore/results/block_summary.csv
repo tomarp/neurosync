@@ -1,0 +1,15 @@
+item_id,outcome,scale,block,n,mean,sd,median,ci95_low,ci95_high
+task_engagement,Engagement,1-9,block_1,40,3.9500,1.9075,4.0000,3.3400,4.5600
+task_engagement,Engagement,1-9,block_2,40,5.1250,2.0654,4.5000,4.4644,5.7856
+task_focus,Focus,1-7,block_1,40,3.6250,1.5963,4.0000,3.1145,4.1355
+task_focus,Focus,1-7,block_2,40,4.7500,1.6132,5.0000,4.2341,5.2659
+last_task_alertness,Alertness during the last task,1-9,block_1,40,3.5250,1.3202,4.0000,3.1028,3.9472
+last_task_alertness,Alertness during the last task,1-9,block_2,40,4.2500,1.7059,4.0000,3.7044,4.7956
+last_task_difficulty,Difficulty of the last task,1-9,block_1,40,3.5500,1.6164,4.0000,3.0330,4.0670
+last_task_difficulty,Difficulty of the last task,1-9,block_2,40,4.1750,1.7815,4.0000,3.6053,4.7447
+overall_relaxation_alertness,Overall relaxation/alertness during the session,1-9,block_1,40,3.9250,1.9531,4.0000,3.3004,4.5496
+overall_relaxation_alertness,Overall relaxation/alertness during the session,1-9,block_2,40,4.3750,1.8768,4.0000,3.7748,4.9752
+acoustic_assessment,Room acoustics (1 very noisy - 5 very quiet),1-5,block_1,40,2.8000,1.1591,2.5000,2.4293,3.1707
+acoustic_assessment,Room acoustics (1 very noisy - 5 very quiet),1-5,block_2,40,2.7500,1.1712,2.5000,2.3754,3.1246
+acoustic_satisfaction,Acoustic satisfaction,1-5,block_1,40,2.8250,1.0099,3.0000,2.5020,3.1480
+acoustic_satisfaction,Acoustic satisfaction,1-5,block_2,40,2.6000,0.9819,2.5000,2.2860,2.9140

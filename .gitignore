@@ -1,3 +1,39 @@
+# What is NOT published on GitHub
+# ------------------------------------------------------------------
+# Everything below stays on the local machine. The rest of this folder
+# (code, docs, tests, each study's code, results and figures) is the
+# public repository github.com/tomarp/neurosync.
+
+# Participant data: raw exports, curated dataset, processed outputs.
+# Only the description data/README.md is published.
+/data/*
+!/data/README.md
+
+# Each study's row-level analysis data and its manuscripts (under review / copyright).
+/studies/*/data/
+/studies/*/manuscript/
+
+# Raw environmental export with measurement dates; the published
+# lighting_metrology_reporting_table.csv holds the values used in the paper.
+/studies/pbc_bae/results/context/lighting_metrology_raw_export_table.csv
+
+# Run logs contain machine paths and run timestamps.
+/studies/*/results/_run_logs/
+
+# Private administration, identifiable records, old material.
+/admin/
+/archive/
+
+# The experiment platform is its own repository: github.com/tomarp/neurosync-platform
+/platform/
+
+# Copyrighted literature.
+/docs/literature/
+
+# Third-party model weights (download separately; see code/README.md).
+/code/models/*.task
+
+# Python, editors, operating system
 .venv/
 __pycache__/
 *.py[cod]
@@ -6,11 +42,8 @@ __pycache__/
 .ruff_cache/
 .coverage
 htmlcov/
-generated/
-outputs/
-dataset/
-private_data/
 *.log
+!/studies/*/results/**/run.log
 .env
 .env.*
 .idea/

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="850" viewBox="0 0 1840 850" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="band" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D9483B"/><stop offset="0.5" stop-color="#D9483B"/><stop offset="0.5" stop-color="#2F6FDE"/><stop offset="1" stop-color="#2F6FDE"/></linearGradient>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#EEF2F6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#C3CFDB" stroke-width="4"/></pattern>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3D6A93"/></marker>
+</defs>
+<rect width="1840" height="850" fill="#FFFFFF"/>
+<text x="56" y="70" font-size="44" font-weight="700" fill="#13294B" text-anchor="start">NEUROSYNC protocol-to-data architecture</text>
+<text x="56" y="108" font-size="23" font-weight="400" fill="#56687A" text-anchor="start">Three evidence layers, each archived separately and cited for its own question, linked by two keys.</text>
+<rect x="56" y="146" width="556" height="420" rx="16" fill="#FFFFFF" stroke="#23466E" stroke-width="3"/>
+<path d="M56,162 a16,16 0 0 1 16,-16 h524 a16,16 0 0 1 16,16 v40 h-556 z" fill="#23466E"/>
+<text x="334.0" y="183" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">Procedural-record layer</text>
+<text x="88" y="248" font-size="28" font-weight="700" fill="#13294B" text-anchor="start">Protocol record</text>
+<text x="88" y="280" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Archived: protocols.io (DOI)</text>
+<rect x="80" y="300" width="508" height="54" rx="12" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="100" y="335" font-size="21" font-weight="700" fill="#23466E" text-anchor="start">What was the study designed to do?</text>
+<text x="88" y="394" font-size="15" font-weight="700" fill="#56687A" text-anchor="start">CONTAINS</text>
+<circle cx="96" cy="424" r="4" fill="#23466E"/>
+<text x="110" y="430" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Study rationale</text>
+<circle cx="96" cy="456" r="4" fill="#23466E"/>
+<text x="110" y="462" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Red and blue lighting conditions</text>
+<circle cx="96" cy="488" r="4" fill="#23466E"/>
+<text x="110" y="494" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Task pairing with binaural-beat audio</text>
+<circle cx="96" cy="520" r="4" fill="#23466E"/>
+<text x="110" y="526" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Stage order</text>
+<rect x="642" y="146" width="556" height="420" rx="16" fill="#FFFFFF" stroke="#8C3352" stroke-width="3"/>
+<path d="M642,162 a16,16 0 0 1 16,-16 h524 a16,16 0 0 1 16,16 v40 h-556 z" fill="#8C3352"/>
+<text x="920.0" y="183" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">Implementation layer</text>
+<text x="674" y="248" font-size="28" font-weight="700" fill="#13294B" text-anchor="start">Web workflow</text>
+<text x="674" y="280" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Archived: GitHub repository and Zenodo release</text>
+<rect x="666" y="300" width="508" height="54" rx="12" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="686" y="335" font-size="21" font-weight="700" fill="#8C3352" text-anchor="start">What was programmed to run?</text>
+<text x="674" y="394" font-size="15" font-weight="700" fill="#56687A" text-anchor="start">CONTAINS</text>
+<circle cx="682" cy="424" r="4" fill="#8C3352"/>
+<text x="696" y="430" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Stage routes and transitions</text>
+<circle cx="682" cy="456" r="4" fill="#8C3352"/>
+<text x="696" y="462" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Programmed timers</text>
+<circle cx="682" cy="488" r="4" fill="#8C3352"/>
+<text x="696" y="494" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Survey links</text>
+<circle cx="682" cy="520" r="4" fill="#8C3352"/>
+<text x="696" y="526" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Task and audio assets</text>
+<rect x="1228" y="146" width="556" height="420" rx="16" fill="#FFFFFF" stroke="#2B6B4F" stroke-width="3"/>
+<path d="M1228,162 a16,16 0 0 1 16,-16 h524 a16,16 0 0 1 16,16 v40 h-556 z" fill="#2B6B4F"/>
+<text x="1506.0" y="183" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">Session-archive layer</text>
+<text x="1260" y="248" font-size="28" font-weight="700" fill="#13294B" text-anchor="start">Session archive</text>
+<text x="1260" y="280" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Archived: Zenodo (non-video, restricted); video local</text>
+<rect x="1252" y="300" width="508" height="54" rx="12" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="1272" y="335" font-size="21" font-weight="700" fill="#2B6B4F" text-anchor="start">What was recorded and retained?</text>
+<text x="1260" y="394" font-size="15" font-weight="700" fill="#56687A" text-anchor="start">CONTAINS</text>
+<circle cx="1268" cy="424" r="4" fill="#2B6B4F"/>
+<text x="1282" y="430" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Surveys, EEG, physiology, and video</text>
+<circle cx="1268" cy="456" r="4" fill="#2B6B4F"/>
+<text x="1282" y="462" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Survey-submission timestamps</text>
+<circle cx="1268" cy="488" r="4" fill="#2B6B4F"/>
+<text x="1282" y="494" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Presence and usability flags</text>
+<circle cx="1268" cy="520" r="4" fill="#2B6B4F"/>
+<text x="1282" y="526" font-size="20" font-weight="400" fill="#2B3A4A" text-anchor="start">Operator log</text>
+<text x="56" y="600" font-size="26" font-weight="700" fill="#13294B" text-anchor="start">Linkage keys</text>
+<path d="M334.0,570 V624" stroke="#3D6A93" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M920.0,570 V624" stroke="#3D6A93" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M1506.0,570 V624" stroke="#3D6A93" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="56" y="624" width="1728" height="112" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<rect x="72" y="640" width="210" height="44" rx="22" fill="#13294B" stroke="none" stroke-width="2"/>
+<text x="177" y="669" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage identity</text>
+<rect x="300" y="640" width="196" height="44" rx="10" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="398.0" y="669" font-size="18" font-weight="700" fill="#13294B" text-anchor="middle">Entry survey</text>
+<rect x="508" y="640" width="196" height="44" rx="10" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="606.0" y="669" font-size="18" font-weight="700" fill="#13294B" text-anchor="middle">Acclimation</text>
+<rect x="716" y="640" width="196" height="44" rx="10" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="814.0" y="669" font-size="18" font-weight="700" fill="#13294B" text-anchor="middle">Eyes-open rest</text>
+<rect x="924" y="640" width="196" height="44" rx="10" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="1022.0" y="669" font-size="18" font-weight="700" fill="#13294B" text-anchor="middle">Task block 1</text>
+<rect x="1132" y="640" width="196" height="44" rx="10" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="1230.0" y="669" font-size="18" font-weight="700" fill="#13294B" text-anchor="middle">Interim survey</text>
+<rect x="1340" y="640" width="196" height="44" rx="10" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="1438.0" y="669" font-size="18" font-weight="700" fill="#13294B" text-anchor="middle">Task block 2</text>
+<rect x="1548" y="640" width="196" height="44" rx="10" fill="#EAF1F9" stroke="none" stroke-width="2"/>
+<text x="1646.0" y="669" font-size="18" font-weight="700" fill="#13294B" text-anchor="middle">Final survey</text>
+<text x="72" y="718" font-size="19" font-weight="400" fill="#56687A" text-anchor="start">The same seven stages are named in the protocol record, implemented as routes and timers, and anchored in each session by survey timestamps.</text>
+<rect x="56" y="752" width="1728" height="76" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<rect x="72" y="768" width="210" height="44" rx="22" fill="#2B6B4F" stroke="none" stroke-width="2"/>
+<text x="177" y="797" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Session ID</text>
+<text x="300" y="799" font-size="24" font-weight="700" font-family="Menlo, Consolas, Courier New, monospace"><tspan fill="#13294B">P01–P40</tspan><tspan fill="#7F93A8">_</tspan><tspan fill="#D9483B">red</tspan><tspan fill="#7F93A8">|</tspan><tspan fill="#2F6FDE">blue</tspan><tspan fill="#7F93A8">_</tspan><tspan fill="#1E6E8C">t1–t4</tspan></text>
+<text x="640" y="798" font-size="19" font-weight="400" fill="#56687A" text-anchor="start">links each session's lighting group, time-of-day stratum, and all of its records in the archive.</text>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "source_matrix": "/mnt/data/taskwork/analysis/outputs/layer1_analysis_ready_data/18_curated_analysis_matrix/results/research_curated_analysis_matrix.csv",
+  "qc_tier": "strict",
+  "core_phases": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "strict_rows": 208,
+  "strict_sessions": 36,
+  "strict_session_condition_counts": {
+    "blue": 18,
+    "red": 18
+  },
+  "strict_condition_time_balance": {
+    "t1": {
+      "blue": 3,
+      "red": 6
+    },
+    "t2": {
+      "blue": 6,
+      "red": 4
+    },
+    "t3": {
+      "blue": 4,
+      "red": 5
+    },
+    "t4": {
+      "blue": 5,
+      "red": 3
+    }
+  },
+  "bootstrap_iterations": 5000,
+  "permutation_iterations": 10000,
+  "permutation_scheme": "behavior session blocks deranged within light_condition x time_cluster strata; phase order retained; identical mapping shared across pairs; residualization refit each draw",
+  "permutation_familywise_calibration": "max absolute residualized correlation across five highlighted physiological pairs",
+  "seed": 20261013,
+  "pairs": [
+    "CTRL",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ]
+}

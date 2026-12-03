@@ -1,0 +1,63 @@
+{
+  "script": "11_run_research_analysis.py",
+  "version": "v4_repeated_measures_and_manuscript_candidates",
+  "run_timestamp_utc": "2026-05-10T16:25:18+00:00",
+  "scipy_available": true,
+  "matplotlib_available": true,
+  "analysis_start_phase_order": 3,
+  "baseline_phase_order": 4,
+  "bootstrap_iters": 1000,
+  "random_seed": 20260510,
+  "n_phase_rows": 320,
+  "n_session_rows": 40,
+  "n_curated_research_features": 52,
+  "n_primary_features": 22,
+  "n_exploratory_features": 30,
+  "feature_families": {
+    "survey": 17,
+    "eeg_bandpower": 10,
+    "video_behavior": 10,
+    "eeg_regional_bandpower": 6,
+    "empatica_eda": 2,
+    "empatica_temperature": 2,
+    "empatica_motion": 2,
+    "eeg_band_ratio": 2,
+    "empatica_bvp": 1
+  },
+  "n_dataset_evidence_rows": 5,
+  "n_phase_descriptive_rows": 624,
+  "n_condition_contrast_rows": 448,
+  "n_phase_contrast_rows": 420,
+  "n_baseline_relative_rows": 350,
+  "n_multimodal_correlation_rows": 488,
+  "n_repeated_measures_correlation_rows": 308,
+  "n_qc_sensitivity_rows": 678,
+  "n_robust_findings_rows": 853,
+  "n_robust_findings_true": 126,
+  "n_manuscript_candidate_findings": 73,
+  "robust_thresholds": {
+    "alpha": 0.05,
+    "min_condition_abs_g": 0.3,
+    "min_phase_abs_dz": 0.3,
+    "min_corr_abs_rho": 0.25,
+    "min_rm_corr_abs_r": 0.2,
+    "corr_qc_abs_tolerance": 0.03,
+    "corr_qc_rel_tolerance": 0.1
+  },
+  "n_key_findings_rows": 4,
+  "generated_figures": [
+    "figures_svg/research/fig_research_condition_effect_map.svg",
+    "figures_svg/research/fig_research_phase_contrast_map.svg",
+    "figures_svg/research/fig_research_multimodal_correlation_map.svg"
+  ],
+  "interpretation_constraints": [
+    "Task1 vs Task2 is a protocol-stage contrast, not a pure 10 Hz vs 40 Hz causal contrast.",
+    "EEG outputs are phase/block summaries, not stimulus-locked ERP or ASSR claims.",
+    "Video outputs are behavioral proxies, not emotion/stress/attention ground truth.",
+    "Condition contrasts are associative and should not be overinterpreted causally.",
+    "Primary outcomes are curated; exploratory outcomes must be labelled as exploratory."
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "validation_warnings": []
+}

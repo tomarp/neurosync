@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="1070" viewBox="0 0 1840 1070" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="band" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D9483B"/><stop offset="0.5" stop-color="#D9483B"/><stop offset="0.5" stop-color="#2F6FDE"/><stop offset="1" stop-color="#2F6FDE"/></linearGradient>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#EEF2F6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#C3CFDB" stroke-width="4"/></pattern>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3D6A93"/></marker>
+</defs>
+<rect width="1840" height="1070" fill="#FFFFFF"/>
+<text x="56" y="70" font-size="44" font-weight="700" fill="#13294B" text-anchor="start">NEUROSYNC traceability evidence</text>
+<text x="56" y="108" font-size="23" font-weight="400" fill="#56687A" text-anchor="start">Results of the five assessment criteria (i)–(v) for the 40-session cohort (Section 7).</text>
+<rect x="56" y="136" width="1728" height="318" rx="16" fill="#F4F7FA" stroke="#D5DFE8" stroke-width="2"/>
+<text x="88" y="180" font-size="26" font-weight="700" fill="#13294B" text-anchor="start">(i) Stage identity and (ii) stage timing</text>
+<rect x="88" y="202" width="220" height="56" rx="12" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="198.0" y="237" font-size="20" font-weight="700" fill="#13294B" text-anchor="middle">Entry survey</text>
+<path d="M310,230 h14" stroke="#3D6A93" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="328" y="202" width="220" height="56" rx="12" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="438.0" y="237" font-size="20" font-weight="700" fill="#13294B" text-anchor="middle">Acclimation</text>
+<path d="M550,230 h14" stroke="#3D6A93" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="568" y="202" width="220" height="56" rx="12" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="678.0" y="237" font-size="20" font-weight="700" fill="#13294B" text-anchor="middle">Eyes-open rest</text>
+<path d="M790,230 h14" stroke="#3D6A93" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="808" y="202" width="220" height="56" rx="12" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="918.0" y="237" font-size="20" font-weight="700" fill="#13294B" text-anchor="middle">Task block 1</text>
+<path d="M1030,230 h14" stroke="#3D6A93" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="1048" y="202" width="220" height="56" rx="12" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="1158.0" y="237" font-size="20" font-weight="700" fill="#13294B" text-anchor="middle">Interim survey</text>
+<path d="M1270,230 h14" stroke="#3D6A93" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="1288" y="202" width="220" height="56" rx="12" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="1398.0" y="237" font-size="20" font-weight="700" fill="#13294B" text-anchor="middle">Task block 2</text>
+<path d="M1510,230 h14" stroke="#3D6A93" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="1528" y="202" width="220" height="56" rx="12" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="1638.0" y="237" font-size="20" font-weight="700" fill="#13294B" text-anchor="middle">Final survey</text>
+<path d="M332,272 v12 H1264 v-12" stroke="#2E9E6B" stroke-width="4" fill="none"/>
+<text x="332" y="314" font-size="19" font-weight="700" fill="#1F6E49" text-anchor="start">Entry → interim submission</text>
+<text x="332" y="338" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">minimum 17.7 min (timed stages 17.5 min); median 19.5</text>
+<path d="M1292,272 v12 H1744 v-12" stroke="#2E9E6B" stroke-width="4" fill="none"/>
+<text x="1292" y="314" font-size="19" font-weight="700" fill="#1F6E49" text-anchor="start">Interim → final submission</text>
+<text x="1292" y="338" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">minimum 12.1 min (timed stages 10 min); median 13.7</text>
+<path d="M96,384 l7.0,7.0 l13.0,-15.0" stroke="#2E9E6B" stroke-width="5.0" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="392" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">(i) All seven stages identified in the protocol record and mapped, in the same order, to the implemented web workflow.</text>
+<path d="M96,420 l7.0,7.0 l13.0,-15.0" stroke="#2E9E6B" stroke-width="5.0" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="428" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">(ii) No session shorter than its timed stages between survey submissions (0/40).</text>
+<rect x="56" y="486" width="1010" height="520" rx="16" fill="#F4F7FA" stroke="#D5DFE8" stroke-width="2"/>
+<text x="88" y="530" font-size="26" font-weight="700" fill="#13294B" text-anchor="start">(iii) Linkage and (iv) presence and usability</text>
+<text x="88" y="560" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Sessions in which each record is present and linked to the session identifier (n = 40).</text>
+<text x="88" y="609" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">Lighting group and time-of-day stratum</text>
+<rect x="540" y="592" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="592" width="300.0" height="20" rx="10" fill="#1E6E8C"/>
+<text x="854" y="609" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">40/40</text>
+<text x="88" y="653" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">Entry, interim, and final surveys</text>
+<rect x="540" y="636" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="636" width="300.0" height="20" rx="10" fill="#1E6E8C"/>
+<text x="854" y="653" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">40/40</text>
+<text x="88" y="697" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">Peripheral physiology</text>
+<rect x="540" y="680" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="680" width="300.0" height="20" rx="10" fill="#1E6E8C"/>
+<text x="854" y="697" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">40/40</text>
+<text x="88" y="741" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">Participant video</text>
+<rect x="540" y="724" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="724" width="300.0" height="20" rx="10" fill="#1E6E8C"/>
+<text x="854" y="741" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">40/40</text>
+<text x="88" y="785" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">Session metadata and timestamps</text>
+<rect x="540" y="768" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="768" width="300.0" height="20" rx="10" fill="#1E6E8C"/>
+<text x="854" y="785" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">40/40</text>
+<text x="88" y="829" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">EEG record retained</text>
+<rect x="540" y="812" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="812" width="292.5" height="20" rx="10" fill="#C9801E"/>
+<text x="854" y="829" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">39/40</text>
+<text x="924" y="829" font-size="17" font-weight="400" fill="#56687A" text-anchor="start">P01 invalid</text>
+<text x="88" y="873" font-size="20" font-weight="400" fill="#13294B" text-anchor="start">Usable EEG in both task blocks</text>
+<rect x="540" y="856" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="856" width="285.0" height="20" rx="10" fill="#C9801E"/>
+<text x="854" y="873" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">38/40</text>
+<text x="924" y="873" font-size="17" font-weight="400" fill="#56687A" text-anchor="start">P01, P03</text>
+<line x1="88" y1="892" x2="1034" y2="892" stroke="#D5DFE8" stroke-width="2"/>
+<text x="88" y="925" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">Core traceability (required non-EEG records)</text>
+<rect x="540" y="908" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="908" width="300.0" height="20" rx="10" fill="#2E9E6B"/>
+<text x="854" y="925" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">40/40</text>
+<text x="88" y="969" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">Extended traceability (+ task-block EEG)</text>
+<rect x="540" y="952" width="300" height="20" rx="10" fill="#E3EAF1"/>
+<rect x="540" y="952" width="285.0" height="20" rx="10" fill="#C9801E"/>
+<text x="854" y="969" font-size="20" font-weight="700" fill="#13294B" text-anchor="start">38/40</text>
+<rect x="1096" y="486" width="688" height="520" rx="16" fill="#F4F7FA" stroke="#D5DFE8" stroke-width="2"/>
+<text x="1128" y="530" font-size="26" font-weight="700" fill="#13294B" text-anchor="start">(v) Operator-logged events</text>
+<text x="1128" y="560" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Contemporaneous log, linked to each session as annotations.</text>
+<rect x="1128" y="582" width="300" height="100" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="1148" y="636" font-size="40" font-weight="700" fill="#1E6E8C" text-anchor="start">40 / 40</text>
+<text x="1148" y="666" font-size="17" font-weight="400" fill="#56687A" text-anchor="start">sessions covered by the log</text>
+<rect x="1444" y="582" width="300" height="100" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<text x="1464" y="636" font-size="40" font-weight="700" fill="#1E6E8C" text-anchor="start">25</text>
+<text x="1464" y="666" font-size="17" font-weight="400" fill="#56687A" text-anchor="start">sessions with ≥ 1 event</text>
+<text x="1128" y="722" font-size="17" font-weight="400" fill="#56687A" text-anchor="start">Sessions per event category (a session may have several)</text>
+<text x="1128" y="764" font-size="18" font-weight="400" fill="#13294B" text-anchor="start">EEG interruption or channel issue</text>
+<rect x="1476" y="749" width="210" height="18" rx="9" fill="#E3EAF1"/>
+<rect x="1476" y="749" width="94.5" height="18" rx="9" fill="#53636F"/>
+<text x="1698" y="764" font-size="18" font-weight="700" fill="#13294B" text-anchor="start">18</text>
+<text x="1128" y="804" font-size="18" font-weight="400" fill="#13294B" text-anchor="start">Survey delayed or out of sequence</text>
+<rect x="1476" y="789" width="210" height="18" rx="9" fill="#E3EAF1"/>
+<rect x="1476" y="789" width="42.0" height="18" rx="9" fill="#53636F"/>
+<text x="1698" y="804" font-size="18" font-weight="700" fill="#13294B" text-anchor="start">8</text>
+<text x="1128" y="844" font-size="18" font-weight="400" fill="#13294B" text-anchor="start">Platform crash or restart</text>
+<rect x="1476" y="829" width="210" height="18" rx="9" fill="#E3EAF1"/>
+<rect x="1476" y="829" width="21.0" height="18" rx="9" fill="#53636F"/>
+<text x="1698" y="844" font-size="18" font-weight="700" fill="#13294B" text-anchor="start">4</text>
+<text x="1128" y="884" font-size="18" font-weight="400" fill="#13294B" text-anchor="start">Video or webcam interruption</text>
+<rect x="1476" y="869" width="210" height="18" rx="9" fill="#E3EAF1"/>
+<rect x="1476" y="869" width="21.0" height="18" rx="9" fill="#53636F"/>
+<text x="1698" y="884" font-size="18" font-weight="700" fill="#13294B" text-anchor="start">4</text>
+<text x="1128" y="924" font-size="18" font-weight="400" fill="#13294B" text-anchor="start">Audio or headphone disruption</text>
+<rect x="1476" y="909" width="210" height="18" rx="9" fill="#E3EAF1"/>
+<rect x="1476" y="909" width="10.5" height="18" rx="9" fill="#53636F"/>
+<text x="1698" y="924" font-size="18" font-weight="700" fill="#13294B" text-anchor="start">2</text>
+<text x="1128" y="976" font-size="17" font-weight="400" fill="#56687A" text-anchor="start" font-style="italic">Two raw survey timestamps corrected (P03, P05); raw exports kept.</text>
+<text x="56" y="1044" font-size="19" font-weight="400" fill="#56687A" text-anchor="start" font-style="italic">The assessment concerns record linkage, completeness, and provenance; it does not establish signal validity or lighting or auditory effects.</text>
+</svg>

@@ -1,143 +1,131 @@
 #!/usr/bin/env python3
-"""Validate that the public package is complete and contains no row-level data."""
+"""Check that everything this repository publishes is safe to publish.
+
+The published file set is exactly what git tracks or would track (everything
+not excluded by .gitignore). Every published file is checked for:
+
+- row-level participant data (session or participant identifier columns,
+  the analysis matrix, raw-data and archive formats);
+- private information (home-directory paths, credentials, e-mail addresses,
+  exact recording timestamps);
+- internal review material.
+
+It also checks that the release manifest (MANIFEST.sha256) matches the files.
+
+    python tests/validate_public_release.py                  # check
+    python tests/validate_public_release.py --write-manifest  # after intended changes
+"""
 
 from __future__ import annotations
 
+import argparse
 import csv
 import hashlib
 import re
+import subprocess
 import sys
-import argparse
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
-TEXT_SUFFIXES = {".py", ".md", ".txt", ".csv", ".json", ".yml", ".yaml", ".cff", ".svg"}
-FORBIDDEN_NAMES = {
-    "research_curated_analysis_matrix.csv",
-}
+MANIFEST = ROOT / "MANIFEST.sha256"
+
+REQUIRED = [
+    "README.md", "LICENSE", "LICENSE-OUTPUTS.md", "CITATION.cff", "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md", "SECURITY.md", "requirements.txt", "data/README.md",
+    "code/run_pipeline.py", "code/workflow.py",
+    "studies/pbc_bae/README.md", "studies/pbc_bae/run_analysis.py",
+    "studies/pbc_bae/results/pbc/pbc_primary_residualized_associations.csv",
+]
+TEXT_SUFFIXES = {".py", ".md", ".txt", ".csv", ".json", ".yml", ".yaml", ".cff", ".svg", ".html", ".log"}
+FORBIDDEN_NAMES = {"research_curated_analysis_matrix.csv"}
+FORBIDDEN_SUFFIXES = {".mp4", ".avi", ".mov", ".mkv", ".edf", ".fif", ".xlsx", ".zip", ".avro", ".task"}
+ROW_LEVEL_HEADERS = {"session_id", "participant_id", "start_time_local", "end_time_local",
+                     "measurement_date", "measurement_time"}
 FORBIDDEN_PATTERNS = {
-    "absolute Windows user path": re.compile(r"[A-Za-z]:\\Users\\", re.I),
-    "Unix home path": re.compile(r"/(?:home|Users)/[^/\s]+/", re.I),
+    "home-directory path": re.compile(r"(?:[A-Za-z]:\\Users\\|/(?:home|Users)/[^/\s]+/)", re.I),
     "credential assignment": re.compile(r"(?:api[_-]?key|password|secret|access[_-]?token)\s*[:=]\s*['\"][^'\"]+", re.I),
     "internal review artifact": re.compile(r"reviewer[_ -]?comment|manuscript[_ -]?insertion|response[_ -]?matrix", re.I),
-    "internal planning language": re.compile(r"before final submission|project roadmap|internal work root", re.I),
-    "exact ISO timestamp": re.compile(r"20\d{2}-\d{2}-\d{2}T\d{2}:\d{2}"),
+    "internal planning language": re.compile(r"before final submission|project roadmap", re.I),
+    # Any date from the data-collection year (sessions ran in 2025). Analysis run dates are allowed.
+    "recording-period date": re.compile(r"2025-\d{2}-\d{2}|\b\d{1,2}/\d{1,2}/2025\b"),
     "email address": re.compile(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", re.I),
 }
-ROW_LEVEL_HEADERS = {
-    "session_id",
-    "participant_id",
-    "start_time_local",
-    "end_time_local",
-    "measurement_date",
-    "measurement_time",
-}
-MANIFEST_EXCLUDES = {"MANIFEST.sha256"}
-MANIFEST_EXCLUDED_PARTS = {".git", ".venv", "__pycache__", ".pytest_cache", "generated"}
+# Tables whose date/time columns describe environmental measurements, not people:
+# the test-room light measurements used for the manuscript's lighting metrology.
+ROW_LEVEL_EXEMPT: set[str] = set()
+# Files allowed to contain the patterns above (this file defines them).
+PATTERN_EXEMPT = {"tests/validate_public_release.py"}
+# Public contact addresses that may appear (e.g. GitHub no-reply).
+ALLOWED_EMAILS = re.compile(r"noreply\.github\.com$|^noreply@", re.I)
 
 
-def fail(message: str) -> None:
-    print(f"ERROR: {message}")
-    raise SystemExit(1)
+def published_files() -> list[str]:
+    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
+                         cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return sorted(p for p in out.split("\0") if p and (ROOT / p).is_file() and p != "MANIFEST.sha256")
 
 
-def release_files() -> list[Path]:
-    """Return files that belong in the portable public-release manifest."""
-    return sorted(
-        path
-        for path in ROOT.rglob("*")
-        if path.is_file()
-        and path.name not in MANIFEST_EXCLUDES
-        and not MANIFEST_EXCLUDED_PARTS.intersection(path.relative_to(ROOT).parts)
-    )
-
-
-def write_manifest() -> None:
-    lines = [
-        f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.relative_to(ROOT).as_posix()}"
-        for path in release_files()
-    ]
-    (ROOT / "MANIFEST.sha256").write_text("\n".join(lines) + "\n", encoding="utf-8")
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--write-manifest",
-        action="store_true",
-        help="Regenerate MANIFEST.sha256 after intentional release changes.",
-    )
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--write-manifest", action="store_true", help="Regenerate MANIFEST.sha256.")
     args = parser.parse_args()
 
-    required = [
-        ROOT / "README.md",
-        ROOT / "LICENSE",
-        ROOT / "LICENSE-OUTPUTS.md",
-        ROOT / "CITATION.cff",
-        ROOT / "CONTRIBUTING.md",
-        ROOT / "CODE_OF_CONDUCT.md",
-        ROOT / "SECURITY.md",
-        ROOT / "docs" / "STUDY_EXTENSIONS.md",
-        ROOT / "analysis" / "run_pbc_analysis.py",
-        ROOT / "analysis" / "run_design_sensitivity.py",
-        ROOT / "results" / "pbc_residualized_associations.csv",
-        ROOT / "figures" / "main" / "fig_05_cross_modal_behavioral_convergence.svg",
-    ]
-    for path in required:
-        if not path.is_file() or path.stat().st_size == 0:
-            fail(f"missing required public artifact: {path.relative_to(ROOT)}")
+    files = published_files()
+    problems: list[str] = []
 
-    for path in ROOT.rglob("*"):
-        if not path.is_file():
-            continue
+    for rel in REQUIRED:
+        if rel not in files:
+            problems.append(f"required file missing: {rel}")
+
+    for rel in files:
+        path = ROOT / rel
         if path.name in FORBIDDEN_NAMES:
-            fail(f"forbidden internal or row-level file: {path.relative_to(ROOT)}")
-        if path.suffix.lower() in {".mp4", ".avi", ".mov", ".edf", ".fif", ".xlsx", ".zip"}:
-            fail(f"raw-data or archive file is not permitted: {path.relative_to(ROOT)}")
+            problems.append(f"row-level analysis data must not be published: {rel}")
+        if path.suffix.lower() in FORBIDDEN_SUFFIXES:
+            problems.append(f"raw-data, model or archive file must not be published: {rel}")
         if path.suffix.lower() not in TEXT_SUFFIXES:
             continue
         text = path.read_text(encoding="utf-8-sig", errors="replace")
-        if path.resolve() != Path(__file__).resolve():
+        if rel not in PATTERN_EXEMPT:
             for label, pattern in FORBIDDEN_PATTERNS.items():
-                if pattern.search(text):
-                    fail(f"{label} found in {path.relative_to(ROOT)}")
-        if path.suffix.lower() == ".csv":
+                for m in pattern.finditer(text):
+                    if label == "email address" and ALLOWED_EMAILS.search(m.group()):
+                        continue
+                    problems.append(f"{label} in {rel}: {m.group()[:60]!r}")
+                    break
+        if path.suffix.lower() == ".csv" and rel not in ROW_LEVEL_EXEMPT:
             header = next(csv.reader(text.splitlines()), [])
-            disclosed = ROW_LEVEL_HEADERS.intersection(header)
+            disclosed = ROW_LEVEL_HEADERS.intersection(h.strip() for h in header)
             if disclosed:
-                fail(f"row-level columns {sorted(disclosed)} found in {path.relative_to(ROOT)}")
+                problems.append(f"row-level columns {sorted(disclosed)} in {rel}")
 
-    figures = list((ROOT / "figures").rglob("*.svg"))
-    if len(figures) != 10:
-        fail(f"expected 10 SVG publication assets, found {len(figures)}")
+    if args.write_manifest and not problems:
+        MANIFEST.write_text("".join(f"{sha256(ROOT / r)}  {r}\n" for r in files), encoding="utf-8")
+    if MANIFEST.exists():
+        listed = {}
+        for line in MANIFEST.read_text(encoding="utf-8").splitlines():
+            digest, rel = line.split("  ", 1)
+            listed[rel] = digest
+        for rel in sorted(set(files) - set(listed)):
+            problems.append(f"not in MANIFEST.sha256: {rel}")
+        for rel in sorted(set(listed) - set(files)):
+            problems.append(f"in MANIFEST.sha256 but not published: {rel}")
+        for rel in sorted(set(files) & set(listed)):
+            if sha256(ROOT / rel) != listed[rel]:
+                problems.append(f"checksum differs from MANIFEST.sha256: {rel}")
+    else:
+        problems.append("MANIFEST.sha256 is missing; run with --write-manifest")
 
-    manifest = ROOT / "MANIFEST.sha256"
-    if args.write_manifest:
-        write_manifest()
-    if manifest.exists():
-        manifested: set[str] = set()
-        for line in manifest.read_text(encoding="utf-8-sig").splitlines():
-            expected, relative = line.split("  ", 1)
-            if relative in manifested:
-                fail(f"duplicate manifest entry: {relative}")
-            manifested.add(relative)
-            artifact = ROOT / relative
-            if not artifact.is_file():
-                fail(f"manifest artifact is missing: {relative}")
-            actual = hashlib.sha256(artifact.read_bytes()).hexdigest()
-            if actual != expected:
-                fail(f"checksum mismatch: {relative}")
-        expected_paths = {path.relative_to(ROOT).as_posix() for path in release_files()}
-        missing = expected_paths - manifested
-        extra = manifested - expected_paths
-        if missing or extra:
-            fail(
-                "manifest inventory mismatch: "
-                f"missing={sorted(missing)}, extra={sorted(extra)}"
-            )
-
-    print(f"Public-release validation passed: {len(figures)} SVG figures, no prohibited files or patterns, and valid checksums.")
+    if problems:
+        print(f"Public-release validation FAILED ({len(problems)} problems):")
+        for p in problems:
+            print(f"  - {p}")
+        return 1
+    print(f"Public-release validation passed: {len(files)} published files, no private data, manifest valid.")
     return 0
 
 

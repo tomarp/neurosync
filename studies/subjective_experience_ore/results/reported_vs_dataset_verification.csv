@@ -1,0 +1,19 @@
+outcome,block,reported,attributed_item,dataset_value,dataset_rounded,match,item_reproducing_reported_values
+Engagement,block_1,3.95,task_engagement,3.95,3.95,True,
+Engagement,block_2,5.12,task_engagement,5.125,5.12,True,
+Focus,block_1,3.62,task_focus,3.625,3.62,True,
+Focus,block_2,4.75,task_focus,4.75,4.75,True,
+Overall relaxation/alertness,block_1,3.52,overall_relaxation_alertness,3.925,3.92,False,last_task_alertness
+Overall relaxation/alertness,block_2,4.25,overall_relaxation_alertness,4.375,4.38,False,last_task_alertness
+Task difficulty,block_1,3.55,last_task_difficulty,3.55,3.55,True,
+Task difficulty,block_2,4.17,last_task_difficulty,4.175,4.17,True,
+Room acoustics,block_1,2.8,acoustic_assessment,2.8,2.8,True,
+Room acoustics,block_2,2.75,acoustic_assessment,2.75,2.75,True,
+Acoustic satisfaction,block_1,2.83,acoustic_satisfaction,2.825,2.83,True,
+Acoustic satisfaction,block_2,2.6,acoustic_satisfaction,2.6,2.6,True,
+Noisy / very noisy,block_1,20.0,acoustic_assessment,20.0,20.0,True,
+Noisy / very noisy,block_2,20.0,acoustic_assessment,20.0,20.0,True,
+Dissatisfied / strongly dissatisfied,block_1,17.0,acoustic_satisfaction,17.0,17.0,True,
+Dissatisfied / strongly dissatisfied,block_2,20.0,acoustic_satisfaction,20.0,20.0,True,
+Prefer quieter conditions,block_1,25.0,acoustic_preference,25.0,25.0,True,
+Prefer quieter conditions,block_2,26.0,acoustic_preference,26.0,26.0,True,

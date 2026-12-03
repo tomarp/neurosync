@@ -1,0 +1,9 @@
+outcome,item_id,conference_scale,deployed_scale,deployed_question,lowest_option,highest_option,note
+Engagement,task_engagement,1–7,1–9,How engaging did you find the tasks overall?,Not engaging,Almost completely engaging,Worded for the tasks in general. The conference paper described a 1–7 scale.
+Focus,task_focus,1–7,1–7,How focused did you feel during the tasks?,Not focused,Extremely focused,Worded for the tasks in general.
+Alertness during the last task,last_task_alertness,1–7,1–9,How would you rate your alertness during the last task?,Not alert,Almost completely alert,"The conference values 3.52 and 4.25 are this item; the conference paper labelled it overall relaxation/alertness. Two options were both labelled 3 in the deployed form (Neutral, Somewhat alert)."
+Overall relaxation/alertness during the session,overall_relaxation_alertness,not reported,1–9,How would you rate your overall level of relaxation/alertness during this session?,Very relaxed,Almost fully alert,Not reported in the conference paper; added in the ORE report.
+Difficulty of the last task,last_task_difficulty,1–7,1–9,How would you rate the difficulty of last task activity?,Very easy,Almost impossible,"One item per survey, referring to the task just completed. The planning instrument had two task-specific questions."
+Room acoustics,acoustic_assessment,1–5,1–5,How do you assess the acoustics of the room?,Very noisy,Very quiet,Higher means quieter.
+Acoustic satisfaction,acoustic_satisfaction,1–5,1–5,How satisfied are you with the acoustics?,Very dissatisfied,Very satisfied,Higher means more satisfied.
+Acoustic preference,acoustic_preference,categorical,categorical,Would you prefer the acoustic environment to be:,Louder,Quieter,"Options: louder, no change, quieter."
