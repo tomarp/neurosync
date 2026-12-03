@@ -1,5 +1,7 @@
 # NEUROSYNC
 
+*Neurophysiological Synchronization in Multisensory Environments*
+
 NEUROSYNC is a multimodal human-building experiment on auditory stimulation
 under chromatic ambient lighting. Forty participants each completed one seated
 session in the NEXT.ROOM test room at the University of Perugia. Each session
@@ -91,8 +93,8 @@ python studies/preliminary_findings_aia/run_analysis.py
 |---|---|
 | Study protocol | https://doi.org/10.17504/protocols.io.rm7vz4e52lx1/v1 |
 | Dataset (restricted, non-video) | https://doi.org/10.5281/zenodo.20733804 |
-| Experiment platform | https://github.com/tomarp/neurosync-platform · https://neurosync.ptomar.com |
-| Platform software archive | https://doi.org/10.5281/zenodo.19356073 |
+| Experiment platform (NEUROSYNC experiment platform: multisensory experiments in the browser) | https://github.com/tomarp/neurosync-platform · https://neurosync.ptomar.com |
+| Platform software archive | https://doi.org/10.5281/zenodo.19356073 (v2.0.0: https://doi.org/10.5281/zenodo.24793961; v1.0.0, used for data collection: https://doi.org/10.5281/zenodo.19356074) |
 
 ## Privacy, integrity and licenses
 

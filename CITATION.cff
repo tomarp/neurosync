@@ -1,6 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite this repository for its code and aggregate outputs, the protocols.io record for the NEUROSYNC study design, and the Zenodo record for the dataset."
 title: "NEUROSYNC study: analysis code and public research outputs"
+abstract: >
+  NEUROSYNC (Neurophysiological Synchronization in Multisensory Environments) is a multimodal human-building experiment on
+  auditory stimulation under chromatic ambient lighting. This repository holds the
+  processing and analysis code, aggregate results and figures of its studies.
 type: software
 version: 1.0.0
 date-released: 2026-06-19
