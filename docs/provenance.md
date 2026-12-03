@@ -55,6 +55,10 @@ data/raw/00_source_exports            original EEG, Empatica, survey and light e
    10.5281/zenodo.19356074. That DOI archives v1.0.0, which has the same
    procedure and timings (v1.1.0 only removed release documents). The
    citation will be corrected at revision.
-5. The platform version used during data collection is preserved in the
+5. The repository was renamed from `tomarp/neurosync` to
+   `tomarp/neurosync-project` in December 2026. The submitted BAE and JBE
+   manuscripts cite the old address, which GitHub redirects to the new one;
+   the citations will be updated at revision.
+6. The platform version used during data collection is preserved in the
    public repository `tomarp/auditory_stimulation`; see the platform's
    `docs/version-history.md`.

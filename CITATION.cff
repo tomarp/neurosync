@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite this repository for its code and aggregate outputs, the protocols.io record for the NEUROSYNC study design, and the Zenodo record for the dataset."
-title: "NEUROSYNC study: analysis code and public research outputs"
+title: "NEUROSYNC project: analysis code and public research outputs"
+repository-code: "https://github.com/tomarp/neurosync-project"
+url: "https://neurosync.ptomar.com"
 abstract: >
   NEUROSYNC (Neurophysiological Synchronization in Multisensory Environments) is a multimodal human-building experiment on
   auditory stimulation under chromatic ambient lighting. This repository holds the

@@ -1,6 +1,20 @@
-# NEUROSYNC
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/neurosync-logo-dark.svg">
+  <img src="docs/images/neurosync-logo-light.svg" alt="NEUROSYNC: Neurophysiological Synchronization in Multisensory Environments" width="560">
+</picture>
+
+# NEUROSYNC project
 
 *Neurophysiological Synchronization in Multisensory Environments*
+
+[![Dataset DOI](https://img.shields.io/badge/dataset-10.5281%2Fzenodo.20733804-1682d4)](https://doi.org/10.5281/zenodo.20733804)
+[![Protocol](https://img.shields.io/badge/protocol-protocols.io-4a90d9)](https://doi.org/10.17504/protocols.io.rm7vz4e52lx1/v1)
+[![Platform](https://img.shields.io/badge/platform-neurosync.ptomar.com-2fd2ff)](https://neurosync.ptomar.com)
+[![License: MIT](https://img.shields.io/badge/code-MIT-22c55e)](LICENSE)
+
+</div>
 
 NEUROSYNC is a multimodal human-building experiment on auditory stimulation
 under chromatic ambient lighting. Forty participants each completed one seated
@@ -19,7 +33,7 @@ video) and stays local; see [data/README.md](data/README.md).
 ## How the repository is organized
 
 ```text
-neurosync/
+neurosync-project/
 ├── data/            participant data: not published (only data/README.md)
 │   ├── raw/         original exports
 │   ├── dataset/     curated 40-session dataset, the input to all code

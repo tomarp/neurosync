@@ -2,7 +2,7 @@
 # ------------------------------------------------------------------
 # Everything below stays on the local machine. The rest of this folder
 # (code, docs, tests, each study's code, results and figures) is the
-# public repository github.com/tomarp/neurosync.
+# public repository github.com/tomarp/neurosync-project.
 
 # Participant data: raw exports, curated dataset, processed outputs.
 # Only the description data/README.md is published.
