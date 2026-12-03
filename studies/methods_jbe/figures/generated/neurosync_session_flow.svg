@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="860" viewBox="0 0 1840 860" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="band" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D9483B"/><stop offset="0.5" stop-color="#D9483B"/><stop offset="0.5" stop-color="#2F6FDE"/><stop offset="1" stop-color="#2F6FDE"/></linearGradient>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#EEF2F6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#C3CFDB" stroke-width="4"/></pattern>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3D6A93"/></marker>
+</defs>
+<rect width="1840" height="860" fill="#FFFFFF"/>
+<text x="56" y="70" font-size="44" font-weight="700" fill="#13294B" text-anchor="start">NEUROSYNC experimental session flow</text>
+<text x="56" y="108" font-size="23" font-weight="400" fill="#56687A" text-anchor="start">Fixed stage order under the assigned red or blue chromatic ambient lighting.</text>
+<text x="56" y="160" font-size="20" font-weight="400" fill="#56687A" text-anchor="start">Assigned lighting (red or blue) held constant for the whole session</text>
+<rect x="56" y="172" width="1728" height="12" rx="6" fill="url(#band)"/>
+<rect x="56" y="206" width="228" height="262" rx="16" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<path d="M56,222 a16,16 0 0 1 16,-16 h196 a16,16 0 0 1 16,16 v28 h-228 z" fill="#56687A"/>
+<text x="170.0" y="236" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 1</text>
+<text x="170.0" y="288" font-size="24" font-weight="700" fill="#13294B" text-anchor="middle">Entry survey</text>
+<text x="170.0" y="324" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">Self-report baseline,</text>
+<text x="170.0" y="349" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">completed in the</text>
+<text x="170.0" y="374" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">chamber</text>
+<rect x="80" y="414" width="180" height="36" rx="18" fill="url(#hatch)" stroke="none" stroke-width="2"/>
+<text x="170.0" y="439" font-size="19" font-weight="700" fill="#13294B" text-anchor="middle">self-paced</text>
+<path d="M286,337.0 h16" stroke="#3D6A93" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="306" y="206" width="228" height="262" rx="16" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<path d="M306,222 a16,16 0 0 1 16,-16 h196 a16,16 0 0 1 16,16 v28 h-228 z" fill="#7590AB"/>
+<text x="420.0" y="236" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 2</text>
+<text x="420.0" y="288" font-size="24" font-weight="700" fill="#13294B" text-anchor="middle">Acclimation</text>
+<text x="420.0" y="324" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">Timed settling under</text>
+<text x="420.0" y="349" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">the assigned light</text>
+<rect x="330" y="414" width="180" height="36" rx="18" fill="#3D6A93" stroke="none" stroke-width="2"/>
+<text x="420.0" y="439" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">150 s</text>
+<path d="M536,337.0 h16" stroke="#3D6A93" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="556" y="206" width="228" height="262" rx="16" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<path d="M556,222 a16,16 0 0 1 16,-16 h196 a16,16 0 0 1 16,16 v28 h-228 z" fill="#3D6A93"/>
+<text x="670.0" y="236" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 3</text>
+<text x="670.0" y="288" font-size="24" font-weight="700" fill="#13294B" text-anchor="middle">Eyes-open rest</text>
+<text x="670.0" y="324" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">Resting baseline</text>
+<text x="670.0" y="349" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">recording</text>
+<rect x="580" y="414" width="180" height="36" rx="18" fill="#3D6A93" stroke="none" stroke-width="2"/>
+<text x="670.0" y="439" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">300 s</text>
+<path d="M786,337.0 h16" stroke="#3D6A93" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="806" y="206" width="228" height="262" rx="16" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<path d="M806,222 a16,16 0 0 1 16,-16 h196 a16,16 0 0 1 16,16 v28 h-228 z" fill="#13294B"/>
+<text x="920.0" y="236" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 4</text>
+<text x="920.0" y="288" font-size="24" font-weight="700" fill="#13294B" text-anchor="middle">Task block 1</text>
+<text x="920.0" y="324" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">10 verbal-semantic</text>
+<text x="920.0" y="349" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">items; nominal</text>
+<text x="920.0" y="374" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">10-Hz binaural beats</text>
+<rect x="830" y="414" width="180" height="36" rx="18" fill="#3D6A93" stroke="none" stroke-width="2"/>
+<text x="920.0" y="439" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">10 × 60 s</text>
+<path d="M1036,337.0 h16" stroke="#3D6A93" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="1056" y="206" width="228" height="262" rx="16" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<path d="M1056,222 a16,16 0 0 1 16,-16 h196 a16,16 0 0 1 16,16 v28 h-228 z" fill="#56687A"/>
+<text x="1170.0" y="236" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 5</text>
+<text x="1170.0" y="288" font-size="24" font-weight="700" fill="#13294B" text-anchor="middle">Interim survey</text>
+<text x="1170.0" y="324" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">Post-task 1</text>
+<text x="1170.0" y="349" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">self-report</text>
+<rect x="1080" y="414" width="180" height="36" rx="18" fill="url(#hatch)" stroke="none" stroke-width="2"/>
+<text x="1170.0" y="439" font-size="19" font-weight="700" fill="#13294B" text-anchor="middle">self-paced</text>
+<path d="M1286,337.0 h16" stroke="#3D6A93" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="1306" y="206" width="228" height="262" rx="16" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<path d="M1306,222 a16,16 0 0 1 16,-16 h196 a16,16 0 0 1 16,16 v28 h-228 z" fill="#13294B"/>
+<text x="1420.0" y="236" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 6</text>
+<text x="1420.0" y="288" font-size="24" font-weight="700" fill="#13294B" text-anchor="middle">Task block 2</text>
+<text x="1420.0" y="324" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">10 visuospatial items;</text>
+<text x="1420.0" y="349" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">nominal 40-Hz</text>
+<text x="1420.0" y="374" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">binaural beats</text>
+<rect x="1330" y="414" width="180" height="36" rx="18" fill="#3D6A93" stroke="none" stroke-width="2"/>
+<text x="1420.0" y="439" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">10 × 60 s</text>
+<path d="M1536,337.0 h16" stroke="#3D6A93" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="1556" y="206" width="228" height="262" rx="16" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<path d="M1556,222 a16,16 0 0 1 16,-16 h196 a16,16 0 0 1 16,16 v28 h-228 z" fill="#56687A"/>
+<text x="1670.0" y="236" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 7</text>
+<text x="1670.0" y="288" font-size="24" font-weight="700" fill="#13294B" text-anchor="middle">Final survey</text>
+<text x="1670.0" y="324" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">Post-task 2</text>
+<text x="1670.0" y="349" font-size="19" font-weight="400" fill="#56687A" text-anchor="middle">self-report</text>
+<rect x="1580" y="414" width="180" height="36" rx="18" fill="url(#hatch)" stroke="none" stroke-width="2"/>
+<text x="1670.0" y="439" font-size="19" font-weight="700" fill="#13294B" text-anchor="middle">self-paced</text>
+<path d="M62,482 v12 H528 v-12" stroke="#2E9E6B" stroke-width="4" fill="none"/>
+<text x="544" y="500" font-size="20" font-weight="700" fill="#1F6E49" text-anchor="start">Acclimation under the assigned light ≈ 7.5 min (entry survey + 150-s timed stage)</text>
+<rect x="1290" y="141" width="34" height="24" rx="12" fill="#3D6A93" stroke="none" stroke-width="2"/>
+<text x="1332" y="160" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">timed by web application</text>
+<rect x="1560" y="141" width="34" height="24" rx="12" fill="url(#hatch)" stroke="none" stroke-width="2"/>
+<text x="1602" y="160" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">participant-paced</text>
+<rect x="56" y="540" width="1728" height="280" rx="16" fill="#F4F7FA" stroke="#D5DFE8" stroke-width="2"/>
+<text x="88" y="584" font-size="26" font-weight="700" fill="#13294B" text-anchor="start">Parallel acquisition</text>
+<text x="88" y="618" font-size="20" font-weight="400" fill="#56687A" text-anchor="start">External systems recorded in parallel; records are linked to stages by session ID and survey-submission timestamps.</text>
+<rect x="88" y="640" width="392" height="108" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<rect x="88" y="640" width="10" height="108" rx="5" fill="#22A39A"/>
+<text x="116" y="674" font-size="22" font-weight="700" fill="#13294B" text-anchor="start">EEG</text>
+<text x="116" y="704" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Muse S headband</text>
+<text x="116" y="730" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">4 channels · 256 Hz</text>
+<rect x="504" y="640" width="392" height="108" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<rect x="504" y="640" width="10" height="108" rx="5" fill="#F2A541"/>
+<text x="532" y="674" font-size="22" font-weight="700" fill="#13294B" text-anchor="start">Peripheral physiology</text>
+<text x="532" y="704" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Empatica EmbracePlus</text>
+<text x="532" y="730" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">EDA · BVP · temperature · motion</text>
+<rect x="920" y="640" width="392" height="108" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<rect x="920" y="640" width="10" height="108" rx="5" fill="#53636F"/>
+<text x="948" y="674" font-size="22" font-weight="700" fill="#13294B" text-anchor="start">Participant video</text>
+<text x="948" y="704" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">CZUR Halo webcam</text>
+<text x="948" y="730" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">one video per session</text>
+<rect x="1336" y="640" width="392" height="108" rx="14" fill="#FFFFFF" stroke="#D5DFE8" stroke-width="2"/>
+<rect x="1336" y="640" width="10" height="108" rx="5" fill="#8A9BAC"/>
+<text x="1364" y="674" font-size="22" font-weight="700" fill="#13294B" text-anchor="start">Surveys</text>
+<text x="1364" y="704" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">Google Forms</text>
+<text x="1364" y="730" font-size="18" font-weight="400" fill="#56687A" text-anchor="start">entry · interim · final</text>
+<text x="88" y="788" font-size="19" font-weight="400" fill="#56687A" text-anchor="start" font-style="italic">The web application (Firefox, Windows 11) controlled stage order, timers, and audio playback; it did not store task or survey responses.</text>
+</svg>

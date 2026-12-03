@@ -16,8 +16,10 @@ Appropriate future additions may include:
 
 Each extension should state its research question, data subset, analytical
 unit, inclusion criteria, protocol assumptions, multiplicity strategy, and
-relationship to prior NEUROSYNC outputs. New results should be stored separately
-from the current paper release so their provenance remains unambiguous.
+relationship to prior NEUROSYNC outputs. Each extension gets its own
+folder, `studies/<topic>_<venue>/`, with the layout described in
+[studies/README.md](../studies/README.md), so its provenance stays separate
+from earlier papers.
 
 Changes that introduce another experiment, population, protocol, or dataset
 should clearly distinguish that work from the original NEUROSYNC study rather

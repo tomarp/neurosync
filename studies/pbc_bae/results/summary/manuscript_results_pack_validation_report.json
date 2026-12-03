@@ -1,0 +1,9 @@
+{
+  "script": "13_build_manuscript_results_pack.py",
+  "run_timestamp_utc": "2026-05-10T19:49:47+00:00",
+  "validation_passed": true,
+  "missing_outputs": [],
+  "empty_outputs": [],
+  "warnings": [],
+  "n_written_files": 11
+}

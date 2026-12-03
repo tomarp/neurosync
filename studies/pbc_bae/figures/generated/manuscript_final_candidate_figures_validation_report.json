@@ -1,0 +1,21 @@
+{
+  "script": "12_build_manuscript_research_figures.py",
+  "version": "v14_s03_panel_legends",
+  "run_timestamp_utc": "2026-05-10T19:23:07+00:00",
+  "n_figures_generated": 8,
+  "figure_files": [
+    "fig_01_validated_multimodal_evidence_base.svg",
+    "fig_02_protocol_stage_response_atlas.svg",
+    "fig_03_camera_observed_behavioral_phenotyping.svg",
+    "fig_04_baseline_relative_deviation_map.svg",
+    "fig_05_cross_modal_behavioral_convergence.svg",
+    "fig_s01_condition_effect_landscape.svg",
+    "fig_s02_qc_sensitivity_robustness.svg",
+    "fig_s03_extended_response_profiles.svg"
+  ],
+  "missing_figures": [],
+  "empty_figures": [],
+  "validation_passed": true,
+  "validation_errors": [],
+  "validation_warnings": []
+}

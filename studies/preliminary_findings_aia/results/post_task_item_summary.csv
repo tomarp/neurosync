@@ -1,0 +1,43 @@
+item_id,item_label,domain,response_type,block,n,mean,sd,median
+acoustic_assessment,Acoustic environment assessment,acoustics,numeric_likert_1_5,block_1,40,2.8,1.1591331863033443,2.5
+acoustic_assessment,Acoustic environment assessment,acoustics,numeric_likert_1_5,block_2,40,2.75,1.1712364713391021,2.5
+acoustic_preference,Acoustic preference,acoustics,ordinal_preference_minus1_0_1,block_1,40,0.6,0.5453768398418631,1.0
+acoustic_preference,Acoustic preference,acoustics,ordinal_preference_minus1_0_1,block_2,40,0.6,0.5905234531480937,1.0
+acoustic_satisfaction,Acoustic satisfaction,acoustics,numeric_likert_1_5,block_1,40,2.825,1.0098870208452997,3.0
+acoustic_satisfaction,Acoustic satisfaction,acoustics,numeric_likert_1_5,block_2,40,2.6,0.9818872461248105,2.5
+air_movement_preference,Air movement preference,air_quality,ordinal_preference_minus1_0_1,block_1,40,0.225,0.5304811555656397,0.0
+air_movement_preference,Air movement preference,air_quality,ordinal_preference_minus1_0_1,block_2,40,0.25,0.49354811679282456,0.0
+air_quality_assessment,Room air quality assessment,air_quality,numeric_likert_1_5,block_1,40,3.45,0.8149248824907508,3.5
+air_quality_assessment,Room air quality assessment,air_quality,numeric_likert_1_5,block_2,40,3.225,0.9195177108206347,3.0
+air_quality_satisfaction,Air quality satisfaction,air_quality,numeric_likert_1_5,block_1,40,3.35,0.8638019716079876,3.0
+air_quality_satisfaction,Air quality satisfaction,air_quality,numeric_likert_1_5,block_2,40,3.275,0.9604352645732546,3.0
+cognitive_load,Overall cognitive load,cognitive_emotional_state,numeric_likert_1_9,block_1,40,3.55,1.7089507952287042,3.0
+cognitive_load,Overall cognitive load,cognitive_emotional_state,numeric_likert_1_9,block_2,40,3.825,1.5340160130210923,4.0
+emotional_arousal,Emotional arousal,cognitive_emotional_state,numeric_likert_1_9,block_1,40,3.15,1.5283643007795742,3.0
+emotional_arousal,Emotional arousal,cognitive_emotional_state,numeric_likert_1_9,block_2,40,3.775,1.6090688500193406,3.0
+emotional_valence,Emotional valence,cognitive_emotional_state,numeric_likert_1_9,block_1,40,3.3,1.1140133037920332,3.0
+emotional_valence,Emotional valence,cognitive_emotional_state,numeric_likert_1_9,block_2,40,3.425,1.1067971810589325,3.0
+emotional_stability,Emotional stability during session,general_experience,numeric_likert_1_9,block_1,40,4.05,1.973542954909215,4.0
+emotional_stability,Emotional stability during session,general_experience,numeric_likert_1_9,block_2,40,4.1,1.6455067024148846,4.0
+overall_relaxation_alertness,Overall relaxation / alertness,general_experience,numeric_likert_1_9,block_1,40,3.925,1.9531368589383566,4.0
+overall_relaxation_alertness,Overall relaxation / alertness,general_experience,numeric_likert_1_9,block_2,40,4.375,1.876815360507234,4.0
+task_engagement,Task engagement,general_experience,numeric_likert_1_9,block_1,40,3.95,1.9074751737471023,4.0
+task_engagement,Task engagement,general_experience,numeric_likert_1_9,block_2,40,5.125,2.0654359445467296,4.5
+last_task_alertness,Alertness during last task,task_performance,numeric_likert_1_9,block_1,40,3.525,1.320207831346534,4.0
+last_task_alertness,Alertness during last task,task_performance,numeric_likert_1_9,block_2,40,4.25,1.7059473644448737,4.0
+last_task_difficulty,Difficulty of last task activity,task_performance,numeric_likert_1_9,block_1,40,3.55,1.6164221332376372,4.0
+last_task_difficulty,Difficulty of last task activity,task_performance,numeric_likert_1_9,block_2,40,4.175,1.781493179531695,4.0
+task_focus,Focus during tasks,task_performance,numeric_likert_1_7,block_1,40,3.625,1.5962696899574718,4.0
+task_focus,Focus during tasks,task_performance,numeric_likert_1_7,block_2,40,4.75,1.6132464481796025,5.0
+thermal_preference,Thermal preference,thermal,ordinal_preference_minus1_0_1,block_1,40,-0.075,0.6558416006386033,0.0
+thermal_preference,Thermal preference,thermal,ordinal_preference_minus1_0_1,block_2,40,-0.075,0.4743416490252569,0.0
+thermal_satisfaction,Thermal environment satisfaction,thermal,numeric_likert_1_5,block_1,40,3.35,1.0265700920278915,4.0
+thermal_satisfaction,Thermal environment satisfaction,thermal,numeric_likert_1_5,block_2,40,3.25,0.80860754006264,3.0
+thermal_sensation,Thermal sensation,thermal,numeric_likert_1_5,block_1,40,3.175,0.5943106327545622,3.0
+thermal_sensation,Thermal sensation,thermal,numeric_likert_1_5,block_2,40,3.125,0.563300712149108,3.0
+light_environment_assessment,Light environment assessment,visual,numeric_likert_1_5,block_1,40,2.35,1.0012812305062464,2.0
+light_environment_assessment,Light environment assessment,visual,numeric_likert_1_5,block_2,40,2.25,0.9268086959962982,2.0
+light_satisfaction,Light condition satisfaction,visual,numeric_likert_1_5,block_1,40,3.3,0.9922778767136676,3.0
+light_satisfaction,Light condition satisfaction,visual,numeric_likert_1_5,block_2,40,3.1,0.9001424388708769,3.0
+lighting_preference,Lighting preference,visual,ordinal_preference_minus1_0_1,block_1,40,0.05,0.677476463778897,0.0
+lighting_preference,Lighting preference,visual,ordinal_preference_minus1_0_1,block_2,40,0.15,0.6621642835894567,0.0

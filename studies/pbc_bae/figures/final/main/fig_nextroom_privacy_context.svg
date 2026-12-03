@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1710" viewBox="0 0 1600 1710">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#172b31" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .title{font-family:Arial,Helvetica,sans-serif;font-size:38px;font-weight:700;fill:#1c3036}
+      .subtitle{font-family:Arial,Helvetica,sans-serif;font-size:21px;fill:#52666c}
+      .panelTitle{font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:700;fill:#233840}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#52666c}
+      .tag{font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;fill:#21333a}
+      .card{fill:#ffffff;stroke:#d8e1e3;stroke-width:1.4;rx:20;filter:url(#shadow)}
+      .frame{fill:#ffffff;stroke:#cdd9dc;stroke-width:1.4;rx:12}
+      .badge{fill:#edf3f4;stroke:#c6d4d8;stroke-width:1.2;rx:14}
+    </style>
+  </defs>
+
+  <rect width="1600" height="1710" fill="#f7faf9"/>
+  <text x="70" y="70" class="title">NEXT.ROOM Experimental Setting and Privacy-Preserved Protocol Images</text>
+  <text x="72" y="108" class="subtitle">Physical chamber context and representative participant-task frames used to document multimodal acquisition conditions.</text>
+
+  <g transform="translate(70,145)">
+    <rect x="0" y="0" width="1460" height="500" class="card"/>
+    <text x="30" y="46" class="panelTitle">A. NEXT.ROOM research chamber context</text>
+    <text x="30" y="78" class="small">Plan-view enclosure and internal lighting configuration used for red/blue controlled-session implementation.</text>
+
+    <g transform="translate(30,112)">
+      <rect x="0" y="0" width="670" height="330" class="frame"/>
+      <image href="context_panels/nextroom_1_panel.jpg" x="5" y="5" width="660" height="320" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="16" y="18" width="182" height="34" class="badge"/>
+      <text x="32" y="41" class="tag">Chamber plan</text>
+    </g>
+
+    <g transform="translate(760,112)">
+      <rect x="0" y="0" width="670" height="330" class="frame"/>
+      <image href="context_panels/nextroom_2_panel.jpg" x="5" y="5" width="660" height="320" preserveAspectRatio="xMidYMid slice"/>
+      <rect x="16" y="18" width="236" height="34" class="badge"/>
+      <text x="32" y="41" class="tag">Internal lighting views</text>
+    </g>
+  </g>
+
+  <g transform="translate(70,690)">
+    <rect x="0" y="0" width="1460" height="970" class="card"/>
+    <text x="30" y="46" class="panelTitle">B. Representative participant-task frames with identity masking</text>
+    <text x="30" y="78" class="small">Snapshots show body posture, task context, wearable placement, and sensorized experimental activity; face regions are locally blurred/faded.</text>
+
+    <g transform="translate(30,115)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_1_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+    <g transform="translate(510,115)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_2_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+    <g transform="translate(990,115)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_3_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+
+    <g transform="translate(30,405)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_4_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+    <g transform="translate(510,405)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_5_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+    <g transform="translate(990,405)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_6_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+
+    <g transform="translate(30,695)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_7_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+    <g transform="translate(510,695)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_8_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+    <g transform="translate(990,695)">
+      <rect x="0" y="0" width="440" height="256" class="frame"/>
+      <image href="context_panels/snap_9_privacy.png" x="10" y="10" width="420" height="236"/>
+    </g>
+  </g>
+</svg>

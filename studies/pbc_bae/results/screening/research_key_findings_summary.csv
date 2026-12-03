@@ -1,0 +1,5 @@
+finding_block,n_results,n_robust_findings,top_finding,interpretation
+condition_contrast,132,0,,Red-vs-blue condition-associated differences within phases; non-causal.
+phase_contrast,132,48,eeg_delta_relative_power_mean_all_channels | task1_vs_post_task1_survey_period | paired_dz=-1.97,Within-session protocol-stage differences; not pure frequency effects.
+baseline_relative_change,110,42,empatica_temp_mean | phase_3_minus_phase_4 | paired_dz_delta_vs_baseline=-1.41,Changes relative to phase 4 resting baseline.
+multimodal_correlation,244,10,empatica_acc_enmo_mean__vs__video_behavior_hand_presence_pct | all_core_phases | spearman_rho=0.598,Cross-modal associations across valid session-phase rows; not causal.

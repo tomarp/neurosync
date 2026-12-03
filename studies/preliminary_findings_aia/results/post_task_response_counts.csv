@@ -1,0 +1,232 @@
+item_id,block,raw_response,n
+acoustic_assessment,block_1,1: Very noisy,4
+acoustic_assessment,block_1,2: Noisy,16
+acoustic_assessment,block_1,3: Neutral,7
+acoustic_assessment,block_1,4: Quiet,10
+acoustic_assessment,block_1,5: Very quiet,3
+acoustic_assessment,block_2,1: Very noisy,5
+acoustic_assessment,block_2,2: Noisy,15
+acoustic_assessment,block_2,3: Neutral,8
+acoustic_assessment,block_2,4: Quiet,9
+acoustic_assessment,block_2,5: Very quiet,3
+acoustic_preference,block_1,1: Louder,1
+acoustic_preference,block_1,2: No change,14
+acoustic_preference,block_1,3: Quiter,25
+acoustic_preference,block_2,1: Louder,2
+acoustic_preference,block_2,2: No change,12
+acoustic_preference,block_2,3: Quiter,26
+acoustic_satisfaction,block_1,1: Very dissatisfied,3
+acoustic_satisfaction,block_1,2: Dissatisfied,14
+acoustic_satisfaction,block_1,3: Neutral,11
+acoustic_satisfaction,block_1,4: Satisfied,11
+acoustic_satisfaction,block_1,5: Very satisfied,1
+acoustic_satisfaction,block_2,1: Very dissatisfied,5
+acoustic_satisfaction,block_2,2: Dissatisfied,15
+acoustic_satisfaction,block_2,3: Neutral,11
+acoustic_satisfaction,block_2,4: Satisfied,9
+air_movement_preference,block_1,1: Less air movement,2
+air_movement_preference,block_1,2: No change,27
+air_movement_preference,block_1,3: More air movement,11
+air_movement_preference,block_2,1: Less air movement,1
+air_movement_preference,block_2,2: No change,28
+air_movement_preference,block_2,3: More air movement,11
+air_quality_assessment,block_1,2: Bad,5
+air_quality_assessment,block_1,3: Neutral,15
+air_quality_assessment,block_1,4: Good,17
+air_quality_assessment,block_1,5: Very good,3
+air_quality_assessment,block_2,2: Bad,9
+air_quality_assessment,block_2,3: Neutral,17
+air_quality_assessment,block_2,4: Good,10
+air_quality_assessment,block_2,5: Very good,4
+air_quality_satisfaction,block_1,1: Very dissatisfied,1
+air_quality_satisfaction,block_1,2: Dissatisfied,5
+air_quality_satisfaction,block_1,3: Neutral,15
+air_quality_satisfaction,block_1,4: Satisfied,17
+air_quality_satisfaction,block_1,5: Very satisfied,2
+air_quality_satisfaction,block_2,1: Very dissatisfied,1
+air_quality_satisfaction,block_2,2: Dissatisfied,8
+air_quality_satisfaction,block_2,3: Neutral,13
+air_quality_satisfaction,block_2,4: Satisfied,15
+air_quality_satisfaction,block_2,5: Very satisfied,3
+cognitive_load,block_1,1: Very Low,3
+cognitive_load,block_1,2: Somewhat Low,7
+cognitive_load,block_1,3: Neutral,13
+cognitive_load,block_1,4: Somewhat High,9
+cognitive_load,block_1,5: High,3
+cognitive_load,block_1,6: Somewhat Very High,2
+cognitive_load,block_1,7: Very High,2
+cognitive_load,block_1,9: Almost Overwhelming,1
+cognitive_load,block_2,1: Very Low,2
+cognitive_load,block_2,2: Somewhat Low,3
+cognitive_load,block_2,3: Neutral,13
+cognitive_load,block_2,4: Somewhat High,13
+cognitive_load,block_2,5: High,5
+cognitive_load,block_2,6: Somewhat Very High,1
+cognitive_load,block_2,7: Very High,1
+cognitive_load,block_2,8: Extremely High,2
+emotional_arousal,block_1,1: Very Calm,5
+emotional_arousal,block_1,2: Somewhat Calm,8
+emotional_arousal,block_1,3: Neutral,16
+emotional_arousal,block_1,4: Somewhat Excited,3
+emotional_arousal,block_1,5: Excited,5
+emotional_arousal,block_1,6: Somewhat Very Excited,1
+emotional_arousal,block_1,7: Very Excited,2
+emotional_arousal,block_2,1: Very Calm,3
+emotional_arousal,block_2,2: Somewhat Calm,4
+emotional_arousal,block_2,3: Neutral,15
+emotional_arousal,block_2,4: Somewhat Excited,4
+emotional_arousal,block_2,5: Excited,7
+emotional_arousal,block_2,6: Somewhat Very Excited,5
+emotional_arousal,block_2,7: Very Excited,2
+emotional_stability,block_1,1: Very Unstable,2
+emotional_stability,block_1,2: Somewhat Unstable,9
+emotional_stability,block_1,3: Neutral,7
+emotional_stability,block_1,4: Somewhat Stable,5
+emotional_stability,block_1,5: Stable,10
+emotional_stability,block_1,6: Somewhat Very Stable,1
+emotional_stability,block_1,7: Very Stable,4
+emotional_stability,block_1,8: Extremely Stable,1
+emotional_stability,block_1,9: Almost Completely Stable,1
+emotional_stability,block_2,2: Somewhat Unstable,8
+emotional_stability,block_2,3: Neutral,8
+emotional_stability,block_2,4: Somewhat Stable,7
+emotional_stability,block_2,5: Stable,11
+emotional_stability,block_2,6: Somewhat Very Stable,3
+emotional_stability,block_2,7: Very Stable,2
+emotional_stability,block_2,9: Almost Completely Stable,1
+emotional_valence,block_1,1: Very Unhappy,3
+emotional_valence,block_1,2: Somewhat Unhappy,1
+emotional_valence,block_1,3: Neutral,26
+emotional_valence,block_1,4: Somewhat Happy,2
+emotional_valence,block_1,5: Happy,7
+emotional_valence,block_1,6: Somewhat Very Happy,1
+emotional_valence,block_2,1: Very Unhappy,1
+emotional_valence,block_2,2: Somewhat Unhappy,5
+emotional_valence,block_2,3: Neutral,18
+emotional_valence,block_2,4: Somewhat Happy,10
+emotional_valence,block_2,5: Happy,5
+emotional_valence,block_2,7: Very Happy,1
+last_task_alertness,block_1,1: Not Alert,5
+last_task_alertness,block_1,2: Slightly Alert,2
+last_task_alertness,block_1,3: Neutral,1
+last_task_alertness,block_1,3: Somewhat Alert,9
+last_task_alertness,block_1,4: Moderately Alert,15
+last_task_alertness,block_1,5: Fairly Alert,6
+last_task_alertness,block_1,6: Very Alert,2
+last_task_alertness,block_2,1: Not Alert,2
+last_task_alertness,block_2,2: Slightly Alert,5
+last_task_alertness,block_2,3: Somewhat Alert,8
+last_task_alertness,block_2,4: Moderately Alert,6
+last_task_alertness,block_2,5: Difficult,1
+last_task_alertness,block_2,5: Fairly Alert,6
+last_task_alertness,block_2,6: Very Alert,9
+last_task_alertness,block_2,7: Extremely Alert,3
+last_task_difficulty,block_1,1: Very Easy,5
+last_task_difficulty,block_1,2: Somewhat Easy,5
+last_task_difficulty,block_1,3: Neutral,9
+last_task_difficulty,block_1,4: Somewhat Difficult,13
+last_task_difficulty,block_1,5: Difficult,2
+last_task_difficulty,block_1,6: Somewhat Very Difficult,4
+last_task_difficulty,block_1,7: Very Difficult,2
+last_task_difficulty,block_2,1: Very Easy,2
+last_task_difficulty,block_2,2: Somewhat Easy,3
+last_task_difficulty,block_2,3: Neutral,11
+last_task_difficulty,block_2,4: Somewhat Difficult,10
+last_task_difficulty,block_2,5: Difficult,6
+last_task_difficulty,block_2,6: Somewhat Very Difficult,3
+last_task_difficulty,block_2,7: Very Difficult,2
+last_task_difficulty,block_2,8: Extremely Difficult,3
+light_environment_assessment,block_1,1: Bright,10
+light_environment_assessment,block_1,2: Slightly bright,11
+light_environment_assessment,block_1,3: Neutral,14
+light_environment_assessment,block_1,4: Slightly dark,5
+light_environment_assessment,block_2,1: Bright,10
+light_environment_assessment,block_2,2: Slightly bright,13
+light_environment_assessment,block_2,3: Neutral,14
+light_environment_assessment,block_2,4: Slightly dark,3
+light_satisfaction,block_1,1: Very dissatisfied,2
+light_satisfaction,block_1,2: Dissatisfied,6
+light_satisfaction,block_1,3: Neutra,13
+light_satisfaction,block_1,4: Satisfied,16
+light_satisfaction,block_1,5: Very satisfied,3
+light_satisfaction,block_2,1: Very dissatisfied,2
+light_satisfaction,block_2,2: Dissatisfied,7
+light_satisfaction,block_2,3: Neutra,17
+light_satisfaction,block_2,4: Satisfied,13
+light_satisfaction,block_2,5: Very satisfied,1
+lighting_preference,block_1,1: Brighter,8
+lighting_preference,block_1,2: Without change,22
+lighting_preference,block_1,3: Dimmer,10
+lighting_preference,block_2,1: Brighter,6
+lighting_preference,block_2,2: Without change,22
+lighting_preference,block_2,3: Dimmer,12
+overall_relaxation_alertness,block_1,1: Very Relaxed,3
+overall_relaxation_alertness,block_1,2: Somewhat Relaxed,9
+overall_relaxation_alertness,block_1,3: Neutral,5
+overall_relaxation_alertness,block_1,4: Somewhat Alert,10
+overall_relaxation_alertness,block_1,5: Alert,5
+overall_relaxation_alertness,block_1,6: Somewhat Very Alert,2
+overall_relaxation_alertness,block_1,7: Very Alert,4
+overall_relaxation_alertness,block_1,8: Extremely Alert,2
+overall_relaxation_alertness,block_2,1: Very Relaxed,3
+overall_relaxation_alertness,block_2,2: Somewhat Relaxed,2
+overall_relaxation_alertness,block_2,3: Neutral,8
+overall_relaxation_alertness,block_2,4: Somewhat Alert,10
+overall_relaxation_alertness,block_2,5: Alert,8
+overall_relaxation_alertness,block_2,6: Somewhat Very Alert,2
+overall_relaxation_alertness,block_2,7: Very Alert,4
+overall_relaxation_alertness,block_2,8: Extremely Alert,3
+task_engagement,block_1,1: Not Engaging,4
+task_engagement,block_1,2: Slightly Engaging,6
+task_engagement,block_1,3: Somewhat Engaging,6
+task_engagement,block_1,4: Moderately Engaging,10
+task_engagement,block_1,5: Fairly Engaging,7
+task_engagement,block_1,6: Very Engaging,3
+task_engagement,block_1,7: Extremely Engaging,1
+task_engagement,block_1,8: Highly Engaging,3
+task_engagement,block_2,2: Slightly Engaging,4
+task_engagement,block_2,3: Somewhat Engaging,5
+task_engagement,block_2,4: Moderately Engaging,11
+task_engagement,block_2,5: Fairly Engaging,3
+task_engagement,block_2,6: Very Engaging,3
+task_engagement,block_2,7: Extremely Engaging,10
+task_engagement,block_2,8: Highly Engaging,1
+task_engagement,block_2,9: Almost Completely Engaging,3
+task_focus,block_1,1: Not Focused,5
+task_focus,block_1,2: Slightly Focused,7
+task_focus,block_1,3: Somewhat Focused,4
+task_focus,block_1,4: Moderately Focused,10
+task_focus,block_1,5: Fairly Focused,11
+task_focus,block_1,6: Very Focused,2
+task_focus,block_1,7: Extremely Focused,1
+task_focus,block_2,1: Not Focused,1
+task_focus,block_2,2: Slightly Focused,4
+task_focus,block_2,3: Somewhat Focused,4
+task_focus,block_2,4: Moderately Focused,7
+task_focus,block_2,5: Fairly Focused,7
+task_focus,block_2,6: Very Focused,13
+task_focus,block_2,7: Extremely Focused,4
+thermal_preference,block_1,Cooler,10
+thermal_preference,block_1,Warmer,7
+thermal_preference,block_1,Without Change,23
+thermal_preference,block_2,Cooler,6
+thermal_preference,block_2,Warmer,3
+thermal_preference,block_2,Without Change,31
+thermal_satisfaction,block_1,1: Very Dissatisfied,1
+thermal_satisfaction,block_1,2: DIssatisfied,8
+thermal_satisfaction,block_1,2: Dissatisfied,1
+thermal_satisfaction,block_1,3: Neutral,9
+thermal_satisfaction,block_1,4: Satisfied,17
+thermal_satisfaction,block_1,5: Very Satisfied,4
+thermal_satisfaction,block_2,2: DIssatisfied,6
+thermal_satisfaction,block_2,2: Dissatisfied,2
+thermal_satisfaction,block_2,2: Satisfied,1
+thermal_satisfaction,block_2,3: Neutral,12
+thermal_satisfaction,block_2,4: Satisfied,19
+thermal_sensation,block_1,1: Cold,1
+thermal_sensation,block_1,2: Cool,1
+thermal_sensation,block_1,3: Neutral,28
+thermal_sensation,block_1,4: Warm,10
+thermal_sensation,block_2,2: Cool,4
+thermal_sensation,block_2,3: Neutral,27
+thermal_sensation,block_2,4: Warm,9

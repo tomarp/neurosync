@@ -1,173 +1,114 @@
 # NEUROSYNC
 
-NEUROSYNC is a multimodal human-building study of auditory stimulation under
-chromatic ambient lighting. The study combines protocol-controlled exposure
-with survey, wearable physiology, EEG, video, and environmental measurements
-to investigate human responses in indoor environments.
+NEUROSYNC is a multimodal human-building experiment on auditory stimulation
+under chromatic ambient lighting. Forty participants each completed one seated
+session in the NEXT.ROOM test room at the University of Perugia. Each session
+followed a fixed protocol: pre-experiment survey, acclimation, resting
+baseline, a verbal-semantic task with 10 Hz binaural beats, a survey, a
+visuospatial task with 40 Hz beats, and a final survey. The study recorded
+surveys, wearable physiology (Empatica), 4-channel EEG (Muse) and video, under
+red or blue light.
 
-This repository is the public computational and research-output repository for
-the NEUROSYNC study. Its initial release contains the analysis pipeline,
-aggregate results, and figures developed for the first paper arising from the
-study. It is not limited to that paper: the repository is intended to support
-future NEUROSYNC research questions, analysis extensions, validation work, and
-public aggregate releases while preserving a traceable connection to the same
-study protocol and dataset.
+This repository holds the study's code, documentation and published results.
+**The data are never in it.** The curated dataset (`data/dataset/`) is
+deposited on Zenodo (https://doi.org/10.5281/zenodo.20733804, restricted, without
+video) and stays local; see [data/README.md](data/README.md).
 
-## Study resources
+## How the repository is organized
 
-- **Study protocol:** [NEUROSYNC: Multimodal auditory stimulation under
-  chromatic ambient lighting](https://doi.org/10.17504/protocols.io.rm7vz4e52lx1/v1)
-  on protocols.io.
-- **Study dataset:** [NEUROSYNC on Zenodo](https://doi.org/10.5281/zenodo.20733804).
-- **Experimental platform:** [NEUROSYNC Platform Repository](https://github.com/tomarp/neurosync-platform).
+```text
+neurosync/
+├── data/            participant data: not published (only data/README.md)
+│   ├── raw/         original exports
+│   ├── dataset/     curated 40-session dataset, the input to all code
+│   └── processed/   outputs of the shared processing, one folder per data stream
+├── code/            shared code, used by every study
+│   ├── run_pipeline.py      one command: data/dataset → data/processed
+│   ├── prepare_dataset/     how raw exports became data/dataset, and its verification
+│   ├── process/             one script per data stream
+│   └── integrate/           joins the streams into multimodal matrices
+├── studies/         one folder per paper: its own code, results and figures
+│   ├── pbc_bae/                       Building and Environment: physiology–behavior convergence
+│   ├── methods_jbe/                   Journal of Building Engineering: protocol-to-data architecture
+│   ├── subjective_experience_ore/     Open Research Europe: subjective task experience
+│   └── preliminary_findings_aia/      AIA conference: design and preliminary findings
+├── docs/            protocol, survey instruments, data dictionary, pipeline, provenance
+└── tests/           release checks (no private data, valid manifest)
+```
 
-The protocol is the authoritative description of the experimental design. The
-Zenodo record is the authoritative source for dataset files, access conditions,
-licensing, and version information. This code repository does not duplicate
-the dataset.
+Every study runs the same chain with one command:
 
-## Scope of this repository
+```
+data/dataset  ──(code/: shared processing)──►  data/processed  ──(studies/<paper>/code/)──►  studies/<paper>/results
+```
 
-The current code covers:
+## The studies
 
-1. raw-session inventory and stream-availability checks;
-2. session metadata validation and protocol-phase reconstruction;
-3. survey, wearable, EEG, and video processing and quality control;
-4. QC-aware multimodal integration at session and phase levels;
-5. descriptive, contrast, sensitivity, and cross-modal analyses; and
-6. generation of aggregate tables and publication-ready SVG figures.
+| Study | Question | Status |
+|---|---|---|
+| [`studies/pbc_bae`](studies/pbc_bae/README.md) | Which physiology–behavior associations survive adjustment for protocol phase and lighting condition? | Under review, Building and Environment |
+| [`studies/methods_jbe`](studies/methods_jbe/README.md) | How the protocol, platform and data are organized for auditability | Submitted, Journal of Building Engineering |
+| [`studies/subjective_experience_ore`](studies/subjective_experience_ore/README.md) | Subjective task experience and acoustic appraisal | In preparation, Open Research Europe |
+| [`studies/preliminary_findings_aia`](studies/preliminary_findings_aia/README.md) | Experiment design and first survey findings | Presented, AIA conference 2026 |
 
-Most pipeline decisions reflect the NEUROSYNC protocol, its devices, its data
-organization, and the requirements of the current paper. The code should not be
-presented as a general-purpose multimodal framework. Future additions should
-remain explicitly connected to a NEUROSYNC study question or methodological
-extension and should document any changed assumptions.
+Every study folder has the same layout:
 
-See [the computational pipeline](docs/PIPELINE.md) for the stage-by-stage
-workflow and [future study extensions](docs/STUDY_EXTENSIONS.md) for the
-repository's intended longer-term scope.
+- `README.md`: the question, inputs, how to run it, and which file supports which result.
+- `run_analysis.py`: runs the whole chain for this study, from the dataset
+  through the processing it needs to its results.
+- `code/`: the analyses used only by this study.
+- `results/`: tables, one folder per analysis.
+- `figures/`: `generated/` from the code and `final/` as published.
 
-## Repository layout
+## Running the analysis
 
-| Path | Purpose |
+```bash
+python -m pip install -r requirements.txt   # or requirements-verified.txt for the exact versions used
+
+# one study, from the dataset to its results
+python studies/subjective_experience_ore/run_analysis.py --list   # show the chain
+python studies/subjective_experience_ore/run_analysis.py          # dataset → processing → results
+
+# the same for any study
+python studies/pbc_bae/run_analysis.py
+python studies/methods_jbe/run_analysis.py
+python studies/preliminary_findings_aia/run_analysis.py
+```
+
+- Each study runs only the shared processing steps it needs. The surveys
+  studies need the survey processing; the PBC paper needs every stream.
+- Add `--from-processed` to reuse existing `data/processed/`, or
+  `--step <name>` to run a single analysis.
+- `python code/run_pipeline.py` runs the shared processing on its own.
+- Video processing also needs Tesseract and the MediaPipe model (see
+  [code/README.md](code/README.md)).
+- To add a new analysis, create `studies/<new_study>/` with the same layout
+  (see [studies/README.md](studies/README.md)).
+
+## Related resources
+
+| Resource | Link |
 |---|---|
-| `pipeline/` | NEUROSYNC preprocessing, QC, integration, analysis, and figure scripts |
-| `analysis/` | Standalone analyses developed for the current paper |
-| `results/` | Aggregate outputs from the current analysis release |
-| `figures/` | Editable SVG figures and their inventory |
-| `docs/` | Pipeline, dataset access, study-extension, and provenance documentation |
-| `tests/` | Public-release integrity and disclosure validation |
+| Study protocol | https://doi.org/10.17504/protocols.io.rm7vz4e52lx1/v1 |
+| Dataset (restricted, non-video) | https://doi.org/10.5281/zenodo.20733804 |
+| Experiment platform | https://github.com/tomarp/neurosync-platform · https://ptomar.com/neurosync-platform/ |
+| Platform software archive | https://doi.org/10.5281/zenodo.19356073 |
 
-## Current paper release
+## Privacy, integrity and licenses
 
-The initial repository release supports the manuscript:
+- **Privacy.** The repository never contains participant-level data.
+  `tests/validate_public_release.py` checks every published file. It runs on
+  each pull request, and `MANIFEST.sha256` lists every published file with
+  its checksum.
+- **Licenses.** Code is under the [MIT License](LICENSE). Results and figures
+  are under [CC BY 4.0](LICENSE-OUTPUTS.md). The dataset has its own terms on
+  Zenodo.
+- **Citation.** Cite this repository with [CITATION.cff](CITATION.cff), and
+  cite the relevant paper when reusing its results.
 
-> *Residualized Physiology--Behavior Convergence for Interpreting Multimodal
-> Occupant-Response Inference in Controlled Indoor Environment*
+## Working copy (not published)
 
-The analytical unit is a session-by-phase observation. The designated
-movement--hand-tracking pair is a cross-sensor kinematic positive control;
-other physiological associations are exploratory. The released tables and
-figures support inspection of this analysis and its provenance, but they do not
-support causal, clinical, diagnostic, emotion-recognition, stress-detection,
-or attention-detection claims.
-
-The paper is one use of the NEUROSYNC study. Future analyses may address other
-questions using the protocol and dataset without being part of this paper's
-specific findings. Figure-to-table mappings for the current release are listed
-in [Figure provenance](docs/FIGURE_PROVENANCE.md).
-
-## Environment and release validation
-
-Python 3.10 or newer is recommended.
-
-```bash
-cd neurosync-public-repo
-python -m venv .venv
-```
-
-Activate the environment, then install and validate:
-
-```bash
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-python tests/validate_public_release.py
-```
-
-On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`; on macOS or
-Linux, use `source .venv/bin/activate`. Video timecode OCR additionally requires
-a system installation of Tesseract. It is not needed to inspect aggregate CSV
-files or SVG figures.
-
-## Reproducing or extending an analysis
-
-Obtain the dataset from the [Zenodo record](https://doi.org/10.5281/zenodo.20733804)
-and follow the record's access and licensing terms. Keep downloaded or derived
-row-level data outside version control. The numbered scripts expose their
-supported arguments through `--help`:
-
-```bash
-python pipeline/00_discover_raw_data.py --help
-python pipeline/09_run_multimodal_integration.py --help
-```
-
-With a compatible session-by-phase matrix, the current paper's residualized
-physiology--behavior convergence analysis can be run with:
-
-```bash
-python analysis/run_pbc_analysis.py \
-  --input /path/to/analysis_matrix.csv \
-  --output generated \
-  --bootstrap-iters 1000 \
-  --seed 2026
-```
-
-The design-sensitivity analysis can be run with:
-
-```bash
-python analysis/run_design_sensitivity.py \
-  --input /path/to/analysis_matrix.csv \
-  --feature-list results/dominance_ols_aic_r2_table.csv \
-  --output generated/results \
-  --bootstrap-iters 1000 \
-  --seed 2026
-```
-
-The matrix must contain `session_id`, `light_condition`, `phase_order`, the
-required inclusion fields, relevant wearable or EEG features, and
-`video_behavior_*` features. Consult the protocol and pipeline documentation
-before interpreting or changing these fields.
-
-## Integrity, privacy, and provenance
-
-`MANIFEST.sha256` records checksums for the portable public release. Run the
-validator after any public-package change:
-
-```bash
-python tests/validate_public_release.py
-```
-
-The validator checks manifest coverage and rejects common raw-data formats,
-row-level headers, credentials, direct contact information, and local absolute
-paths. This repository intentionally contains aggregate outputs only; see
-[Dataset access and privacy](docs/DATA_ACCESS.md).
-
-## Contributing
-
-Issues and pull requests may cover corrections to the current release or new
-work that advances the broader NEUROSYNC study. Read
-[CONTRIBUTING.md](CONTRIBUTING.md) and follow the
-[Code of Conduct](CODE_OF_CONDUCT.md). Report suspected vulnerabilities or
-privacy disclosures through the private process in [SECURITY.md](SECURITY.md),
-not a public issue.
-
-## Citation and licenses
-
-Use the protocol citation for the experimental design, the Zenodo citation for
-the dataset, and `CITATION.cff` for this repository release. Cite the associated
-paper when reusing its findings, tables, or figures.
-
-Source code and documentation are licensed under the [MIT License](LICENSE).
-Files under `results/` and `figures/` are available under
-[CC BY 4.0](LICENSE-OUTPUTS.md). Dataset licensing is specified separately in
-the Zenodo record.
+In the author's working copy, the folders `data/`, `studies/*/data/`,
+`studies/*/manuscript/`, `platform/` (the separate platform repository),
+`admin/` and `archive/` sit alongside the published folders. `.gitignore`
+keeps them out of the repository.

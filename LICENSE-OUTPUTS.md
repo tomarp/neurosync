@@ -1,6 +1,6 @@
 # License for aggregate outputs and figures
 
-Files under `results/` and `figures/` are licensed under the Creative Commons
+Files under `studies/*/results/` and `studies/*/figures/` are licensed under the Creative Commons
 Attribution 4.0 International License (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
