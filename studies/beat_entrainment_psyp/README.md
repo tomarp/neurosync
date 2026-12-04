@@ -2,8 +2,8 @@
 
 **Paper (planned):** *Do binaural beats entrain the EEG during cognitive work? A frequency-tagged
 analysis of 10 Hz and 40 Hz background audio in a controlled indoor experiment.* Target journal:
-Psychophysiology (provisional). Status: **analysis plan written, awaiting registration; outcome not
-yet computed.**
+Psychophysiology (provisional). Status: **analysis plan written, to be registered on Zenodo; outcome
+not yet computed.**
 
 **Question:** Did the participants' EEG respond at the beat frequency, 10 Hz during block 1 and
 40 Hz during block 2? The outcome is the signal-to-noise ratio (SNR) at the beat frequency, power at
@@ -51,7 +51,7 @@ No shared processing step is needed: the study reads the curated dataset directl
 | Stimulus check: beat files are 170/180 Hz (10 Hz) and 134/174 Hz (40 Hz) carriers | Done |
 | Data-quality inventory: 38 participants for the primary contrasts | Done (`results/data_quality.csv`) |
 | Pipeline verified on synthetic EEG (effect and null scenarios) | Done |
-| Pre-registration submitted on OSF | **To do (authors)** |
+| Pre-registration deposited on Zenodo | **To do (authors)** |
 | Spectra, statistics, figures, manuscript | After registration |
 
 ## Relationship to the other NEUROSYNC studies
