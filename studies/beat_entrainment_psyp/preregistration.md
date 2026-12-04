@@ -2,7 +2,8 @@
 
 Pre-registration of a secondary analysis of existing data, following the structure of the OSF
 template *Preregistration for secondary data analysis*. Written on 2026-12-04, before any
-spectrum of the participants' EEG was computed.
+spectrum of the participants' EEG was computed, and registered by deposit on Zenodo: the Zenodo
+record's publication date and DOI fix this document and the analysis code in time.
 
 **Working title:** Do binaural beats entrain the EEG during cognitive work? A frequency-tagged
 analysis of 10 Hz and 40 Hz background audio in a controlled indoor experiment.
@@ -11,7 +12,7 @@ analysis of 10 Hz and 40 Hz background audio in a controlled indoor experiment.
 Department of Engineering, University of Perugia, Italy).
 
 **Analysis code:** `studies/beat_entrainment_psyp/` in https://github.com/tomarp/neurosync-project.
-The commit at registration is recorded in section 9.
+The registered code version is archived in the same Zenodo record (section 9).
 
 ---
 
@@ -276,8 +277,11 @@ and order.
 
 | Item | Value |
 |---|---|
-| Repository commit containing this plan and the code | *to be filled in at registration* |
-| OSF registration | *to be filled in* |
+| Registry | Zenodo (time-stamped, versioned deposit with a DOI) |
+| Contents of the record | this document (PDF) and the study code as registered (`code/`, `run_analysis.py`, `results/data_quality.csv`), with the repository commit in `REGISTERED_COMMIT.txt` |
+| Registration DOI and date | the DOI and publication date of the Zenodo record |
+
+The outcome analysis (steps `spectra` and `statistics`) is run only after the record is published.
 
 ## 10. Deviations
 
