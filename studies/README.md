@@ -24,6 +24,7 @@ studies/<study>/
 | `methods_jbe/` | Protocol-to-data architecture (Journal of Building Engineering) | inventory, metadata, timeline, EEG | session completeness table, schematic figures |
 | `subjective_experience_ore/` | Subjective task experience (Open Research Europe) | metadata, timeline, surveys | paired block comparison, acoustic counts and preference transitions, check of the conference values, figures |
 | `preliminary_findings_aia/` | Design and preliminary findings (AIA conference) | metadata, timeline, surveys | descriptive summary of the post-task surveys |
+| `beat_entrainment_psyp/` | EEG response at the binaural-beat frequencies (pre-registered, in preparation) | none (reads the curated EEG directly) | data quality, narrowband spectra and SNR, confirmatory and secondary tests |
 
 Useful options for every `run_analysis.py`:
 
